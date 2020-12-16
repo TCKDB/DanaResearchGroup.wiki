@@ -1,7 +1,11 @@
 #### [[Home|Home]]
 
 ### Software
-- [[Topic 1|Topic-1]]
+- [[Linux tips|linux]]
 
-#### Theory
-- [[multiplicity|multiplicity]]
+### Theory
+- [[Electron spin multiplicity|multiplicity]]
+- [[Levels of theory|lot]]
+
+### General How-to's
+- [[Writing a paper|paper]]
