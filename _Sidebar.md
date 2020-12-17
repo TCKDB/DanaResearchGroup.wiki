@@ -2,7 +2,7 @@
 
 ### Tools
 - [[Resources|resources]]
-- [[Languages|languages]]
+- Languages
   - [[Python|python]]
   - [[bash|bash]]
   - [[git|git]]
