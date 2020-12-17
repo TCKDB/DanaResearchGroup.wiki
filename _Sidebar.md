@@ -8,7 +8,7 @@
   - [[git|git]]
 
 ### Theory
-- [[Electronic structure theory|electronic-structure-theory]]
+- Electronic structure theory
   - [[Concepts|electronic-structure-concepts]]
   - [[Levels of theory|levels-of-theory]]
 - [[Kinetic modeling|kinetic-modeling]]
