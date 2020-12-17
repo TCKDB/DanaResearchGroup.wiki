@@ -3,3 +3,5 @@ Hacker tools: https://www.youtube.com/watch?v=qw2c6ffSVOM&list=PLyzOVJj3bHQuiujH
 Overleaf
 
 The RMG website
+
+What's `.bashrc` and how should a recommended `.bashrc` file look like?
