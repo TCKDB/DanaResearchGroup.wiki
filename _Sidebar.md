@@ -1,15 +1,15 @@
 #### [[Home|Home]]
 
 ### Tools
-- Resources
+- [[Resources|resources]]
 - [[Languages|languages]]
-  - Python
-  - bash
-  - git
+  - [[Python|python]]
+  - [[bash|bash]]
+  - [[git|git]]
 
 ### Theory
 - [[Electronic structure theory|electronic-structure-theory]]
-  - Concepts
+  - [[Concepts|electronic-structure-concepts]]
   - [[Levels of theory|levels-of-theory]]
 - [[Kinetic modeling|kinetic-modeling]]
 
