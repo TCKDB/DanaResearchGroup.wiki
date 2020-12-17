@@ -1,11 +1,18 @@
 #### [[Home|Home]]
 
-### Software
-- [[Linux tips|linux]]
+### Tools
+- Resources
+- [[Languages|languages]]
+  - Python
+  - bash
+  - git
 
 ### Theory
-- [[Electron spin multiplicity|multiplicity]]
-- [[Levels of theory|lot]]
+- [[Electronic structure theory|electronic-structure-theory]]
+  - Concepts
+  - [[Levels of theory|levels-of-theory]]
+- [[Kinetic modeling|kinetic-modeling]]
 
-### General How-to's
-- [[Writing a paper|paper]]
+### How-to's
+- [[Installations|installations]]
+- [[Writing a paper|writing-a-paper]]
