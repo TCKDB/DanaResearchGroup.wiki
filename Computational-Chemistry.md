@@ -46,6 +46,11 @@ The methods used cover both static and dynamic situations. In all cases, the com
 ### _3. Levels of theory_
 ### _3.1. Methods_
 ### _3.1.1. Molecular dynamics (MD)_
+
+The molecular structures, properties and energies of a molecule are better understood through the use of the “mechanical” molecular model. This model involves the development of a simple molecular mechanics energy equation representing the sum of various energy interaction terms comprised of bonds, angles, torsions of bonded, as well as, nonbonded atoms. Referred to as “force fields”, the model serves as a simple “descriptor” for vibrations in molecules. 
+
+
+
 ### _3.1.2. Semi-empirical_
 ### _3.1.3. Hartree-Fock_
 ### _3.1.4. Density Functional Theory (DFT)_
