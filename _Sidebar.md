@@ -12,6 +12,7 @@
   - [[Concepts|electronic-structure-concepts]]
   - [[Levels of theory|levels-of-theory]]
 - [[Kinetic modeling|kinetic-modeling]]
+- Computational Chemistry 
 
 ### How-to's
 - [[Installations|installations]]
