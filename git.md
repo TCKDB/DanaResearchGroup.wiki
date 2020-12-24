@@ -112,5 +112,8 @@ Note that if you already pushed this branch and now rebased it locally or squash
 
 <to be added>
 
+## Workshop
+Watch the [git workshop](https://www.youtube.com/watch?v=SD0uehAlX2k) given by Alon on October 2019.
+
 ## Cheatsheet
 See the [git cheat sheet](https://opensource.com/downloads/cheat-sheet-git) for more common commands.
