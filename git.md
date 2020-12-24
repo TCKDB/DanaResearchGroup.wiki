@@ -14,10 +14,22 @@ See more [here](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Se
 
 **2.** Make git store your username and password, so you won't have to re-type it each time:
 
+**WARNING: This method saves the credentials in plaintext on your disk.**
+
 `git config --global credential.helper store`
 
 See [this](https://stackoverflow.com/questions/35942754/how-to-save-username-and-password-in-git) and [that](https://git-scm.com/docs/git-credential-store) for more info.
 
+**2a.** Using SSH for remote authorization:
+Follow the [GitHub Instructions](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh) to check for existing keys, generate a keypair, add a key and test the connection.
+
+Then, for each repository, you will need to update the remote URL from HTTPS to SSH (fortunately, there are [instructions](https://docs.github.com/en/free-pro-team@latest/github/using-git/changing-a-remotes-url#switching-remote-urls-from-https-to-ssh)).
+
+**3.** Signing
+
+It's a good ideal to use a key to sign your commits and to do this consistently and it's really easy to set up.
+
+GitHub has a full set of [instructions](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/managing-commit-signature-verification) and once you have a GPG key, you can use it for other secure functions, like signing and encrypting email.
 
 ## Wokflows
 
