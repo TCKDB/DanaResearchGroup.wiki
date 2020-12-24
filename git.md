@@ -1,0 +1,116 @@
+# Using git
+
+
+## General
+The first things you'd like to do after installing git or working on a new computer/server/account is the following:
+
+**1.** Configure your name and email address:
+
+```
+$ git config --global user.name "John Doe"
+$ git config --global user.email johndoe@example.com
+```
+See more [here](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup).
+
+**2.** Make git store your username and password, so you won't have to re-type it each time:
+
+`git config --global credential.helper store`
+
+See [this](https://stackoverflow.com/questions/35942754/how-to-save-username-and-password-in-git) and [that](https://git-scm.com/docs/git-credential-store) for more info.
+
+
+## Wokflows
+
+### Clone
+To clone (copy) a GitHub repository from GitHub to your computer, open a terminal, change the directory into the parent directory where this repository should be located (e.g., `~/Code`), and type:
+
+`git clone <URL>`
+
+where `<URL>` is the address of the GitHub repo. For example, to clone T3 do:
+
+`git clone https://github.com/ReactionMechanismGenerator/T3`
+
+### Remote
+"Remote" is the web address and name we give the corresponding GitHub repository (from now on referred to as "repo" in short).
+A single repo on your computer may be connected to several "remotes", e.g., the official version of the software online and your own Fork of it under your online GitHub user. We need a "remote" name to avoid typing a web address everything we ask git to communicate with GitHub. Git will associate the remote name with this URL. Note that git will assign the default name "origin" to the remote repo you cloned from. As a convention in our group, we prefer to call the official online software repository with the name "official".
+
+Here's a list of relevant commands:
+
+`git remote`: show the names of associated online repositories.
+
+`git remote -v`: show the names and web addressed of associated online repositories.
+
+`git remote rename <old> <new>`: rename an associated repository from the name `<old>` to the new name `<new>`. (you don't need to actually type the `<` and `>` symbols)
+
+`git remote add <name> <url>`: add a new online repo of this project
+
+As a recommendation, type the following command for each of your repositories (e.g., RMG-Py, RMG-database, T3, ARC...) to rename the remote to our convention:
+
+`git remote rename origin official`
+
+then type `git remote -v` to see that your changes took place.
+
+
+### branch
+Creating and moving (checking out) branches is done via the following commands:
+
+`git branch`: see the available branches (but take no action)
+
+`git branch <branch name>`: create a new branch from the point you're on with the name `<branch name>`
+
+`git checkout <branch name>`: move to branch `<branch name>`
+
+`git checkout -b <branch name>`: create a new branch called `<branch name>` AND check it out (move to it)
+
+`git branch -d <branch name>`: delete a branch (git will only let you do that if the branch was merged onto master, so usually this command will fail)
+
+`git branch -D <branch name>`: (capital D) force git to delete the branch `<branch name>`
+
+### update your branch
+
+Here is a sequence of commands to update your branch with the master branch on the official repo. Everything after the `#` sign is a comment and should not be typed.
+
+```
+git checkout <branch name>  # move to the desired branch you'd like to update
+git log                     # OPTIONAL: shows the recent commits. press "q" to quit this display.
+git status                  # OPTIONAL: shows uncommited changes.
+git fetch official          # important: make sure git is "aware" of recent changes to the remote official repo
+
+# if you are on the master branch and would like to update it with the online master branch, do:
+git pull official master
+
+# if you are on a different branch (not master) and would like to rebase it on the updated online master branch, do:
+git rebase official/master
+```
+
+Note: If you modified code on the `RMG-Py` repo, sometimes you'll need to re-compile (type 'make' after activating the RMG environment).
+
+### Workflow for making code changes
+
+```
+git fetch official
+git checkout master
+git pull official master             # making sure your starting point is the updated master branch
+git checkout -b <branch name>        # making sure you make your changes on the desired (new) branch
+
+<make your code modifications now>
+
+git status
+git add <file>                       # stage the modifications made to a single file, alternatively you can do "git add ." to stage everything
+git commit -m "a clear commit message"
+git log                              # see your commits before you push them
+git push <remote> <branch>           # e.g., "git push official my_fix_branch"
+```
+
+Note that if you already pushed this branch and now rebased it locally or squashed commits, you'll need to do "git push <remote> <branch> -f" to FORCE PUSH this branch to the remote repo.
+
+### interactive rebase
+
+<to be added>
+
+### solving merge conflicts
+
+<to be added>
+
+## Cheatsheet
+See the [git cheat sheet](https://opensource.com/downloads/cheat-sheet-git) for more common commands.
