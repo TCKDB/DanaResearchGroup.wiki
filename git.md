@@ -27,7 +27,7 @@ Then, for each repository, you will need to update the remote URL from HTTPS to 
 
 **3.** Signing
 
-It's a good ideal to use a key to sign your commits and to do this consistently and it's really easy to set up.
+It's a good idea to use a key to sign your commits and to do this consistently and it's really easy to set up.
 
 GitHub has a full set of [instructions](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/managing-commit-signature-verification) and once you have a GPG key, you can use it for other secure functions, like signing and encrypting email.
 
