@@ -97,7 +97,7 @@ git rebase official/master
 
 Note: If you modified code on the `RMG-Py` repo, sometimes you'll need to re-compile (type 'make' after activating the RMG environment).
 
-### Workflow for making code changes
+### Workflow for making code modifications
 
 ```
 git fetch official
