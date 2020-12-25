@@ -127,5 +127,12 @@ Note that if you already pushed this branch and now rebased it locally or squash
 ## Workshop
 Watch the [git workshop](https://www.youtube.com/watch?v=SD0uehAlX2k) given by Alon on October 2019.
 
+## GUI
+ONLY AFTER YOU FEEL YOU HAVE MASTERED THE USAGE OF GIT VIA THE TERMINAL< YOU MAY TRY USING A GUI TO FACILITATE GIT COMMANDS.
+Two GUI's (graphical user interface) are recommended:
+
+- [Git Cola](https://git-cola.github.io/)
+- [Git Kraken](https://www.gitkraken.com/) for advanced users
+
 ## Cheatsheet
 See the [git cheat sheet](https://opensource.com/downloads/cheat-sheet-git) for more common commands.
