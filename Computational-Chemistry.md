@@ -1,4 +1,3 @@
-# _Computational Chemistry_
 ***
 ## _Index_
 * 1 Introduction
