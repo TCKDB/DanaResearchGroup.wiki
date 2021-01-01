@@ -1,0 +1,1 @@
+See the [BASH Cheat Sheet](https://opensource.com/sites/default/files/gated-content/cheat_sheet_bash.pdf) for basic commands
