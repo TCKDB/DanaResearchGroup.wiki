@@ -10,4 +10,4 @@ The `.bashrc` is a file in your home directory that contains commands and inform
 Based on the group's use of [Anaconda](https://www.anaconda.com/products/individual) and the directory structure we're using for our software, this [template](https://github.com/TCKDB/DanaResearchGroup/blob/main/dotbashrc_MEF) should work as a drop-in or at least get you started.
 
 # Databases
-[NIST Computational Chemistry Database](https://cccbdb.nist.gov/)
+[NIST Computational Chemistry Database](https://cccbdb.nist.gov/): contains previously-computed geometries, frequencies, etc.
