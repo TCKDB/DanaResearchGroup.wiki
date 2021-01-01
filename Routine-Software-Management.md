@@ -25,4 +25,5 @@ Perhaps you then later want to remove `vim` - just run `sudo apt remove vim`
 # Installing it right
 Some packages (software applications) are available in multiple places.
 Use the installed system repositories first since this is the cleanest way to manage your software.
-If you want to look for something, you can use the command line search functionality `apt search _keyword_` or check the [pkgs.org](https://pkgs.org/) where you may select your distribution and get instructions on how to install packages and repositories.
+If you want to look for something, you can use the command line search functionality `apt search _keyword_` or check the [pkgs.org](https://pkgs.org/) where you may select and search based on your distribution, architecture, and desired repositories (try to stick to official ones if you don't know details!).
+The site also offers instructions on how to install packages and repositories.
