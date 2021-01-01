@@ -1,5 +1,10 @@
-need to cover: Ubuntu, RMG and other repositories
+# Operating System
+Ubuntu: [regular installation](https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview), virtual machine (VM), and with the [Windows Subsystem for Linux](https://www.makeuseof.com/tag/linux-desktop-windows-subsystem/) (WSL).
+WARNING: Fuller doesn't know anything about running with VM or WSL, so don't ask!
 
-Ubuntu: both [regular installation](https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview) and virtual machine (does anyone dual-boot anymore?)
-
+# Python
 [Anaconda](https://www.anaconda.com/products/individual) / [Miniconda](https://docs.conda.io/en/latest/miniconda.html) for environment and Python package management
+
+# Software repositories
+RMG, ARC, etc. using git, conda to setup environments, etc.
+
