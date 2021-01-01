@@ -1,0 +1,1 @@
+We are using [Anaconda](https://www.anaconda.com/products/individual) for environment and [python](https://www.python.org/) package management.
