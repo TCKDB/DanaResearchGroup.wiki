@@ -133,6 +133,7 @@ Two GUI's (graphical user interface) are recommended:
 
 - [Git Cola](https://git-cola.github.io/)
 - [Git Kraken](https://www.gitkraken.com/) for advanced users
+- [Atom](https://atom.io/) is a general-purpose integrated development environment (IDE) which includes git integration
 
 ## Cheatsheet
 See the [git cheat sheet](https://opensource.com/downloads/cheat-sheet-git) for more common commands.
