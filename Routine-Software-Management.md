@@ -1,5 +1,6 @@
 # Package Managers
 Ubuntu (and Linux systems in general) utilize package managers to manage software installation, dependencies, etc.
+(FYI, `conda` is also a package manager.)
 On Ubuntu, there are several software interfaces which may be used to manage software, but the preferred choice is currently `apt`.
 Packages are typically installed system-wide, and so required elevated (administrator) privilege, so most package commands will need to be run preceded by `sudo` ("switch user and do") and then enter the administrator password.
 
