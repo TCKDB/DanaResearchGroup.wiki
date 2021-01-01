@@ -6,6 +6,8 @@
   - [[Python|python]]
   - [[bash|bash]]
   - [[git|git]]
+- Software
+  - [[Development Environments|Integrated-Development-Environments-(IDEs)-and-Editors]]
 
 ### Theory
 - Electronic structure theory
