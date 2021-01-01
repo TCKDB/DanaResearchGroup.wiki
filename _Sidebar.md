@@ -7,6 +7,7 @@
   - [[bash|bash]]
   - [[git|git]]
 - Software
+  - [[Routine software management|Routine-Software-Management]]
   - [[Development Environments|Integrated-Development-Environments-(IDEs)-and-Editors]]
 
 ### Theory
