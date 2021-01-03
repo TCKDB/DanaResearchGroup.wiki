@@ -24,4 +24,3 @@
 ### Check lists
 - [[Entering|entering]]
 - [[Learning skills|learning]]
-- [[Finishing|finishing]]
