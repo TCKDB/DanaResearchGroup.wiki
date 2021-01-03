@@ -20,3 +20,8 @@
 ### How-to's
 - [[Installations|installations]]
 - [[Writing a paper|writing-a-paper]]
+
+### Check lists
+- [[Entering|entering]]
+- [[Learning skills|learning]]
+- [[Finishing|finishing]]
