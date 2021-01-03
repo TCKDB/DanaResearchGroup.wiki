@@ -116,6 +116,9 @@ git push <remote> <branch>           # e.g., "git push official my_fix_branch"
 
 Note that if you already pushed this branch and now rebased it locally or squashed commits, you'll need to do "git push <remote> <branch> -f" to FORCE PUSH this branch to the remote repo.
 
+One straightforward way to locally squash commits on your working branch is discussed [here.](https://stackoverflow.com/a/58100945)
+
+
 ### interactive rebase
 
 <to be added>
