@@ -19,3 +19,4 @@ Nano is a very easy editor which should be installed by default. If not, you can
 Vim has a steep learning curve, but is extensible and powerful. It is worth learning if you need to regularly edit multiple files in a terminal.
 You may install it with `sudo apt install vim`.
 To get an introduction to the editor, run `vimtutor` in a terminal to launch the tutorials.
+For a great post on what makes `vim` different from just another text editor (and why you should consider it) see [this post.](https://stackoverflow.com/a/1220118)
