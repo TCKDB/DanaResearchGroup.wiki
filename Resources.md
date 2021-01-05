@@ -5,9 +5,13 @@ LaTeX is typesetting software that is especially useful for writing scientific p
 
 [The RMG website](https://rmg.mit.edu/)
 
-# System configuration
+## System configuration
 The `.bashrc` is a file in your home directory that contains commands and information that is loaded when starting a shell.
 Based on the group's use of [Anaconda](https://www.anaconda.com/products/individual) and the directory structure we're using for our software, this [template](https://github.com/TCKDB/DanaResearchGroup/blob/main/dotbashrc_MEF) should work as a drop-in or at least get you started.
 
-# Databases
+## Databases
 [NIST Computational Chemistry Database](https://cccbdb.nist.gov/): contains previously-computed geometries, frequencies, etc.
+
+
+## Algorithms
+https://www.algorithm-archive.org/
