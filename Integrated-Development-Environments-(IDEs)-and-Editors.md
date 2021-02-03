@@ -12,6 +12,10 @@ Atom is a general-purpose integrated development environment (IDE) which include
 You can download the package for Ubuntu systems [here](https://atom.io/download/deb).
 Save the package somewhere convenient (e.g. `~/Downloads`) and then open a terminal and navigate to that location.
 Install the local package with `sudo dpkg -i atom-amd64.deb`
+### [VS Codium](https://vscodium.com/)
+VS Codium is a full open-source binary of the popular Microsoft Visual Studio Code IDE, which is another extensible, general-purpose IDE, like Atom.
+[Installation of a Python development environment](https://code.visualstudio.com/docs/python/python-tutorial)  is straight-forward.
+Like Atom, it has built-in integration with git for version control and source management
 ## Command Line Editors
 ### [Nano](https://www.nano-editor.org/)
 Nano is a very easy editor which should be installed by default. If not, you can install it on Ubuntu with `sudo apt install nano`.
