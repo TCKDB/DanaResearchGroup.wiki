@@ -7,7 +7,7 @@ Also, include a nice guide of how to write an abstract
 Drafting and formalizing research papers may be accomplished using similar tools and workflows to software development.
 One of the very popular approaches is to write and typeset scientific documents and papers using [LaTeX](https://www.latex-project.org/), which allows you to write in plain text and specify formatting, inserted figures, etc. as kinds of markup and links, making it easy to build and update documents.
 
-Supported for LaTeX may be integrated into many general-purpose IDEs (like [atom](https://atom.io/)), but it a dedicated editor can be easier to use and will contain many more features, e.g. Fuller's favorite [TeXstudio](https://www.texstudio.org/).
+Supported for LaTeX may be integrated into many general-purpose IDEs (like [VS Codium](https://vscodium.com/) or [atom](https://atom.io/)), but a dedicated editor can be easier to use and will contain many more features, e.g. Fuller's favorites [TeXstudio](https://www.texstudio.org/) and [Kile](https://kile.sourceforge.io/).
 
 And just like with writing code, we need a TeX base distribution to which we can add packages that we can import (to reuse code written by others) and we have a choice of compilers to assemble our (PDF) documents from our source code.
 
@@ -23,3 +23,8 @@ To easily create, edit, and manage a bibliography file, Fuller's program of choi
 To manage libraries of downloaded papers and their reference information, the [Zotero](https://www.zotero.org/) reference manager is a good and popular choice.
 It is extensible with plugins, like [ZotFile](http://zotfile.com/), for renaming and linking downloaded articles to database entries.
 Zotero and similar programs can also output BibTeX files, but these are not necessarily as easy to manipulate or customize as in JabRef.
+
+# More than just papers
+While LaTeX provides typesetting for articles and reports (or theses), it's extensible nature lends itself to producing slide presentations and posters for conferences, as well as a CV when applying for that next job.
+
+Some group templates for posters and slide decks and under development on [github](https://github.com/mefuller/LaTeX_Presentations) and Fuller is one of the maintainers for the [moderncv](https://github.com/moderncv/moderncv) LaTeX class.
