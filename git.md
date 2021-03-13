@@ -121,7 +121,20 @@ One straightforward way to locally squash commits on your working branch is disc
 
 ### interactive rebase
 
-<to be added>
+In the case that you have a branch with multiple commits and now want (need) to squash commits before merge, this is how:
+With the upstream/remote "origin" and local branch "pull-me"
+
+```
+$ git fetch origin
+$ git checkout pull-me 
+$ git rebase -i origin/master
+
+< choose squash for all of your commits, except the first one >
+< Edit the commit message to make sense, and describe all your changes >
+
+$ git push origin pull-me -f
+
+```
 
 ### solving merge conflicts
 
