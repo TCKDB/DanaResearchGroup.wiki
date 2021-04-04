@@ -2,7 +2,9 @@
 Ubuntu: [regular installation](https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview), virtual machine (VM), and with the [Windows Subsystem for Linux](https://www.makeuseof.com/tag/linux-desktop-windows-subsystem/) (WSL).
 WARNING: Fuller doesn't know anything about running with VM or WSL, so don't ask!
 
-Our software (RMG / ARC / T3 / TCKDB as described below) installed and tested on Ubuntu 20.04 and Fedora 33
+Other Linux distributions should work - our software (RMG / ARC / T3 / TCKDB as described below) has been installed and tested on:
+ - Ubuntu 20.04 LTS
+ - Fedora 33
 
 # Python
 [Anaconda](https://www.anaconda.com/products/individual) / [Miniconda](https://docs.conda.io/en/latest/miniconda.html) for environment and Python package management
