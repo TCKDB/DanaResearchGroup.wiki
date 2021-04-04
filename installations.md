@@ -10,5 +10,9 @@ Other Linux distributions should work - our software (RMG / ARC / T3 / TCKDB as 
 [Anaconda](https://www.anaconda.com/products/individual) / [Miniconda](https://docs.conda.io/en/latest/miniconda.html) for environment and Python package management
 
 # Software repositories
-RMG, ARC, etc. using git, conda to setup environments, etc.
+You will need to install `git`
+ - Install [RMG from source](https://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/anacondaDeveloper.html) first using conda.
+ - [ARC]()
+ - [T3]()
+ - [TCKDB]()
 
