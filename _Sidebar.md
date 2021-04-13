@@ -6,6 +6,7 @@
   - [[Python|python]]
   - [[bash|bash]]
   - [[git|git]]
+  - [[HTCondor|htcondor]]
 - Software
   - [[Routine software management|Routine-Software-Management]]
   - [[Development Environments|Integrated-Development-Environments-(IDEs)-and-Editors]]
