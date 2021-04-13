@@ -1,5 +1,6 @@
 HTCondor is not really a "language", but we need to document somewhere the commands that HTCondor accepts.
-HTC is high-throughput-computing, and the Technion ATLAS Server that we're using utilizes HTCondor as the job queue management system.
+
+HTC stands for high-throughput-computing, and the Technion ATLAS Server that we're using utilizes HTCondor as the job queue management system.
 
 Some HTCondor commands:
 
