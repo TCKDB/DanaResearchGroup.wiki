@@ -1,7 +1,9 @@
 #### [[Home|Home]]
 
+### Group Guide
+- [[Culture and Values|culture]]
+
 ### Tools
-- [[Dana Research Group Guide|guide]]
 - [[Resources|resources]]
 - Languages
   - [[Python|python]]
