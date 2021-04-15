@@ -36,9 +36,21 @@ Access through your computer terminal by CTRL+ALT+T. For more info <a href="http
 </p> Downloads was an example of where the file you are trying to access is stored. If for example your file is stored on your desktop, write "desktop" instead.<br/>
 Where .......... is placed, you will type the name of the file.<p>
 </p> 
-<li>Bash</li></break> 
+<li>Bash:</li> Basic commands used in the terminal</break> 
 <a href="https://github.com/TCKDB/DanaResearchGroup/wiki/bash">See "bash" on our Wiki</a></p>.<p>
 </p> 
-<li>Git</li></break> 
-<a href="https://github.com/TCKDB/DanaResearchGroup/wiki/git">See "git" on our Wiki</a></p>.<p>
+<li>Git:</li></break> 
+To "install" write on terminal <code>sudo apt-get install git</code> <p>
+<a href="https://github.com/TCKDB/DanaResearchGroup/wiki/git">See "git" on our Wiki</a></p><p>
 </p>
+
+After these steps, we advise you to watch 
+ <a href="https://www.youtube.com/watch?v=SD0uehAlX2k&t=447s"> Dr. Alon Grinberg Dana's Workshop</a> to get a little taste and experience working with git.</p>
+
+<p>Once on Linux install the following:</p>
+<ul>
+<li></li> <a href="http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/anacondaDeveloper.html">RMG-</a></p> Follow the instructions in the following link, start from point number 3.
+<li></li> <a href="https://reactionmechanismgenerator.github.io/ARC/installation.html">Arc</a></p>
+<li></li> <a href="https://reactionmechanismgenerator.github.io/T3/installation/">T3</a></p>
+
+</ul>
