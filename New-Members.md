@@ -48,6 +48,7 @@ After these steps, we advise you to watch
  <a href="https://www.youtube.com/watch?v=SD0uehAlX2k&t=447s"> Dr. Alon Grinberg Dana's Workshop</a> to get a little taste and experience working with git.</p>
 
 <p>Once on Linux install the following:</p>
+*Tip: Open a new folder in Home named "Code" and save all your dowloads in there. </p>
 <ul>
 <li></li> <a href="http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/anacondaDeveloper.html">RMG-</a></p> Follow the instructions in the following link, start from point number 3.
 <li></li> <a href="https://reactionmechanismgenerator.github.io/ARC/installation.html">Arc</a></p>
