@@ -1,6 +1,7 @@
 #### [[Home|Home]]
 
 ### Tools
+- [[Dana Research Group Guide|guide]]
 - [[Resources|resources]]
 - Languages
   - [[Python|python]]
