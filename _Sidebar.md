@@ -2,6 +2,8 @@
 
 ### Group Guide
 - [[Culture and Values|culture]]
+- [[Conferences|conferences]]
+- [[Manuscripts|manuscripts]]
 
 ### Tools
 - [[Resources|resources]]
@@ -23,7 +25,6 @@
 
 ### How-to's
 - [[Installations|installations]]
-- [[Writing a paper|writing-a-paper]]
 
 ### Check lists
 - [[Entering|entering]]
