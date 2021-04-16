@@ -109,13 +109,6 @@
 - Try to give me 2 weeks notice to prepare a recommendation letter if I don’t already have a recent one on file. It’s helpful if you also send me your updated CV, any materials related to the application, and anything you would like me to highlight in my letter.
 
 
-### Conferences
-- Attending conferences is an essential part of your professional development.
-- If there is a conference you would like to go to, please talk to me as early as possible.
-- Graduate students should think about attending at least one conference per year from their second year on. Postdocs should plan to attend 1-2 conferences during their time in the group as well. At each of these conferences (except local or low-cost conferences) you should be presenting your original research in a poster or oral presentation format.
-- If you are scheduled to give a presentation or poster at an upcoming conference, we should set aside time to go over what you plan to present. For oral presentations, we can use the group meeting ~2 weeks prior to the conference for you to practice. I would appreciate seeing versions of posters before they are printed; how you communicate your work is a reflection of not just you, but the whole group.
-
-
 ### Graduate Student-Specific Information
 - We should be discussing your thesis proposal a few months after you have joined the group. As mentioned above, we should work together to define your research topic so you have ample time to become familiar with the literature and formulate a plan.
 - Your thesis is unlikely to consist of one continuous, fully-cohesive project. Most theses end up being collections of different projects, each resulting in some publication or other output, that are thematically similar or build off of one another. We should begin a conversation about the “story” of your thesis several months before you begin writing it. We should make sure there is time to go through several revisions before it is due.
