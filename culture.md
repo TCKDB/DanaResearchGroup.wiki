@@ -102,6 +102,13 @@
 - You should make sure you have a good reference manager. I personally use Mendeley that lets me quickly download and categorize papers I have open online. You should save every paper that has even the slightest chance of being useful in the future (e.g., referring back to, citing in a paper, sharing with a colleague). You can copy Mendeley's references as BibTeX to paste into .bib LaTeX files.
 
 
+### Conferences
+- Attending conferences is an essential part of your professional development.
+- If there is a conference you would like to go to, please talk to me as early as possible.
+- Graduate students should think about attending at least one conference per year from their second year on. Postdocs should plan to attend 1-2 conferences during their time in the group as well. At each of these conferences (except local or low-cost conferences) you should be presenting your original research in a poster or oral presentation format.
+- If you are scheduled to give a presentation or poster at an upcoming conference, we should set aside time to go over what you plan to present. For oral presentations, we can use the group meeting ~2 weeks prior to the conference for you to practice. I would appreciate seeing versions of posters before they are printed; how you communicate your work is a reflection of not just you, but the whole group.
+
+
 ### Fellowships and Awards
 - Keep an eye out for fellowships that you’re eligible to apply for. We can work together to help prepare a competitive application for you. Pay attention to deadlines and special requirements.
 - Applying for fellowships will help your career and also with the lab budget. I am willing to spend a lot of time working with you to craft your proposals and statements. Group members are also encouraged to share their application materials regardless of whether they were successful.
