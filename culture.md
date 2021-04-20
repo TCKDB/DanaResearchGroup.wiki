@@ -1,5 +1,3 @@
-> (please don't edit this page; do feel free to edit all other pages of our Wiki)
-
 # Dana Research Group Culture and Values
 
 ### Group Overview
