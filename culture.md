@@ -1,3 +1,5 @@
+> (please don't edit this page; do feel free to edit all other pages of our Wiki)
+
 # Dana Research Group Culture and Values
 
 ### Group Overview
@@ -27,7 +29,7 @@
 
 
 ### One-on-one Meetings
-- I’d like to have one-on-one meetings once a week for every graduate student. These are scheduled for 30-60 minutes but we can always increase or decrease the duration/frequency as needed. They can always be rescheduled or cancelled, but it’s good to have something on the calendar. I’m always happy to allocate more time for our meetings.
+- I’d like to have one-on-one meetings once with every graduate student / postdoc. These are scheduled for 30-60 minutes but we can always increase or decrease the duration/frequency as needed. They can always be rescheduled or cancelled, but it’s good to have something on the calendar. I’m always happy to allocate more time for our meetings.
 - What we discuss at each meeting will vary over time. Most of the time, we’ll talk about recent research progress (new results, planned experiments, unexpected obstacles, etc.); for these cases, it’s helpful if you prepare a few slides to guide our conversation. Other meetings might focus on planning, drafting, or revising manuscripts or fellowship applications. Others might focus on career development opportunities and long-term planning for your future career. We can also take this time to talk about your experience in the group more broadly, align expectations, and provide two-way feedback to each other. 
 
 
