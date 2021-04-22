@@ -18,6 +18,7 @@
   - [[Development Environments|Integrated-Development-Environments-(IDEs)-and-Editors]]
 
 ### Theory
+- [[Quantum Mechanics|QM]]
 - Electronic structure theory
   - [[Concepts|electronic-structure-concepts]]
   - [[Levels of theory|levels-of-theory]]
