@@ -123,7 +123,7 @@
 
 
 ### Undergraduate Student-Specific Information
-- As an undergraduate researcher, you will be working closely with a graduate student or postdoc. The two of you should be meeting at least weekly (in person or via Zoom), even if you have frequent communication through other means (e.g., Slack) between meetings. I will join these meetings as-needed, since I am also invested in your success but might not have enough time to commit to a weekly frequency. 
+- As an undergraduate researcher, you will be working closely with a graduate student or postdoc (once the group grows a bit larger - for now undergraduate students work with Alon). The two of you should be meeting at least weekly (in person or via Zoom), even if you have frequent communication through other means (e.g., Slack) between meetings. I will join these meetings as-needed, since I am also invested in your success but might not have enough time to commit to a weekly frequency. 
 - You’re encouraged to attend group and subgroup meetings! Depending on your project, I may suggest that you present a technical talk at a group meeting. This is a good and supportive environment to practice giving presentations.
 
 
@@ -134,8 +134,3 @@
 ### Professional Development and Career Guidance
 - One of my primary goals is to make sure you are well equipped for the next stage of your career and have all of the support and connections you need. I will provide my network of connections from academia and industry to each of you. We should periodically discuss your career goals, at least once per year, to make sure you’re on the best course.
 - Graduate Students and Postdocs will be required to fill an Individual Development Plan form once a year and bring it along to an annual development meeting we will have.
-
-
-
-
-
