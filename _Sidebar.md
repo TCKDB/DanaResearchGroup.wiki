@@ -16,6 +16,7 @@
 - Software
   - [[Routine software management|Routine-Software-Management]]
   - [[Development Environments|Integrated-Development-Environments-(IDEs)-and-Editors]]
+- [[Random tips|tips]]
 
 ### Theory
 - [[Quantum Mechanics|QM]]
