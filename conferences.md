@@ -12,14 +12,14 @@
 
 The following is a list of interesting and relevant conferences. Websites might change annually, feel free to keep the list updated and expand it:
 
-#### Local conferences
+### Local conferences
 
 - Annual meeting of the Israel Institute of Chemical Engineering (IIChE)
 - Annual Symposium of the Israeli Section of the Combustion Institute
 - Israel Sustainable Energy Society Annual Meeting
 - Solar Fuels Student Conference and Workshop
 
-#### International conferences
+### International conferences
 
 - **International Symposium on Combustion**, http://www.combustionsymposia.org
 - **European Combustion Meeting**, https://www.combustioninstitute.org/ci-event/10th-european-combustion-meeting/
