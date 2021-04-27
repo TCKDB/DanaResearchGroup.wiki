@@ -93,6 +93,8 @@ In any atom other than hydrogen there are many electrons. Most systems we work w
 <li>If we know the electron density we can calculate all other ground state properties.</li>
 
 <a href="https://www.youtube.com/watch?v=ofyr1GyEZsU">See video</a> on the topic. <br />
+</ul>
+
 
 ### _3.1.5. Wave function_
 Fundamental particles, such as electrons, may be described as particles or waves (known as “the wave-particle duality”). The wave function, which is the solution we get by solving the Schrödinger equation, gives a mathematical description for the shape of the wave. 
