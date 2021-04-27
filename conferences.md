@@ -1,4 +1,4 @@
-### Conferences
+## Conferences
 
 - Attending conferences is an essential part of your professional development.
 - If there is a conference you would like to go to, please talk to me as early as possible.
@@ -8,7 +8,7 @@
 - When returning from a conference, especially an international one, you should update on the following Group Meeting on new topics and works you heard of that you find relevant.
 
 
-### Relevant conferences
+## Relevant conferences
 
 The following is a list of interesting and relevant conferences. Websites might change annually, feel free to keep the list updated and expand it:
 
@@ -17,7 +17,7 @@ The following is a list of interesting and relevant conferences. Websites might 
 - Annual meeting of the Israel Institute of Chemical Engineering (IIChE)
 - Annual Symposium of the Israeli Section of the Combustion Institute
 
-### International conferences
+#### International conferences
 
 - **International Symposium on Combustion**, http://www.combustionsymposia.org
 - **European Combustion Meeting**, https://www.combustioninstitute.org/ci-event/10th-european-combustion-meeting/
