@@ -16,6 +16,8 @@ The following is a list of interesting and relevant conferences. Websites might 
 
 - Annual meeting of the Israel Institute of Chemical Engineering (IIChE)
 - Annual Symposium of the Israeli Section of the Combustion Institute
+- Israel Sustainable Energy Society Annual Meeting
+- Solar Fuels Student Conference and Workshop
 
 #### International conferences
 
@@ -32,3 +34,6 @@ The following is a list of interesting and relevant conferences. Websites might 
 - International Conference “Fuel Science: From Production to Propulsion”, https://www.fuelcenter.rwth-aachen.de/cms/Fuelcenter/Austausch/Internationale-Konferenz/~jzawj/9-Internationale-Konferenz/lidx/1/
 - European sCO2 Conference for Energy Systems
 - **AIAA SciTech**. The major conference in aeronautics, requires a full paper submission (not peer reviewed), https://www.aiaa.org/SciTech
+- American Chemical Society (ACS) National Meeting & Exposition
+- International Renewable Energy Storage (IRES) Conference (usually in Germany)
+- Energy Science and Technology (EST)
