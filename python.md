@@ -1,1 +1,10 @@
 We are using [Anaconda](https://www.anaconda.com/products/individual) for environment and [python](https://www.python.org/) package management.
+
+
+### Coding Practices 
+- Software Carpentry workshops can help introduce you to some basic coding practices: working with a Unix shell, using Git, and basic Python commands (https://software-carpentry.org/lessons/). There is also a nice overview by the MolSSI group on scripting for scientific computing (https://education.molssi.org/python_scripting_cms/aio/index.html).
+- Familiarity with a standard command line editor such as Vim, Emacs, or Nano makes editing and working on remote clusters easier.
+- Most of our code will be in Python. You should familiarize yourself with PEP 8 guidelines (https://realpython.com/python-pep8/) and use tools like Pylint, Sublime Text’s AutoPEP8, or PyCharm to enforce good style. It can also be helpful to use optional type hints (https://docs.python.org/3/library/typing.html) so that others can more easily understand your code. Google has a comprehensive style guide for Python code here: http://google.github.io/styleguide/pyguide.html
+- While working in Jupyter notebooks / Jupyter Lab is a great way to analyze experiments and provide tutorials of code, rigorous testing and reproducible research is more easily conducted with a well-organized and documented codebase software repository. 
+- Using private repositories to store and update continuous work is a great way to keep a project backed up.
+- Best practices in software development can change, so we should all inform each other of useful resources, helpful packages, and tools.
