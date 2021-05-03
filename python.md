@@ -1,5 +1,9 @@
 We are using [Anaconda](https://www.anaconda.com/products/individual) for environment and [python](https://www.python.org/) package management.
 
+If you are interested in learning python through video classes: 
+
+Hebrew- 
+
 
 ### Coding Practices 
 - Software Carpentry workshops can help introduce you to some basic coding practices: working with a Unix shell, using Git, and basic Python commands (https://software-carpentry.org/lessons/). There is also a nice overview by the MolSSI group on scripting for scientific computing (https://education.molssi.org/python_scripting_cms/aio/index.html).
