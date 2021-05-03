@@ -51,6 +51,22 @@ After these steps, we advise you to watch
 *Tip: Open a new folder in Home named "Code" and save all your dowloads in there. </p>
 <ul>
 <li></li> <a href="http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/anacondaDeveloper.html">RMG-</a></p> Follow the instructions in the following link, start from point number 3.
+
+When you get to point number 6, please do them in a hidden folder that already exists at this point, named ".bashrc". </p>
+In order to see this file, press "Ctrl+H". It is possible to add the necessary commands by double clicking on the ".bashrc" file and editing it like you would any other file. Another way you can edit this file in from the terminal: </p>
+
+<code>~/your folder</code> in this case "Code" (make sure to save everything in this file). </p>
+
+<code>nano ~/.bashrc</code>. </p> 
+
+NOTE: The changes you make to ".bashrc" will be effecive only after closing and reopening the terminal or typing <code>nano source ~/.bashrc</code> in the terminal. </ br> 
+Don't forget to return to step 5. 
+
+When arrving to step 7, the command is <code>RMG-Py-Examples-rmg-super minimal</code> super minimal is the example we will be running on rmg. </ br> 
+Copy the file. Go back to the code, open a folder, name it "Runs" and in it open another one for this example. Cope and paste the specific file into the new folder in "Runs". Right click the file you copied and click "Open in terminal" or simply cd it. 
+
+<code>python ~/Code/RMG-Py/rmg.py input py </code>
+
 <li></li> <a href="https://reactionmechanismgenerator.github.io/ARC/installation.html">Arc</a></p>
 <li></li> <a href="https://reactionmechanismgenerator.github.io/T3/installation/">T3</a></p>
 
