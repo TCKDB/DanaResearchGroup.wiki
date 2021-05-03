@@ -59,10 +59,12 @@ In order to see this file, press "Ctrl+H". It is possible to add the necessary c
 
 <code>nano ~/.bashrc</code>. </p> 
 
-NOTE: The changes you make to ".bashrc" will be effecive only after closing and reopening the terminal or typing <code>nano source ~/.bashrc</code> in the terminal. </ br> 
+NOTE: The changes you make to ".bashrc" will be effecive only after closing and reopening the terminal or typing <code> source ~/.bashrc</code> in the terminal.
+
 Don't forget to return to step 5. 
 
-When arrving to step 7, the command is <code>RMG-Py-Examples-rmg-super minimal</code> super minimal is the example we will be running on rmg. </ br> 
+When arrving to step 7, the command is <code>RMG-Py-Examples-rmg-super minimal</code> super minimal is the example we will be running on rmg. 
+ 
 Copy the file. Go back to the code, open a folder, name it "Runs" and in it open another one for this example. Cope and paste the specific file into the new folder in "Runs". Right click the file you copied and click "Open in terminal" or simply cd it. 
 
 <code>python ~/Code/RMG-Py/rmg.py input py </code>
