@@ -36,6 +36,10 @@ For example, writing <code>N#N</code> gives:   <p><img alt="Image" title="icon" 
 </ul>
 For further <a href="https://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system">Examples</a> and applications of further molecule descriptions like: Aromaticity etc . 
 
-
+<p>Adjacency List:</p>
+<p>Letter explanations:</p>
+<p>u- unpaired electrons</p>
+<p>p- lone pairs</p>
+<p>c- formal charge</p>
 
 
