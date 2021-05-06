@@ -13,11 +13,28 @@ We should consider that some of the above conformers will have a different poten
 
 Typically, the first computational chemistry "jobs" we'll need to run are <u>optimizing the 3D geometry of different conformers</u> and <u>computing their respective energies</u>. Below we discuss these job types (refereed to as "opt" and "sp").
 
-## Single-point energy
+## Single-point energy ("sp")
 
-## 3D Geometry optimization
+A single-point (sp) energy calculation is "simple" in essence: it computes the potential energy (repulsion and attraction energies between the atoms of the molecule as well as the electronic energy) for some arrangement of atoms in space. The underlying molecule could be at any state, i.e., not necessarily at the energy well. Many of the following job types rely on performing many single-point energy calculations (opt, scan, IRC).
 
-## Frequencies
+## 3D Geometry optimization ("opt")
+
+A geometry optimization (minimization of energy) job uses many sp jobs and an optimization algorithm to identify the **localized** minimal energy well on the potential energy surface (PES).
+Note that the optimization could also be constrained if desired: A user may request to perform a constrained optimization job in which some degrees of freedom are kept constant (constrained), and all other degrees of freedom are allowed to "relax" and be optimized.
+
+## Frequencies ("freq")
+
+You can think of a frequencies job as identifying the frequencies of masses connected through springs as in classical mechanics, just to get an intuition. Of course, the computation we're actually doing utilizes quantum chemical principles and is not classic at all.
+
+Single atoms naturally have no frequencies.
+Linear molecules have `3N - 5` [degrees of freedom](https://en.wikipedia.org/wiki/Degrees_of_freedom_(physics_and_chemistry))
+and non-linear multi-atom molecules have `3N - 6` degrees of freedom.
+
+The number of frequencies a molecule has corresponds to the number of degrees of freedom it has.
+
+
+
+
 
 ## Internal rotor scans
 
