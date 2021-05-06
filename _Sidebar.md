@@ -22,11 +22,9 @@
 ### Theory
 - [[Quantum Mechanics|QM]]
 - [[Statistical Mechanics|Statmech]]
-- Electronic structure theory
-  - [[Concepts|electronic-structure-concepts]]
-  - [[Levels of theory|levels-of-theory]]
+- [[Job Types|job types]]
+- [[Methods and Levels of Theory|Methods and Levels of Theory]]
 - [[Kinetic modeling|kinetic-modeling]]
-- [[Computational Chemistry|Computational Chemistry]]
 
 ### How-to's
 - [[Installations|installations]]
