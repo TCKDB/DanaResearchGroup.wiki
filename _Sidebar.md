@@ -20,7 +20,6 @@
 - [[Random tips|tips]]
 
 ### Theory
-- [[Group Additivity|GAV]]
 - [[Quantum Mechanics|QM]]
 - [[Statistical Mechanics|Statmech]]
 - Electronic structure theory
