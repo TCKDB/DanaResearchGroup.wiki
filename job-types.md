@@ -45,7 +45,14 @@ The number of frequencies a molecule has corresponds to the number of degrees of
 
 
 
+E0
+ZPE
+ZPE correction factors
+scan symmetries
+1D scan
+2D scan
 
+RRHO
 
 
 
