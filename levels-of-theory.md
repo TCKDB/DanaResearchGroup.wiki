@@ -1,1 +1,0 @@
-SJK once told an audience that you know it's a high level of theory because there's a lot of letters in the method name.
