@@ -2,6 +2,7 @@
 
 ### Group Guide
 - [[Culture and Values|culture]]
+- [[New Members|Fisrt Steps]]
 - [[Roles in the group|roles]]
 - [[Conferences|conferences]]
 - [[Manuscripts|manuscripts]]
