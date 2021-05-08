@@ -2,7 +2,11 @@ We are using [Anaconda](https://www.anaconda.com/products/individual) for enviro
 
 If you are interested in learning python through video classes: 
 
-Hebrew- 
+<a href="https://campus.gov.il/course/course-v1-cs-gov_cs_selfpy101/
+">CAMPUS</a>- Python course in Hebrew. 
+
+<a href="https://www.udemy.com/courses/search/?price=price-free&q=python+&sort=relevance&src=ukw
+">UDEMY</a>- you can choose what course you want to learn, based on topics, level, language, ratings, video duration etc. NOTE: see price filter button, there are many free courses. 
 
 
 ### Coding Practices 
