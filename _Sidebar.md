@@ -32,5 +32,5 @@
 ### Check lists
 - [[Entering|entering]]
 - [[Learning skills|learning]]
-  - [[Routine software management|Routine-Software-Management]]
-  - [[Routine software management|Routine-Software-Management]]
+  - [[Two Dimentional Molecular Representation|Two Dimentional Molecular Representation]]
+  - [[Writing an ARC Repository|Writing an ARC Repository]]
