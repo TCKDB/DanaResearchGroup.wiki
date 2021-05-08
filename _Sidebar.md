@@ -32,3 +32,5 @@
 ### Check lists
 - [[Entering|entering]]
 - [[Learning skills|learning]]
+  - [[Routine software management|Routine-Software-Management]]
+  - [[Routine software management|Routine-Software-Management]]
