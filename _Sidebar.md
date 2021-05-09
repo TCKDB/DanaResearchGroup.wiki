@@ -27,6 +27,7 @@
 - [[Methods and Levels of Theory|Methods and Levels of Theory]]
 - [[Electronic structure software|ESS]]
 - [[Kinetic modeling|kinetic-modeling]]
+- [[Pressure dependence|PDep]]
 
 ### How-to's
 - [[Installations|installations]]
