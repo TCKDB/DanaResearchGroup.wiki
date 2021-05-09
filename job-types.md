@@ -40,12 +40,14 @@ The Morse potential for diatomic molecule is schematically drawn in the figure a
 
 `E0 + zero-point energy correction = ZPE`
 
-The software will compute a [Hessian matrix](https://en.wikipedia.org/wiki/Hessian_matrix), which is the matrix of second order partial derivatives of the energy with respect to the position of the atoms. The Hessian matrix is sometimes called the "force matrix" and is often used in geometry optimization ([energy minimization](https://en.wikipedia.org/wiki/Energy_minimization)). The eigenvalues from the Hessian matrix are then converted to the vibrational frequencies. We know that all second derivatives must be positive for a minimum (well), corresponding to positive eigenvalues. At a saddle point, one eigenvalue is negative, giving an imaginary frequency (a complex number). Such saddle points with imaginary frequencies represent reaction transition states.
+The electronic structure software (e.g., Gaussian, QChem, Psi4, etc.) will compute a [Hessian matrix](https://en.wikipedia.org/wiki/Hessian_matrix), which is the matrix of second order partial derivatives of the energy with respect to the position of the atoms. The Hessian matrix is sometimes called the "force matrix" and is often used in geometry optimization ([energy minimization](https://en.wikipedia.org/wiki/Energy_minimization)). The eigenvalues from the Hessian matrix are then converted to the vibrational frequencies. We know that all second derivatives must be positive for a minimum (well), corresponding to positive eigenvalues. At a saddle point, one eigenvalue is negative, giving an imaginary frequency (a complex number). Such saddle points with imaginary frequencies represent reaction transition states.
 
 
 ## Internal rotor scans
 
-why? some of the species population will be at other conformers. We should account for that.
+As note above under "conformers", we need to somehow consider that some population of the species has a different conformation than the lowest energy one. We account for that by performing scans of anharmonic modes and considering these scans in our statistical mechanics processing (in the thermodynamic molecular partition function). What are anharmonic modes? Any internal molecular mode of motion that is not well described by an harmonic oscillator (does not behave like a parabola).
+
+give graph examples
 
 what is a torsion definition mathematically?
 
