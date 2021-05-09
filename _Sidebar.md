@@ -25,6 +25,7 @@
 - [[Statistical Mechanics|Statmech]]
 - [[Job Types|job types]]
 - [[Methods and Levels of Theory|Methods and Levels of Theory]]
+- [[Electronic structure software|ESS]]
 - [[Kinetic modeling|kinetic-modeling]]
 
 ### How-to's
