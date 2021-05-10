@@ -23,8 +23,8 @@ The energy computed using the `sp` job is called `E0`.
 
 ## 3D Geometry optimization ("opt")
 
-A geometry optimization (minimization of energy) job uses many sp jobs and an optimization algorithm to identify the **localized** minimal energy well on the potential energy surface (PES).
-Note that the optimization could also be constrained if desired: A user may request to perform a constrained optimization job in which some degrees of freedom are kept constant (constrained), and all other degrees of freedom are allowed to "relax" and be optimized.
+A geometry optimization job uses many sp jobs and an optimization algorithm to identify the **localized** minimal energy well on the potential energy surface (PES).
+Note that the optimization could also be constrained if desired: A user may request to perform a constrained optimization job in which some degrees of freedom are kept constant (constrained), and all other degrees of freedom are allowed to "relax" and be optimized. For chemical species, we will optimize by minimization of the energy to obtain the local minimum. For transition states (TSs) we optimize to a saddle point, i.e., the optimization algorithm will search for a minimum energy is all modes of motion but one (the reaction coordinate) which should be a maximum. See some more discussion about TS below under Frequencies. When optimizing a TS, we will have to tell the [electronic structure software](ESS) that this is a TS by passing it a certain keyword.
 
 ## Frequencies ("freq")
 
@@ -40,16 +40,27 @@ The Morse potential for diatomic molecule is schematically drawn in the figure a
 
 `E0 + zero-point energy correction = ZPE`
 
-The electronic structure software (e.g., Gaussian, QChem, Psi4, etc.) will compute a [Hessian matrix](https://en.wikipedia.org/wiki/Hessian_matrix), which is the matrix of second order partial derivatives of the energy with respect to the position of the atoms. The Hessian matrix is sometimes called the "force matrix" and is often used in geometry optimization ([energy minimization](https://en.wikipedia.org/wiki/Energy_minimization)). The eigenvalues from the Hessian matrix are then converted to the vibrational frequencies. We know that all second derivatives must be positive for a minimum (well), corresponding to positive eigenvalues. At a saddle point, one eigenvalue is negative, giving an imaginary frequency (a complex number). Such saddle points with imaginary frequencies represent reaction transition states.
+The electronic structure software (e.g., Gaussian, QChem, Psi4, etc.) will compute a [Hessian matrix](https://en.wikipedia.org/wiki/Hessian_matrix), which is the matrix of second order partial derivatives of the energy with respect to the position of the atoms. The Hessian matrix is sometimes called the "force matrix" and is often used in geometry optimization ([energy minimization](https://en.wikipedia.org/wiki/Energy_minimization)). The eigenvalues from the Hessian matrix are then converted to the vibrational frequencies. We know that all second derivatives must be positive for a minimum (well), corresponding to positive eigenvalues. At a saddle point (a TS), one eigenvalue is negative, giving an imaginary frequency (a complex number). Such saddle points with imaginary frequencies represent reaction transition states.
 
 
 ## Internal rotor scans
 
-As noted above under "conformers", we need to somehow consider that some population of the species has a different conformation than the lowest energy one. We account for that by performing scans of anharmonic modes and considering these scans in our statistical mechanics processing (in the thermodynamic molecular partition function). What are anharmonic modes? Any internal molecular mode of motion that is not well described by an harmonic oscillator (does not behave like a parabola). These modes include internal rotations (torsion or [dihedral](https://en.wikipedia.org/wiki/Dihedral_angle) angles), [ring puckering](https://doi.org/10.1021/acs.jcim.0c01144), and [inversions](https://en.wikipedia.org/wiki/Nitrogen_inversion).
+As noted above under "conformers", we need to consider that some population of the species is at a different conformation than the lowest energy one. We will account for that by performing scans of anharmonic modes and considering these scans in our [statistical mechanics](Statmech) processing (in the thermodynamic molecular partition function). What are anharmonic modes? Any internal molecular mode of motion that is not well described by an harmonic oscillator (does not behave like a parabola). These modes include internal rotations (torsion or [dihedral](https://en.wikipedia.org/wiki/Dihedral_angle) angles), [ring puckering](https://doi.org/10.1021/acs.jcim.0c01144), and [inversions](https://en.wikipedia.org/wiki/Nitrogen_inversion).
 
-give graph examples
+Mathematically, a dihedral angle (or a torsion) is defined as the angle between two planes. Three points in space which are not on a straight line form a plane. If we have four atoms, A-B-C-D, atoms A-B-C form plane 1, and atoms B-C-D form plane 2 (if they’re not on a straight line). Thus these four atoms define a dihedral angle. This pure mathematical point of view is not always intuitive, and it’s easier to think of a torsion in a molecule as two “handles” that one can grab in both hands and turn them in different directions. For example, consider atoms 9, 1, 2, 3 in the ethanol conformers depicted above. To attain conformers number 2 and 3 starting from conformer number 1 (counting from left), one needs to hold the bond between 9-1 and the bond between 2-3 to keep the rest of the molecule in place, and rotate them relative to each other. The actual motion is around bond 1-2 in the middle. This describes the “OH” internal rotor. The forth ethanol conformer above is attained by rotating the CH3 internal rotor (e.g., atoms 1-2-3-6). See the animation below of a rotating internal CH3 rotor (it is shown in a transition state, but that’s not important for now).
 
-what is a torsion definition mathematically?
+
+* Give gif of internal methyl rotation
+
+
+Next, we’d like to plot the potential energy of the species vs. the torsional dihedral angle. Below are several examples of such internal rotation scans. We call these 1D scans, since only one torsion was modifies.
+
+
+* give graph examples with cos and Fourier fits
+
+
+Sometimes (often?) two or more internal rotors are “conjugated”, i.e., there are significant internal molecular forces between parts of the molecule (usually attraction forces such as hydrogen bonds) that cause another rotor to move as you move 
+
 
 resolution: 10 degrees is acceptable, 8 degrees is recommended for the algorithm to automatically identify the symmetry for you.
 
@@ -70,6 +81,8 @@ Hessian, neg eigenvalue, Fourier transport of eigenvalues
 TS should have one and only one imaginary freq
 
 displacement normal mode
+
+Conjugation and ND
 
 ## IRC
 
