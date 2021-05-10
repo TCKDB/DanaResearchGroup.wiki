@@ -13,7 +13,6 @@
   - [[Python|python]]
   - [[bash|bash]]
   - [[git|git]]
-  - [[HTCondor|htcondor]]
 - [[Servers|servers]]
 - Software
   - [[Routine software management|Routine-Software-Management]]
