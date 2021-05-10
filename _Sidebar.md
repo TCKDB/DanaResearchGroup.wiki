@@ -6,7 +6,6 @@
 - [[Roles in the group|roles]]
 - [[Conferences|conferences]]
 - [[Manuscripts|manuscripts]]
-- [[Servers|servers]]
 
 ### Tools
 - [[Resources|resources]]
@@ -15,9 +14,11 @@
   - [[bash|bash]]
   - [[git|git]]
   - [[HTCondor|htcondor]]
+- [[Servers|servers]]
 - Software
   - [[Routine software management|Routine-Software-Management]]
   - [[Development Environments|Integrated-Development-Environments-(IDEs)-and-Editors]]
+  - [[Two Dimentional Molecular Representation|Two Dimentional Molecular Representation]]
 - [[Random tips|tips]]
 
 ### Theory
@@ -34,6 +35,3 @@
 
 ### Check lists
 - [[Entering|entering]]
-- [[Learning skills|learning]]
-  - [[Two Dimentional Molecular Representation|Two Dimentional Molecular Representation]]
-  - [[Writing an ARC Repository|Writing an ARC Repository]]
