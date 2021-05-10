@@ -1,10 +1,51 @@
 ## Atlas
+ 
+#
+<h2>Connecting to Atlas</h2>
+<p>In the terminal write: <code>ssh [username]@tech-ui01.hep.technion.ac.il</code> </p>
+The first time you access the server, it ask if you are sure, type "yes". 
+
+<p>In this point you will be asked for a password, this is the password you recieved in the intro meeting to Atlas, if you don't know it, ask one of the group members. This password needs to be changed up to a week after your user is opened.</p>
+
+<p><strong>How to change the password</strong></p>
+Once connected to the server, type <code>passwd</code>. 
+<p>You will be asked to write your "current LDAP password", this is the default that needs to be changed.</p>
+Afterwards, choose a new password. 
+
+NOTE: Don't worry if nothing appears on the screen when typing passwords, it recieves what you wrote (just press ENTER wheb you are done). 
+
+<p><strong>Logging out of the server:</strong> write <code>logout</code></p>
+
+Next, open your 'File browser'. 
+on the left bottom you will see <code>+ Other Locations </code> on the side bottom, in the blank box next to <code>Connect to Server</code> 
 
 Replace `[user]` with your actual username:
 
 - Home: sftp://`[user]`@tech-ui01.hep.technion.ac.il/srv01/technion/`[user]`  -  put your Code repos here
+
+Right click on the orange line (you will see its named after your server account), click "add bookmark" and rename "Atlas home". 
+
 - Local: sftp://`[user]`@tech-ui01.hep.technion.ac.il/Local/ce_dana  -  not everyone at the group has access
 - Storage: sftp://`[user]`@tech-ui01.hep.technion.ac.il/storage/ce_dana/`[user]`  - run jobs from here
+
+
+
+<strong>How to create an RSA SSH key
+</strong>
+
+<p>In the terminal: <code>ssh-keygen -t rsa"</code></p>
+After entering this command, enter again, the files will be saved in the default -this is recommended. 
+Now you will be asked to provide a passphrase, choose any passphrase you desire. 
+
+Access the .ssh folder on your computer, and copy the public file (ends in .pub) to the .ssh folder on the server. 
+
+In the terminal, write <code>ssh-copy-id</code> 
+
+log into the server: <code>ssh [username]@tech-ui01.hep.technion.ac.il</code> - will ask for passphrase once. 
+
+By doing this you will no longer be needed to provide passwords when connecting to the server. 
+
+
 
 
 HTCondor is not really a "language", but we need to document somewhere the commands that HTCondor accepts.
@@ -20,6 +61,4 @@ Some HTCondor commands:
 Tips:
 If the HTCondor submit file calls an external script to run (e.g., `submit.sh`), make sure that external script is executable (e.g., by `chmod u+x /srv01/technion/user/path...to...file/submit.sh`)
 
-How to change the password (passwd)
 
-How to create an RSA SSH key
