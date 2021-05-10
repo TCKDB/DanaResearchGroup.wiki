@@ -45,7 +45,7 @@ The electronic structure software (e.g., Gaussian, QChem, Psi4, etc.) will compu
 
 ## Internal rotor scans
 
-As note above under "conformers", we need to somehow consider that some population of the species has a different conformation than the lowest energy one. We account for that by performing scans of anharmonic modes and considering these scans in our statistical mechanics processing (in the thermodynamic molecular partition function). What are anharmonic modes? Any internal molecular mode of motion that is not well described by an harmonic oscillator (does not behave like a parabola).
+As noted above under "conformers", we need to somehow consider that some population of the species has a different conformation than the lowest energy one. We account for that by performing scans of anharmonic modes and considering these scans in our statistical mechanics processing (in the thermodynamic molecular partition function). What are anharmonic modes? Any internal molecular mode of motion that is not well described by an harmonic oscillator (does not behave like a parabola). These modes include internal rotations (torsion or [dihedral](https://en.wikipedia.org/wiki/Dihedral_angle) angles), [ring puckering](https://doi.org/10.1021/acs.jcim.0c01144), and [inversions](https://en.wikipedia.org/wiki/Nitrogen_inversion).
 
 give graph examples
 
