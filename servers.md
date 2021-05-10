@@ -20,3 +20,6 @@ Some HTCondor commands:
 Tips:
 If the HTCondor submit file calls an external script to run (e.g., `submit.sh`), make sure that external script is executable (e.g., by `chmod u+x /srv01/technion/user/path...to...file/submit.sh`)
 
+How to change the password (passwd)
+
+How to create an RSA SSH key
