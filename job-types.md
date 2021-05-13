@@ -40,7 +40,9 @@ The Morse potential for diatomic molecule is schematically drawn in the figure a
 
 `E0 + zero-point energy correction = ZPE`
 
-The electronic structure software (e.g., Gaussian, QChem, Psi4, etc.) will compute a [Hessian matrix](https://en.wikipedia.org/wiki/Hessian_matrix), which is the matrix of second order partial derivatives of the energy with respect to the position of the atoms. The Hessian matrix is sometimes called the "force matrix" and is often used in geometry optimization ([energy minimization](https://en.wikipedia.org/wiki/Energy_minimization)). The eigenvalues from the Hessian matrix are then converted to the vibrational frequencies. We know that all second derivatives must be positive for a minimum (well), corresponding to positive eigenvalues. At a saddle point (a TS), one eigenvalue is negative, giving an imaginary frequency (a complex number). Such saddle points with imaginary frequencies represent reaction transition states.
+The electronic structure software (e.g., Gaussian, QChem, Psi4, etc.) will compute a [Hessian matrix](https://en.wikipedia.org/wiki/Hessian_matrix), which is the matrix of second order partial derivatives of the energy with respect to the position of the atoms. The Hessian matrix is sometimes called the "force matrix" and is often used in geometry optimization ([energy minimization](https://en.wikipedia.org/wiki/Energy_minimization)). The eigenvalues from the Hessian matrix are then converted to the vibrational frequencies. We know that all second derivatives must be positive for a minimum (well), corresponding to positive eigenvalues. At a saddle point (a TS), one eigenvalue is negative, giving an imaginary frequency (a complex number). Such saddle points with exactly one imaginary frequencies represent reaction transition states.
+
+Each frequency has a "normal mode", that is an X-Y-Z direction in space for each atom in the molecule along which this particular vibration causes motions. We call this the "displacement normal mode", and this is how we can visuallize the vibrations.
 
 
 ## Internal rotor scans
@@ -49,47 +51,34 @@ As noted above under "conformers", we need to consider that some population of t
 
 Mathematically, a dihedral angle (or a torsion) is defined as the angle between two planes. Three points in space which are not on a straight line form a plane. If we have four atoms, A-B-C-D, atoms A-B-C form plane 1, and atoms B-C-D form plane 2 (if they’re not on a straight line). Thus these four atoms define a dihedral angle. This pure mathematical point of view is not always intuitive, and it’s easier to think of a torsion in a molecule as two “handles” that one can grab in both hands and turn them in different directions. For example, consider atoms 9, 1, 2, 3 in the ethanol conformers depicted above. To attain conformers number 2 and 3 starting from conformer number 1 (counting from left), one needs to hold the bond between 9-1 and the bond between 2-3 to keep the rest of the molecule in place, and rotate them relative to each other. The actual motion is around bond 1-2 in the middle. This describes the “OH” internal rotor. The forth ethanol conformer above is attained by rotating the CH3 internal rotor (e.g., atoms 1-2-3-6). See the animation below of a rotating internal CH3 rotor (it is shown in a transition state, but that’s not important for now).
 
+Below are examples for internal rotations in a species. This species is a transition state (can you spot the reactive region?), and we can see two different methyl (-CH3) internal rotation modes. Every single-bond could potentially be considered as an axis for a hindered rotation motion, we only present two here.
 
 ![rotor1](https://github.com/TCKDB/DanaResearchGroup/blob/main/grf/TS7_s_1.gif)
 
 ![rotor1](https://github.com/TCKDB/DanaResearchGroup/blob/main/grf/TS7_s_2.gif)
 
 
-Next, we’d like to plot the potential energy of the species vs. the torsional dihedral angle. Below are several examples of such internal rotation scans. We call these 1D scans, since only one torsion was modifies.
+Next, we’d like to plot the potential energy of the species vs. the torsional dihedral angle. Below are several examples of such internal rotation scans. We call these 1D scans, since only one torsion was modifies. Here are examples of two separate 1D scans for ethylamine (SMILES `CCN`):
 
+![rotor1](https://github.com/TCKDB/DanaResearchGroup/blob/main/grf/NCC_rotors.png)
 
-* give graph examples with cos and Fourier fits
+These graphs shoe the potential energy (in kcal/mol) vs. the dihedral angle in radians (0-360 degrees). The scan on the left shows the NH2 rotor scan, and the scan on the right shows the CH3 rotor scan (how can we tell that? look at the symmetry). The black symbols are the actual calculations. The red and blue curves are fits using cosines or a Fourier series, respectively. See how the cosine fit fails to capture the middle peak on the left (the NH2 rotor) - the cosine fit only works for symmetric rotors. In these figures we used a resolution of 10 degrees (36 points), which is widely practiced in the literature. However, it is better to use a higher resolution of 8 degrees (45 points) to assist the algorithms in automatically identifying the symmetries of the peaks (although it a more expensive in terms of the computations needed).
 
+Sometimes (often?) two or more internal rotors are “conjugated”, i.e., there are significant internal molecular forces between parts of the molecule (usually attraction forces such as hydrogen bonds) that cause another internal rotor to rotate along with the one we scan. When rotors are conjugated, we need to scan them together, e.g., in 2D. ARC can do these scans for us, but they are currently not taken into account when computing thermodynamic properties (work in progress). Here's an example for a 2D scan of ethanol (CH3CH2OH):
 
-Sometimes (often?) two or more internal rotors are “conjugated”, i.e., there are significant internal molecular forces between parts of the molecule (usually attraction forces such as hydrogen bonds) that cause another rotor to move as you move 
+![rotor1](https://github.com/TCKDB/DanaResearchGroup/blob/main/grf/EtOH_2D_scan.png)
 
+In this 2D scan, the X axis represents the CH3 rotor, and the Y axis represents the OH rotor. See how the data on the X axis repeats itself three times: indeed the CH3 rotor has an internal symmetry number of 3.
 
-resolution: 10 degrees is acceptable, 8 degrees is recommended for the algorithm to automatically identify the symmetry for you.
-
-1D scan images
-2D scan images
-1D cross section of the 2D plot
-
-"hindered internal rotor", "free rotor"
-
-symmetry, and is OH in ethanol symmetric? symmetric, but doesn't repeat itself
-
-frequency scaling factor
-
-projecting freqs out
-
-Hessian, neg eigenvalue, Fourier transport of eigenvalues
-
-TS should have one and only one imaginary freq
-
-displacement normal mode
-
-Conjugation and ND
+We call these internal rotors "hindered rotors", meaning that there is some barrier for rotation, and the motion could be back and forth within a certain energy well, and once in a while the rotor could accumulate enough energy to pass the barrier. There's another kind of rotor called "free rotor" where the barrier for rotation is negligible.
 
 ## IRC
 
-Intrinsic reaction coordinate (IRC) is a calculation that slightly perturbes a TS in both directions of the displacement normal mode corresponding to the imaginary frequency and optimizes each of the two resulting geometries into wells. We then get the result of the lowest energy path that connects the TS to the reactants and products well. This method allow us to make sure that our TS geometry really corresponds to the reaction we care about.
+Intrinsic reaction coordinate (IRC) is a calculation that slightly perturbes a TS in both directions of the displacement normal mode corresponding to the imaginary frequency and optimizes each of the two resulting geometries into wells. We then get the result of the lowest energy path that connects the TS to the reactants and products well. This method allows us to make sure that our TS geometry really corresponds to the reaction we care about. Here are two visualizations of TSs:
 
+![rotor1](https://github.com/TCKDB/DanaResearchGroup/blob/main/grf/IRC_1.gif)
+
+![rotor1](https://github.com/TCKDB/DanaResearchGroup/blob/main/grf/IRC_2.gif)
 
 
 ## stability
@@ -97,7 +86,9 @@ Intrinsic reaction coordinate (IRC) is a calculation that slightly perturbes a T
 This is a check that verifies whether the electronic structure is stable. This calculation will try to find whether an electron can be populated in a lower molecular orbital. If it finds one, this means that our original electronic structure wasn't the ground state we usually try to capture, but rather an electronically excited state.
 
 
-## composite
+## Composite
+
+A composite method is a recipe that specifies which level of theory to use per [job type](https://github.com/TCKDB/DanaResearchGroup/wiki/job-types). Only the [Gaussian](https://gaussian.com/) software supports composite methods. For example, a common and well-known composite method is `CBS-QB3`, you can read about it [here](https://doi.org/10.1063/1.477924) and [here](https://doi.org/10.1063/1.2335438).
 
 only in Gaussian, CBS-QB3, G4
 
