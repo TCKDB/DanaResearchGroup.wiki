@@ -199,7 +199,7 @@ You need to clone your git repositories into a `Code` folder (with capital `C`) 
 
 ### So what do these shortcuts actually do?
 
-All lines preceded by `#` are comments andnot executed.
+All lines preceded by `#` are comments and not executed.
 
 The first block (`conda initialize`) is automatically created as part of a `conda` installation and intiaizes the use of `conda`.
 Don't worry about the details as you should neither need to edit nor write this section.
