@@ -204,6 +204,22 @@ You need to clone your git repositories into a `Code` folder (with capital `C`) 
 
 ## Running RMG on Atlas
 
+Assuming you've set up the proper aliases on Atlas (the `.bash_aliases` file), you'll now need three files to spawn an RMG run:
+
+- `submit.sub` - A submit script that tells the server how many resources (CPU, memory) to allocate and what to run.
+- `job.sh` - A short scripts that tells the server how to run RMG.
+- `input.py` - The RMG input file that tells RMG which system to generate a model for.
+
+You can find examples for these files [here](https://github.com/TCKDB/DanaResearchGroup/tree/main/scripts/Atlas/RMG).
+
+If you'd like to run RMG on several CPUs in parallel, make sure to request the corrent amount of resources (CPUs, memory) in the submit script, and modify the execution line in the `job.sh` file to the following:
+
+`python $rmgpy_path/rmg.py -n <Max number of processes allowed> input.py`
+
+Change "`<Max number of processes allowed>`" to the number of processors you'd like, e.g., `8`.
+
+See more information about running RMG in parallel [here](http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/running.html#details-on-the-multiprocessing-implementation).
+
 ## Running ARC on Atlas
 
 ## Running T3 on Atlas
