@@ -199,7 +199,36 @@ You need to clone your git repositories into a `Code` folder (with capital `C`) 
 
 ### So what do these shortcuts actually do?
 
-...TBC...
+All lines preceded by `#` are comments andnot executed.
+
+The first block (`conda initialize`) is automatically created as part of a `conda` installation and intiaizes the use of `conda`.
+Don't worry about the details as you should neither need to edit nor write this section.
+
+Next, grouped by program (for readability only) we set a series of _system-dependent_ variables that we need to run those programs properly.
+
+For setting variables in `BASH`, there is no space aroud the `=`.
+Looking at the first line for `RMG`, we see `export rmgpy_path='/srv01/technion/[username]/Code/RMG-Py/'`: this creates a variable `rmgpy_path`, which is a string with the value `/srv01/technion/[username]/Code/RMG-Py/`.
+By prefacing the assignation with `export` we make the variable available outside of the `.bashrc` script (it is global in scope).
+
+Considering now the third line, `export PYTHONPATH=$PYTHONPATH:/srv01/technion/[username]/Code/RMG-Py/`, `$PYTHONPATH` is how we refer to the existing `PYTHONPATH` variable in `BASH` - we use `$` to indicate that it is a variable name.
+In this command, we globally set (`export`) the variable `PYTHONPATH` to its previous value (`$PYTHONPATH`) appended by `:/srv01/technion/[username]/Code/RMG-Py/`.
+This is a common formulation with the variables `$PATH` and `$PYTHONPATH`.
+These variables are strings which contain colon (`:`) separated lists of directories in which we search for executables when making calls.
+The locations are searched in the order in which they appear in the list.
+Practically, this means that in using `conda` we have multiple installations of `python` on our system (and probably some other programs, too) and so we will have different _environment variables_ in our different `conda` environments pointing the computer to the right executables for our needs.
+
+After that, we have a block of `# personalized aliases`.
+Aliases are shortcuts are session-specific to map a new name to an existing command, typically to provide a short name to a longer command that is executed frequently.
+Looking at the first one, `alias rc='source ~/.bashrc'`, we could execute `source ~/.bashrc` at the command prompt to (re)run the `.bashrc`.
+Since we're developers and we might wantto make changes to our `.bashrc` "on-the-fly", it's nice to have a shortcut to do that, which we have aliased to `rc`.
+Right below that, we have also created an alias for editing the `.bashrc` in the terminal with both `alias rce='nano ~/.bashrc'` and `alias erc='nano ~/.bashrc'`.
+Both aliases (`rce` and `erc`) execute the same command: `nano ~/.bashrc`.
+
+If you find yourself routinely executing the same long command, you can add your own aliases, including ones that substitute for only a partial command, e.g. without the target file.
+An example of this is aliasing a function to itself with options that you want to bepart of the default behavior, like adding color-coded output to the `ls` command (`alias ls='ls --color=auto'`) or automatically executing `colordiff` whenever `diff` is used to view the differences between files (`alias diff='colordiff'`).
+In both cases, the aliased command may then be followed by additional options or arguments,just like if you hadtyped the whole long command in the alias.
+
+Finally, it is possible to put variables inside aliases, e.g. `alias rce='${EDITOR} ~/.bashrc'` where we have previously set the variable `EDITOR` to the program we wish to use to edit text files, instead of hard-coding `nano` or `vim`, etc. into the alias, as above.
 
 
 ## Running RMG on Atlas
