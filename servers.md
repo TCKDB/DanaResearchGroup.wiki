@@ -191,5 +191,13 @@ alias st='condor_q -cons "Member(Jobstatus,{1,2})" -af:j "{\"0\",\"P\",\"R\",\"X
 alias runs='cd /storage/ce_dana/alongd/runs'
 ```
 
+You can also download this file straight from here.
 
+Do not forget to change all `[username]` occurrences with your actual username.
+
+You need to clone your git repositories into a `Code` folder (with capital `C`) under **Home** for these commands to work properly.
+
+So what do these shortcuts do?
+
+TBC...
 
