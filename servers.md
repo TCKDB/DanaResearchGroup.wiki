@@ -197,6 +197,31 @@ Do not forget to change all `[username]` occurrences with your actual username.
 
 You need to clone your git repositories into a `Code` folder (with capital `C`) under **Home** for these commands to work properly.
 
+### How to use these shortcuts (aliases)?
+
+These commands are useful and will save you time, it's worth learning and using them.
+
+Typing `rc` will "source" the `.bashrc` file. Do this if you update `.bashrc` or `.bash_aliases`, and you'd like the changes to be in effect immediately (otherwise, they'll only affect newly opened terminal windows)
+
+Typing `erc` (or `rce`) will open an editor and allow you to edit the `.bashrc` file
+
+Activate the RMG, ARC, TCKDB, T3, or RMG conda environments by typing `rmge`, `arce`, `tcke`, `t3e`, or `rmge`, respectively.
+
+Deactivate a conda environment you are on by typing `deact`.
+
+Change directory to the Code directories of RMG-Py, RMG-database, ARC, T3, TCKDB, by typing `rmgcode`, `dbcode`, `arcode`, t3code`, or `tckcode`, respectively. Remember you can start typing just `rmgc` and press Tab and it will autocomplete you to `rmgcode`.
+
+Run RMG, Arkane, ARC, or T3 by typing `rmg`, `arkane`, `arc`, or `t3`, respectively.
+
+Execute tests for T3 or TCKDB by typing `tst`.
+
+Submit a job on the server by typing `sb`.
+
+Check the status of a job on the server by typing `st`.
+
+Change directory to your runs folder under Storage by typing `runs`.
+
+
 ### So what do these shortcuts actually do?
 
 All lines preceded by `#` are comments and not executed.
