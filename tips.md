@@ -17,6 +17,11 @@ Any file or folder that begin with a period `.` are "hidden". To see them, open 
 - When typing in a terminal, you can use the arrows on the keyboard to go up/down in the history of commands you already typed. THis is especially convenient to restore long commands you previously wrote.
 - Pressing `Tab` on the keyboard will auto-complete commands and file paths. Try writing just `cd Co` and then press `Tab`. It will autocomplete your command into `cd Code` if you already created the `Code` folder. This is very useful when you need to type paths to specific files or folders and you'd like top make sure the path is correct.
 
+### Files browser
+
+#### Tabs
+
+You can open multiple tabs (just like when you serf the internet in a browser like Firefox) in your Files browser window. This is very convenient when working with two or more locations simultaneously instead of changing folders back and forth. Just press Ctrl + T in a Files browser window to open a new tab.
 
 ## Computational tools
 
