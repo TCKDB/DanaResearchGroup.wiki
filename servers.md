@@ -101,6 +101,21 @@ To make your work much smoother, consider making the following modifications to 
 
 Login into atlas. Type 'nano ~/.bashrc`. Use only the keyboard (not the mouse) to navigate the file. You can use the arrows and the PageUp/PageDown keys.
 
+First, modify the lines
+
+```
+# If not running interactively, don't do anything
+[ -z "$PS1" ] && return
+```
+
+that are relatively at the top of the file. Just add another `#` before the second line, so you should get:
+
+```
+# If not running interactively, don't do anything
+#[ -z "$PS1" ] && return
+```
+
+This will allow the `.bashrc` file to function even inside jobs you submit to the server (important).
 
 
 
