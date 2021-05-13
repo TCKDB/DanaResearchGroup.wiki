@@ -1,20 +1,24 @@
-## Atlas
- 
-#
-<h2>Connecting to Atlas</h2>
-<p>In the terminal write: <code>ssh [username]@tech-ui01.hep.technion.ac.il</code> </p>
-The first time you access the server, it ask if you are sure, type "yes". 
+# Atlas
 
-<p>In this point you will be asked for a password, this is the password you recieved in the intro meeting to Atlas, if you don't know it, ask one of the group members. This password needs to be changed up to a week after your user is opened.</p>
+The main server our group uses is called Atlas. It is part of the [Atlas Experiment](https://atlas.cern/) in which the Technion takes part.
+ 
+## Connecting to Atlas
+Open a terminal and type `ssh [username]@tech-ui01.hep.technion.ac.il`
+Don't forget to replace `[username]` (don't keep the brackets `[`, `]`) with your actual username on this server.
+The first time you access the server, your computer will ask you if you're sure, since it still does not recognizes this server. Type "yes", and it will remember it from now on.
+
+<p>At this point you will be asked for a password, this is the temporary password you received in the intro meeting to Atlas. If you don't know it, ask one of the group members. This password needs to be changed within a week. So do it now.</p>
 
 <p><strong>How to change the password</strong></p>
 Once connected to the server, type <code>passwd</code>. 
-<p>You will be asked to write your "current LDAP password", this is the default that needs to be changed.</p>
-Afterwards, choose a new password. 
+<p>You will be asked to write your "current LDAP password", this is the temporary password that needs to be changed.</p>
+Afterwards, choose a new password. You'll need to type it twice for verification.
 
-NOTE: Don't worry if nothing appears on the screen when typing passwords, it recieves what you wrote (just press ENTER wheb you are done). 
+NOTE: Don't worry if nothing appears on the screen when typing passwords, it receives what you wrote (just press ENTER when you are done). 
 
-<p><strong>Logging out of the server:</strong> write <code>logout</code></p>
+<p><strong>Logging out of the server:</strong></p>
+
+To logout, simply type <code>logout</code> and hit Enter. The terminal will remain open, but new commands will be executed on your local computer and not on the server.
 
 Next, open your 'File browser'. 
 on the left bottom you will see <code>+ Other Locations </code> on the side bottom, in the blank box next to <code>Connect to Server</code> 
