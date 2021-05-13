@@ -1,7 +1,20 @@
 # Atlas
 
 The main server our group uses is called Atlas. It is part of the [Atlas Experiment](https://atlas.cern/) in which the Technion takes part.
- 
+
+## The structure of the Atlas server
+
+Atlas has a unique folder structure that we need to follow. We were asked by the administrator not to install any software (other than git repositories we **develop** and need to work on specific git branches). If you're in doubt consult a group member before installing simething yourself.
+
+Atlas has three main parent folders:
+
+- Home (`/srv01/technion/[username]`): This is where you login at first. Here you will create a `Code` folder, and clone our git repositories (RMG, ARC, etc.). You have 10 GB of disk space, anything you put here is also backed up periodically by the server admin.
+- Storage (`/storage/ce_dana/[username]`): This is where you will actually upload and download files. Here you will create a `runs` folder with additional organized sub folders to execute jobs on the server. This section of the server is **not backed up**. Keep that in mind, you may want to always download important outputs of jobs you run.
+- Local (`/Local/ce_dana`): This is where we put software installation files. You do not have write access to this folder, only the server admin and one designated group member can install software here. Don't worry, you will be able to run the software we install it (you have "read access").
+
+We emphasize again: we were asked by the server admin to not install any software ourselves. Please adhere to this instruction.
+
+
 ## Connecting to Atlas
 
 Open a terminal and type `ssh [username]@tech-ui01.hep.technion.ac.il`
@@ -39,7 +52,7 @@ It's more convenient, but more importantly it will allow you copy of ARC to auto
 - Log into the server: `ssh [username]@tech-ui01.hep.technion.ac.il`. It will ask you for your passphrase once.
 - Test that this works by typing 'logout' and then logging in back again. The server should not ask you for your password anymore during login.
 
-If you're curious to know what we did here, read [this](https://en.wikipedia.org/wiki/Ssh-keygen).
+If you're curious to know what SSH keys are, read [this](https://en.wikipedia.org/wiki/Ssh-keygen).
 
 ## Access files on the server
 
