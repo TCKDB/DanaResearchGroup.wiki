@@ -1,5 +1,12 @@
 ## Linux/Ubuntu
 
+### Create new files
+
+From the terminal, create a new file using the [touch](https://linuxize.com/post/create-a-file-in-linux/) command.
+
+From the Files browser, add empty file templates to the `Home/Templates` folder. For example, copy any file to that folder, rename it to `new.txt`, and change its content so it just contain a couple of empty lines.
+Next, from any folder you can right click and select "New Document" and the template you chose. You can make as many templates as you want and as sophisticated as you want.
+
 ### Hidden files
 
 Any file or folder that begin with a period `.` are "hidden". To see them, open your file browser (Files), and press Ctrl + H. Pressing Ctrl + H again will hide them again.
