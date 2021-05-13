@@ -209,7 +209,7 @@ Activate the RMG, ARC, TCKDB, T3, or RMG conda environments by typing `rmge`, `a
 
 Deactivate a conda environment you are on by typing `deact`.
 
-Change directory to the Code directories of RMG-Py, RMG-database, ARC, T3, TCKDB, by typing `rmgcode`, `dbcode`, `arcode`, t3code`, or `tckcode`, respectively. Remember you can start typing just `rmgc` and press Tab and it will autocomplete you to `rmgcode`.
+Change directory to the Code directories of RMG-Py, RMG-database, ARC, T3, TCKDB, by typing `rmgcode`, `dbcode`, `arcode`, `t3code`, or `tckcode`, respectively. Remember you can start typing just `rmgc` and press Tab and it will autocomplete you to `rmgcode`.
 
 Run RMG, Arkane, ARC, or T3 by typing `rmg`, `arkane`, `arc`, or `t3`, respectively.
 
