@@ -8,11 +8,14 @@ Atlas has a unique folder structure that we need to follow. We were asked by the
 
 Atlas has three main parent folders:
 
-- Home (`/srv01/technion/[username]`): This is where you login at first. Here you will create a `Code` folder, and clone our git repositories (RMG, ARC, etc.). You have 10 GB of disk space, anything you put here is also backed up periodically by the server admin.
-- Storage (`/storage/ce_dana/[username]`): This is where you will actually upload and download files. Here you will create a `runs` folder with additional organized sub folders to execute jobs on the server. This section of the server is **not backed up**. Keep that in mind, you may want to always download important outputs of jobs you run.
-- Local (`/Local/ce_dana`): This is where we put software installation files. You do not have write access to this folder, only the server admin and one designated group member can install software here. Don't worry, you will be able to run the software we install it (you have "read access").
+- **Home** (`/srv01/technion/[username]`): This is where you login at first. Here you will create a `Code` folder, and clone our git repositories (RMG, ARC, etc.). You have 10 GB of disk space, anything you put here is also backed up periodically by the server admin.
+- **Storage** (`/storage/ce_dana/[username]`): This is where you will actually upload and download files. Here you will create a `runs` folder with additional organized sub folders to execute jobs on the server. This section of the server is **not backed up**. Keep that in mind, you may want to always download important outputs of jobs you run.
+- **Local** (`/Local/ce_dana`): This is where we put software installation files. You do not have write access to this folder, only the server admin and one designated group member can install software here. Don't worry, you will be able to run the software we install it (you have "read access").
 
-We emphasize again: we were asked by the server admin to not install any software ourselves. Please adhere to this instruction.
+### We emphasize again two things:
+
+- Only run jobs from **Storage**, _not_ from **Home**.
+- Do not install any software yourself.
 
 
 ## Connecting to Atlas
@@ -56,25 +59,30 @@ If you're curious to know what SSH keys are, read [this](https://en.wikipedia.or
 
 ## Access files on the server
 
-Next, open your 'File browser'. 
-on the left bottom you will see <code>+ Other Locations </code> on the side bottom, in the blank box next to <code>Connect to Server</code> 
+You could upload and download files straight from the terminal. However, this is not very convenient. Here, we'll guide you how to conveniently transfer files between your computer and the server.
 
-Replace `[user]` with your actual username:
+First, open your Files browser.
+On the left bottom you will see `+ Other Locations`. Click it.
 
-- Home: sftp://`[user]`@tech-ui01.hep.technion.ac.il/srv01/technion/`[user]`  -  put your Code repos here
+A new box will open at the bottom of the Files window that says `Connect to server`. It will let you type in the server address in a blank box.
 
-Right click on the orange line (you will see its named after your server account), click "add bookmark" and rename "Atlas home". 
+First, let's connect you to **Home**. Type `sftp://[username]@tech-ui01.hep.technion.ac.il/srv01/technion/[username]` in the "Enter server address..." blank box. Note that you need to replace the **two** `[username]` in the above address with your actual username on the server.
 
-- Local: sftp://`[user]`@tech-ui01.hep.technion.ac.il/Local/ce_dana  -  not everyone at the group has access
-- Storage: sftp://`[user]`@tech-ui01.hep.technion.ac.il/storage/ce_dana/`[user]`  - run jobs from here
+Click `Connect`. The server should not ask you for a password if you followed [the above SSH key instructions](https://github.com/TCKDB/DanaResearchGroup/wiki/servers/_edit#set-a-password-less-access-using-an-rsa-ssh-key). You're in!
 
+Now right click on the orange line on the left (you will see its named after your server account), click "Add Bookmark". You will see this new bookmark at the end of the folders list to the left. Right click the created bookmark and select "Rename...". Type "Atlas Home" to rename it.
 
+Let's do the same thing for **Storage**. Type `sftp://[username]@tech-ui01.hep.technion.ac.il/storage/ce_dana/[username]` in the "Enter server address..." blank box. Note that you need to replace the **two** `[username]` in the above address with your actual username on the server.
 
+Click `Connect`. Now right click on the orange line on the left, click "Add Bookmark". Right click the created bookmark and select "Rename...". Type "Atlas Storage" to rename it.
 
+Reminder: On **Home** just clone your git repositories, but don't run jobs from there. On **Storage** you will actually put job input files and execute them.
 
-HTCondor is not really a "language", but we need to document somewhere the commands that HTCondor accepts.
+## HTCondor
 
-HTC stands for high-throughput-computing, and the Technion ATLAS Server that we're using utilizes HTCondor as the job queue management system.
+[HTCondor](https://htcondor.readthedocs.io/en/latest/) is the software Atlas uses to manage jobs you (and many others) submit (a job queue management system).
+
+**HTC** stands for high-throughput-computing, as opposed to **HPC** that stands for high-performance-computing.
 
 Some HTCondor commands:
 
@@ -83,6 +91,20 @@ Some HTCondor commands:
 - `condor_q -better-analyze 421225.0` - will check the status of a certain job by its ID (replace `421225.0` with the actual job ID of interest)
 
 Tips:
-If the HTCondor submit file calls an external script to run (e.g., `submit.sh`), make sure that external script is executable (e.g., by `chmod u+x /srv01/technion/user/path...to...file/submit.sh`)
+
+If the HTCondor submit file calls an external script to run (e.g., `job.sh`), make sure that this external script is executable (e.g., by `chmod u+x path/to/folder/job.sh`)
+
+
+## Set up convenient shortcuts
+
+To make your work much smoother, consider making the following modifications to your `.bashrc` file on the server. Note that this is your `.bashrc` file **on the Atlas server**. You have a separate `.bashrc` file on your local computer and on any other server you might be using. Read here for more information about what a `.bashrc` file is, and tips for modifying you **local** `.bashrc`.
+
+Login into atlas. Type 'nano ~/.bashrc`. Use only the keyboard (not the mouse) to navigate the file. You can use the arrows and the PageUp/PageDown keys.
+
+
+
+
+
+
 
 
