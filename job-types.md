@@ -50,7 +50,9 @@ As noted above under "conformers", we need to consider that some population of t
 Mathematically, a dihedral angle (or a torsion) is defined as the angle between two planes. Three points in space which are not on a straight line form a plane. If we have four atoms, A-B-C-D, atoms A-B-C form plane 1, and atoms B-C-D form plane 2 (if they’re not on a straight line). Thus these four atoms define a dihedral angle. This pure mathematical point of view is not always intuitive, and it’s easier to think of a torsion in a molecule as two “handles” that one can grab in both hands and turn them in different directions. For example, consider atoms 9, 1, 2, 3 in the ethanol conformers depicted above. To attain conformers number 2 and 3 starting from conformer number 1 (counting from left), one needs to hold the bond between 9-1 and the bond between 2-3 to keep the rest of the molecule in place, and rotate them relative to each other. The actual motion is around bond 1-2 in the middle. This describes the “OH” internal rotor. The forth ethanol conformer above is attained by rotating the CH3 internal rotor (e.g., atoms 1-2-3-6). See the animation below of a rotating internal CH3 rotor (it is shown in a transition state, but that’s not important for now).
 
 
-* Give gif of internal methyl rotation
+![rotor1](https://github.com/TCKDB/DanaResearchGroup/blob/main/grf/TS7_s_1.gif)
+
+![rotor1](https://github.com/TCKDB/DanaResearchGroup/blob/main/grf/TS7_s_2.gif)
 
 
 Next, we’d like to plot the potential energy of the species vs. the torsional dihedral angle. Below are several examples of such internal rotation scans. We call these 1D scans, since only one torsion was modifies.
@@ -109,6 +111,7 @@ scan symmetries
 
 RRHO
 
+the order: confs, opt, sp/freq/scan
 
 give recommended levels of theory: conformers, opt freq scan (should all be the same, and why), sp (CCSD)
 
