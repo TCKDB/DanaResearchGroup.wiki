@@ -21,7 +21,8 @@ Any file or folder that begin with a period `.` are "hidden". To see them, open 
 
 #### Tabs
 
-You can open multiple tabs (just like when you serf the internet in a browser like Firefox) in your Files browser window. This is very convenient when working with two or more locations simultaneously instead of changing folders back and forth. Just press Ctrl + T in a Files browser window to open a new tab.
+You can open multiple tabs (just like when you serf the internet in a browser like Firefox) in your Files browser window. Just press Ctrl + T in a Files browser window to open a new tab.
+This is very convenient when working with two or more locations simultaneously instead of changing folders back and forth. Also convinient when transferring files between your local computer and a server.
 
 ## Computational tools
 
