@@ -81,7 +81,7 @@ Intrinsic reaction coordinate (IRC) is a calculation that slightly perturbes a T
 ![rotor1](https://github.com/TCKDB/DanaResearchGroup/blob/main/grf/IRC_2.gif)
 
 
-## stability
+## Stability
 
 This is a check that verifies whether the electronic structure is stable. This calculation will try to find whether an electron can be populated in a lower molecular orbital. If it finds one, this means that our original electronic structure wasn't the ground state we usually try to capture, but rather an electronically excited state.
 
@@ -90,19 +90,12 @@ This is a check that verifies whether the electronic structure is stable. This c
 
 A composite method is a recipe that specifies which level of theory to use per [job type](https://github.com/TCKDB/DanaResearchGroup/wiki/job-types). Only the [Gaussian](https://gaussian.com/) software supports composite methods. For example, a common and well-known composite method is `CBS-QB3`, you can read about it [here](https://doi.org/10.1063/1.477924) and [here](https://doi.org/10.1063/1.2335438).
 
-only in Gaussian, CBS-QB3, G4
+Specifying `CBS-QB3` means the following:
 
+- B3LYP/6-311G(2d,d,p) geometry optimization
+- MP22(FC)/6-31G geometry optimization
+- UMP2/6-311+G(3d2f,2df,2p) energy and complete basis set (CBS) extrapolation
+- MP4(SDQ)/6-31+G(d(f),p) sp energy
+- QCISD(T)/6-31+G sp energy
 
-E0
-ZPE
-ZPE correction factors
-scan symmetries
-1D scan
-2D scan
-
-RRHO
-
-the order: confs, opt, sp/freq/scan
-
-give recommended levels of theory: conformers, opt freq scan (should all be the same, and why), sp (CCSD)
-
+We try to explain what these levels mean under [methods and levels of theory](https://github.com/TCKDB/DanaResearchGroup/wiki/Methods-and-Levels-of-Theory).
