@@ -1,3 +1,10 @@
+## Linux/Ubuntu
+
+### Hidden files
+
+Any file or folder that begin with a period `.` are "hidden". To see them, open your file browser (Files), and press Ctrl + h. Pressing Ctrl + h again will hide them again.
+
+
 ## Computational tools
 
 ### Profiling
