@@ -2,7 +2,20 @@
 
 ### Hidden files
 
-Any file or folder that begin with a period `.` are "hidden". To see them, open your file browser (Files), and press Ctrl + h. Pressing Ctrl + h again will hide them again.
+Any file or folder that begin with a period `.` are "hidden". To see them, open your file browser (Files), and press Ctrl + H. Pressing Ctrl + H again will hide them again.
+
+### Terminal
+
+#### Open a terminal, do one of the following:
+
+- Press Ctrl + Alt + T
+- Click the terminal icon on the start menu
+- Right-click in any folder in the Files browser and select "Open in terminal"
+
+#### Typing shortcuts
+
+- When typing in a terminal, you can use the arrows on the keyboard to go up/down in the history of commands you already typed. THis is especially convenient to restore long commands you previously wrote.
+- Pressing `Tab` on the keyboard will auto-complete commands and file paths. Try writing just `cd Co` and then press `Tab`. It will autocomplete your command into `cd Code` if you already created the `Code` folder. This is very useful when you need to type paths to specific files or folders and you'd like top make sure the path is correct.
 
 
 ## Computational tools
