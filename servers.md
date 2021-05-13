@@ -188,7 +188,7 @@ alias tst='pytest -ra -vv'
 
 alias sb='condor_submit submit.sub'
 alias st='condor_q -cons "Member(Jobstatus,{1,2})" -af:j "{\"0\",\"P\",\"R\",\"X\",\"C\",\"H\",\">\",\"S\"}[JobStatus]" RequestCpus RequestMemory JobName'
-alias runs='cd /storage/ce_dana/alongd/runs'
+alias runs='cd /storage/ce_dana/[username]/runs'
 ```
 
 You can also download this file straight from [here](https://github.com/TCKDB/DanaResearchGroup/blob/main/scripts/Atlas/.bash_aliases).
