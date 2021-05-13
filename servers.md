@@ -3,22 +3,45 @@
 The main server our group uses is called Atlas. It is part of the [Atlas Experiment](https://atlas.cern/) in which the Technion takes part.
  
 ## Connecting to Atlas
+
 Open a terminal and type `ssh [username]@tech-ui01.hep.technion.ac.il`
-Don't forget to replace `[username]` (don't keep the brackets `[`, `]`) with your actual username on this server.
+
+Don't forget to replace `[username]` with your actual username on this server (don't keep the brackets `[`, `]`).
+
 The first time you access the server, your computer will ask you if you're sure, since it still does not recognizes this server. Type "yes", and it will remember it from now on.
 
 <p>At this point you will be asked for a password, this is the temporary password you received in the intro meeting to Atlas. If you don't know it, ask one of the group members. This password needs to be changed within a week. So do it now.</p>
 
-<p><strong>How to change the password</strong></p>
+## Changing your password
+
 Once connected to the server, type <code>passwd</code>. 
-<p>You will be asked to write your "current LDAP password", this is the temporary password that needs to be changed.</p>
+
+You will be asked to write your "current LDAP password", this is the temporary password that needs to be changed.
 Afterwards, choose a new password. You'll need to type it twice for verification.
 
 NOTE: Don't worry if nothing appears on the screen when typing passwords, it receives what you wrote (just press ENTER when you are done). 
 
-<p><strong>Logging out of the server:</strong></p>
+## Logging out
 
-To logout, simply type <code>logout</code> and hit Enter. The terminal will remain open, but new commands will be executed on your local computer and not on the server.
+To logout from the server, simply type `logout` and hit Enter. The terminal will remain open, but new commands will be executed on your local computer and not on the server.
+
+## Set a password-less access (using an RSA SSH key)
+
+Here we'll guide you how to access the server in a secure manner without typing your password every time.
+It's more convenient, but more importantly it will allow you copy of ARC to autonomously access the server.
+
+- Open a terminal on you computer, don't log in to the server yet (if you're already logged in, just type `logout`)
+- type  `ssh-keygen -t rsa`
+- You will be asked to `"Enter file in which to save the key (/home/<user>/.ssh/id_rsa):"`. Just hit Enter (no need to type anything) to accept the default path.
+- You will be asked to provide a passphrase to protect the key. It could be your server password or anything else. Remember this passphrase, you'll soon need it.
+- The above command creates a private key (`id_rsa`) and a public key (`id_rsa.pub`) inside a `.ssh` folder under your `Home` directory. (`.ssh` is a [hidden](https://github.com/TCKDB/DanaResearchGroup/wiki/tips#hidden-files) folder)
+- Copy the public key to the server by typing `ssh-copy-id [username]@tech-ui01.hep.technion.ac.il`. Don't forget to replace `[username]` with your actual username on this server.
+- Log into the server: `ssh [username]@tech-ui01.hep.technion.ac.il`. It will ask you for your passphrase once.
+- Test that this works by typing 'logout' and then logging in back again. The server should not ask you for your password anymore during login.
+
+If you're curious to know what we did here, read [this](https://en.wikipedia.org/wiki/Ssh-keygen).
+
+## Access files on the server
 
 Next, open your 'File browser'. 
 on the left bottom you will see <code>+ Other Locations </code> on the side bottom, in the blank box next to <code>Connect to Server</code> 
@@ -32,22 +55,6 @@ Right click on the orange line (you will see its named after your server account
 - Local: sftp://`[user]`@tech-ui01.hep.technion.ac.il/Local/ce_dana  -  not everyone at the group has access
 - Storage: sftp://`[user]`@tech-ui01.hep.technion.ac.il/storage/ce_dana/`[user]`  - run jobs from here
 
-
-
-<strong>How to create an RSA SSH key
-</strong>
-
-<p>In the terminal: <code>ssh-keygen -t rsa"</code></p>
-After entering this command, enter again, the files will be saved in the default -this is recommended. 
-Now you will be asked to provide a passphrase, choose any passphrase you desire. 
-
-Access the .ssh folder on your computer, and copy the public file (ends in .pub) to the .ssh folder on the server. 
-
-In the terminal, write <code>ssh-copy-id</code> 
-
-log into the server: <code>ssh [username]@tech-ui01.hep.technion.ac.il</code> - will ask for passphrase once. 
-
-By doing this you will no longer be needed to provide passwords when connecting to the server. 
 
 
 
