@@ -1,7 +1,7 @@
 #### [[Home|Home]]
 
 ### Group Guide
-- [[New Members|Fisrt Steps]]
+- [[Welcome|Welcome]]
 - [[Culture and Values|culture]]
 - [[Roles in the group|roles]]
 - [[Conferences|conferences]]
