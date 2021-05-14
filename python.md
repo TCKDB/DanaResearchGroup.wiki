@@ -2,17 +2,16 @@
 
 We use Python within a data science platform called Anaconda. Anaconda comes with a dependency manager called Conda (yes, it’s a bit confusing), which assists in managing all external libraries and their versions that we will use within Python.
 
-To install <a href="https://www.anaconda.com/products/individual">Anaconda</a></p>: <br /> 
-Access through your computer terminal by CTRL+ALT+T.
+To install Anaconda download it on you Linux machine from <a href="https://www.anaconda.com/products/individual">here</a> - scroll down and chose “64-Bit (x86) Installer” under “Linux”.
 
-<code>bash ~/Downloads/Anaconda3-2020..........-11.sh</code> <p>
-</p> Downloads was an example of where the file you are trying to access is stored. If for example your file is stored on your desktop, write "desktop" instead.<br/>
-Where .......... is placed, you will type the name of the file.<p>
-</p> 
+Then open your [terminal](https://github.com/TCKDB/DanaResearchGroup/wiki/tips#to-open-a-terminal-do-one-of-the-following), go to the folder you downloaded the Anaconda <code>.sh</code> file into (using the <code>cd</code> command), and type:
 
-We are using [Anaconda](https://www.anaconda.com/products/individual) for environment and [python](https://www.python.org/) package management.
+<code>bash Anaconda3-2021.05-Linux-x86_64.sh</code>
 
-If you are interested in learning python through video classes: 
+Your file may have a different name (a more updated version). If you’re in the correct folder, you can simply type <code>bash An</code> and press Tab to auto-complete the correct file name.
+
+
+If you are interested in learning Python, consider the following online resources: 
 
 <a href="https://campus.gov.il/course/course-v1-cs-gov_cs_selfpy101/
 ">CAMPUS</a>- Python course in Hebrew. 
