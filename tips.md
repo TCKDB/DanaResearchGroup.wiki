@@ -13,7 +13,7 @@ Any file or folder that begin with a period `.` are "hidden". To see them, open 
 
 ### Terminal
 
-#### Open a terminal, do one of the following:
+#### To open a terminal, do one of the following:
 
 - Press Ctrl + Alt + T
 - Click the terminal icon on the start menu
