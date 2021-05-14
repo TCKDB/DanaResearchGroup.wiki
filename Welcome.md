@@ -1,41 +1,34 @@
-<h1>New Members</h1>
-On behalf of all of us, welcome to the team! <br />
-We are so excited to have you with us and look forward to working with you, we believe you will be a terrific asset to our team, and we look forward to your input!<p>
-</p>
-<h2><p><strong>How do you start?</strong></p>
-Start by getting a taste of our world- <a href="https://www.youtube.com/watch?v=5aJw_Jd3BE0">An Ecosystem of Software Tools</a></p>.<p>
-</p>
-<ol>
+# New Members
+
+Welcome to the team!
+
+
+## How to start?
+
+Get a taste of our world by watching this 30 min talk - <a href="https://www.youtube.com/watch?v=5aJw_Jd3BE0">Automated Kinetic Model Generation and Refinement: An Ecosystem of Software Tools</a> given by Alon in November 2020.
 
 <li>Download <a href="https://slack.com/intl/en-il/">Slack</a>:</li>
-Slack is the way we communicate as a team. After downloading, notify us to recieve the group link.
+Slack is the way we communicate as a team. After downloading, notify us to receive a link to our group workspace.
 
 <li>Sign up for <a href="https://github.com/join">Github</a>: </li>
-After doing so, turn to us in order to be added to the group. 
-<li>Acess to our workspace- Linux: </li>
-The flavor we will be using- "Ubuntu", so please download  <a href="https://ubuntu.com/download/desktop
-">Ubuntu 20.04.2 LTS</a></p> <p>
-</p>
+After doing so, inform us of your GitHub username to be added as a developer to our repositories.
 
-Download Linux:
+<li>Get Linux: </li>
+The Linux flavor we will be using is called "Ubuntu", you can download it here: <a href="https://ubuntu.com/download/desktop
+">Ubuntu 20.04.2 LTS</a></p>
+
+There are several ways to use Linux (Ubuntu):
 <ul>
-<li>Pure Linux</li>
-<li>Dual Boot</li>
-<li>Virtual Machine</li>
-How to install a virtual machine (VM) with Linux:
-<p> <a href="http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/virtualMachineSetup.html">Setting up a Linux Virtual Machine from Windows</a></p>
-<ol start="4">
-<li>The programming language we will be using is Python.</li><br/>
-<a href="https://github.com/TCKDB/DanaResearchGroup/wiki/python">See "Python" on our Wiki</a></p>.<p>
-</p> 
-To install <a href="https://www.anaconda.com/products/individual">Anaconda</a></p>: <br /> 
-Access through your computer terminal by CTRL+ALT+T. For more info <a href="https://www.wise-geek.com/what-is-a-computer-terminal.htm">Click</a></p>
+<li>Pure Linux: You can install Linux on you PC/laptop instead of Windows. For that you’ll need an “Ubuntu live” USB installation drive (so no need to download Ubuntu), ask Alon or Mark for this USB drive. This is the recommended way for experienced users or for those who’d like to become experienced users.</li>
+<li>Dual Boot: You can configure your computer to be able to boot up both Windows or Ubuntu (one at a time, you’ll need to restart your computer every time you want to switch between them). Setting this up requires experience, ask us for help.</li>
+<li>Virtual Machine: This is the recommended way for new users, it will open an Ubuntu “window” inside Windows, and you can easily go back and forth between Ubuntu and Windows.</li>
+<p> <a href="http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/virtualMachineSetup.html">See here for how to set up a Linux Virtual Machine (VM) on your Windows computer</a></p>
+</ul>
 
 
-<code>bash ~/Downloads/Anaconda3-2020..........-11.sh</code> <p>
-</p> Downloads was an example of where the file you are trying to access is stored. If for example your file is stored on your desktop, write "desktop" instead.<br/>
-Where .......... is placed, you will type the name of the file.<p>
-</p> 
+<li>The main programming language we will be using is Python. </li>
+<a href="https://github.com/TCKDB/DanaResearchGroup/wiki/python">See "Python" on our Wiki</a> for more information and how to properly install it.
+
 <li>Bash:</li> Basic commands used in the terminal</break> 
 <a href="https://github.com/TCKDB/DanaResearchGroup/wiki/bash">See "bash" on our Wiki</a></p>.<p>
 </p> 
