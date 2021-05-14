@@ -1,3 +1,15 @@
+## Installing Python
+
+We use Python within a data science platform called Anaconda. Anaconda comes with a dependency manager called Conda (yes, it’s a bit confusing), which assists in managing all external libraries and their versions that we will use within Python.
+
+To install <a href="https://www.anaconda.com/products/individual">Anaconda</a></p>: <br /> 
+Access through your computer terminal by CTRL+ALT+T.
+
+<code>bash ~/Downloads/Anaconda3-2020..........-11.sh</code> <p>
+</p> Downloads was an example of where the file you are trying to access is stored. If for example your file is stored on your desktop, write "desktop" instead.<br/>
+Where .......... is placed, you will type the name of the file.<p>
+</p> 
+
 We are using [Anaconda](https://www.anaconda.com/products/individual) for environment and [python](https://www.python.org/) package management.
 
 If you are interested in learning python through video classes: 
