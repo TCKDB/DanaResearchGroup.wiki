@@ -5,7 +5,9 @@ Welcome to the team!
 
 ## How to start?
 
-Get a taste of our world by watching this 30 min talk - <a href="https://www.youtube.com/watch?v=5aJw_Jd3BE0">Automated Kinetic Model Generation and Refinement: An Ecosystem of Software Tools</a> given by Alon in November 2020.
+<ul>
+
+<li>Get a taste of our world by watching this 30 min talk - <a href="https://www.youtube.com/watch?v=5aJw_Jd3BE0">Automated Kinetic Model Generation and Refinement: An Ecosystem of Software Tools</a> given by Alon in November 2020.</li>
 
 <li>Download <a href="https://slack.com/intl/en-il/">Slack</a>:</li>
 Slack is the way we communicate as a team. After downloading, notify us to receive a link to our group workspace.
@@ -26,7 +28,6 @@ There are several ways to install Linux:
 <p>Read <a href="http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/virtualMachineSetup.html">here</a> for how to set up a Linux VM on your Windows computer. </p>
 </ul>
 
-
 <li>Python: </li>
 Python is the main programming language we will be using.
 <a href="https://github.com/TCKDB/DanaResearchGroup/wiki/python">See "Python" on our Wiki</a> for more information and how to properly install it.
@@ -37,32 +38,28 @@ Python is the main programming language we will be using.
 
 <li>Git:</li>
 Git is a version control tool for software development. You should know git.
-<a href="https://github.com/TCKDB/DanaResearchGroup/wiki/git">See "git" on our Wiki</a></p>
+<a href="https://github.com/TCKDB/DanaResearchGroup/wiki/git">See "git" on our Wiki</a>
 
+</ul>
 
-<p>Once on Linux install the following:</p>
-*Tip: Open a new folder in Home named "Code" and save all your dowloads in there. </p>
+Once on Linux, and now that you have Anaconda with Python and you know git, install the following software repositories:
+
+(Tip: Create a new folder under Home named "Code" and clone all your git repositories there.)
+
+Before installation these software repositories, it’s recommended to type <code>sudo apt install gcc g++ make</code> to make sure you have all the necessary compilers installed.
+
 <ul>
-<li></li> <a href="http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/anacondaDeveloper.html">RMG-</a></p> Follow the instructions in the following link, start from point number 3.
+<li>RMG: Follow the instructions <a href="http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/anacondaDeveloper.html">in this link</a> to install RMG, start from step number 3.
 
-When you get to point number 6, please do them in a hidden folder that already exists at this point, named ".bashrc". </p>
-In order to see this file, press "Ctrl+H". It is possible to add the necessary commands by double clicking on the ".bashrc" file and editing it like you would any other file. Another way you can edit this file in from the terminal: </p>
+Note: When you get to step number 6, make sure to add these commands to your <code>.bashrc</code> file. Read [here](https://github.com/TCKDB/DanaResearchGroup/wiki/tips#bashrc) to find out more about what this file is and how to edit it.
 
-<code>~/your folder</code> in this case "Code" (make sure to save everything in this file). </p>
+When arriving to step 7 of running RMG for the first time, copy an example RMG input file from the folder <code>/Code/RMG-Py/examples/rmg/super_minimal/</code>. Paste this file in a new folder, e.g., <code>/Code/runs/RMG/example1/</code>. [open the terminal in this new folder](https://github.com/TCKDB/DanaResearchGroup/wiki/tips/_edit#to-open-a-terminal-do-one-of-the-following), and type the following command to run RMG:
 
-<code>nano ~/.bashrc</code>. </p> 
+<code>python ~/Code/RMG-Py/rmg.py input.py</code>
 
-NOTE: The changes you make to ".bashrc" will be effecive only after closing and reopening the terminal or typing <code> source ~/.bashrc</code> in the terminal.
+You’re all set. You can explore the output created in this folder by RMG. Congrats!</li>
 
-Don't forget to return to step 5. 
-
-When arrving to step 7, the command is <code>RMG-Py-Examples-rmg-super minimal</code> super minimal is the example we will be running on rmg. 
- 
-Copy the file. Go back to the code, open a folder, name it "Runs" and in it open another one for this example. Cope and paste the specific file into the new folder in "Runs". Right click the file you copied and click "Open in terminal" or simply cd it. 
-
-<code>python ~/Code/RMG-Py/rmg.py input py </code>
-
-<li></li> <a href="https://reactionmechanismgenerator.github.io/ARC/installation.html">Arc</a></p>
-<li></li> <a href="https://reactionmechanismgenerator.github.io/T3/installation/">T3</a></p>
+<li><a href="https://reactionmechanismgenerator.github.io/ARC/installation.html">ARC</a> </li>
+<li></li> <a href="https://reactionmechanismgenerator.github.io/T3/installation/">T3</a> </li>
 
 </ul>
