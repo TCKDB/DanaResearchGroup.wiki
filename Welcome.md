@@ -53,7 +53,7 @@ Before installation these software repositories, it’s recommended to type <cod
 
 Note: When you get to step number 6, make sure to add these commands to your <code>.bashrc</code> file. Read [here](https://github.com/TCKDB/DanaResearchGroup/wiki/tips#bashrc) to find out more about what this file is and how to edit it.
 
-When arriving to step 7 of running RMG for the first time, copy an example RMG input file from the folder <code>/Code/RMG-Py/examples/rmg/super_minimal/</code>. Paste this file in a new folder, e.g., <code>/Code/runs/RMG/example1/</code>. [open the terminal in this new folder](https://github.com/TCKDB/DanaResearchGroup/wiki/tips/_edit#to-open-a-terminal-do-one-of-the-following), and type the following command to run RMG:
+When arriving to step 7 of running RMG for the first time, copy an example RMG input file from the folder <code>/Code/RMG-Py/examples/rmg/super_minimal/</code>. Paste this file in a new folder, e.g., <code>/Code/runs/RMG/example1/</code>. [Open the terminal in this new folder](https://github.com/TCKDB/DanaResearchGroup/wiki/tips/_edit#to-open-a-terminal-do-one-of-the-following), and type the following command to run RMG:
 
 <code>python ~/Code/RMG-Py/rmg.py input.py</code>
 
