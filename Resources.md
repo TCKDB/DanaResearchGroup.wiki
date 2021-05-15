@@ -6,7 +6,7 @@ LaTeX is typesetting software that is especially useful for writing scientific p
 [The RMG website](https://rmg.mit.edu/)
 
 ## Working on Linux
-Whether you remote in to a server without any graphical environment or are on a desktop system, the command is a powerful tool and friend - here's a basic [cheat sheet](https://cheatography.com/davechild/cheat-sheets/linux-command-line/)
+Whether you remote in to a server without any graphical environment or are on a desktop system, the command-line in a terminal is a powerful tool and a friend - here's a basic [cheat sheet](https://cheatography.com/davechild/cheat-sheets/linux-command-line/)
 
 The Free Software Foundation (FSF) has published a [book](http://archive.flossmanuals.net/command-line/) on using the command line - it's available for free download as an EPUB, PDF, or you can buy a hard copy.
 
