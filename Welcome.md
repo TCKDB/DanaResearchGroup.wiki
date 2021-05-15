@@ -39,8 +39,6 @@ Python is the main programming language we will be using.
 Git is a version control tool for software development. You should know git.
 <a href="https://github.com/TCKDB/DanaResearchGroup/wiki/git">See "git" on our Wiki</a></p>
 
-After these steps, we advise you to watch 
- <a href="https://www.youtube.com/watch?v=SD0uehAlX2k&t=447s"> Dr. Alon Grinberg Dana's Workshop</a> to get a little taste and experience working with git.</p>
 
 <p>Once on Linux install the following:</p>
 *Tip: Open a new folder in Home named "Code" and save all your dowloads in there. </p>
