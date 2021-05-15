@@ -28,6 +28,8 @@ Any file or folder that begin with a period `.` are "hidden". To see them, open 
 
 Some commands require an administrator approval (e.g., installing software or modifying settings). On Linux, the “administrator” is called a “super user”, and when you want the super user to do something, you need to type in the beginning of a command <code>sudo</code>, which means “super user do”. The terminal will ask you for your password to verify it’s you, and will execute the command with administrator privileges.
 
+### “.bashrc”
+
 ### Files browser
 
 #### Tabs
