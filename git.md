@@ -1,14 +1,12 @@
-# Using git
-
-## Installing git
+# Installing git
 
 Type <code>git</code> in your [terminal](https://github.com/TCKDB/DanaResearchGroup/wiki/tips#terminal). If you see some information about git, then it is already installed. Alternatively, if you computer writes that it doesn’t know what git is (cannot find the command “git”), you need to install it. To install git, write in the terminal <code>sudo apt-get install git</code>. The computer will probably [ask you for your account password](https://github.com/TCKDB/DanaResearchGroup/wiki/tips#sudo), and then quickly install git for you.
 
-## Git workshop
+# Git workshop
 
 Take your time and follow along (and do all the practices) this <a href="https://www.youtube.com/watch?v=SD0uehAlX2k&t=447s"> git workshop</a> given by Alon in October 2019.
 
-## General
+# General
 The first things you'd like to do after installing git or working on a new computer/server/account is the following:
 
 **1.** Configure your name and email address:
@@ -38,10 +36,10 @@ It's a good idea to use a key to sign your commits and to do this consistently a
 
 GitHub has a full set of [instructions](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/managing-commit-signature-verification) and once you have a GPG key, you can use it for other secure functions, like signing and encrypting email.
 
-## Wokflows
+# Wokflows
 
-### Clone
-To clone (copy) a GitHub repository from GitHub to your computer, open a terminal, change the directory into the parent directory where this repository should be located (e.g., `~/Code`), and type:
+## Clone code repositories 
+To clone (copy) a repository from GitHub to your computer, open a terminal, change the directory into the parent directory where this repository should be located (e.g., `~/Code`), and type:
 
 `git clone <URL>`
 
@@ -49,7 +47,7 @@ where `<URL>` is the address of the GitHub repo. For example, to clone T3 do:
 
 `git clone https://github.com/ReactionMechanismGenerator/T3`
 
-### Remote
+## Remote
 "Remote" is the web address and name we give the corresponding GitHub repository (from now on referred to as "repo" in short).
 A single repo on your computer may be connected to several "remotes", e.g., the official version of the software online and your own Fork of it under your online GitHub user. We need a "remote" name to avoid typing a web address everything we ask git to communicate with GitHub. Git will associate the remote name with this URL. Note that git will assign the default name "origin" to the remote repo you cloned from. As a convention in our group, we prefer to call the official online software repository with the name "official".
 
@@ -70,7 +68,7 @@ As a recommendation, type the following command for each of your repositories (e
 then type `git remote -v` to see that your changes took place.
 
 
-### branch
+## branch
 Creating and moving (checking out) branches is done via the following commands:
 
 `git branch`: see the available branches (but take no action)
@@ -85,7 +83,7 @@ Creating and moving (checking out) branches is done via the following commands:
 
 `git branch -D <branch name>`: (capital D) force git to delete the branch `<branch name>`
 
-### update your branch
+## update your branch
 
 Here is a sequence of commands to update your branch with the master branch on the official repo. Everything after the `#` sign is a comment and should not be typed.
 
@@ -104,7 +102,7 @@ git rebase official/master
 
 Note: If you modified code on the `RMG-Py` repo, sometimes you'll need to re-compile (type 'make' after activating the RMG environment).
 
-### Workflow for making code modifications
+## Workflow for making code modifications
 
 ```
 git fetch official
@@ -126,7 +124,7 @@ Note that if you already pushed this branch and now rebased it locally or squash
 One straightforward way to locally squash commits on your working branch is discussed [here.](https://stackoverflow.com/a/58100945)
 
 
-### interactive rebase
+## interactive rebase
 
 In the case that you have a branch with multiple commits and now want (need) to squash commits before merge, this is how:
 With the upstream/remote "origin" and local branch "pull-me"
@@ -143,11 +141,11 @@ $ git push origin pull-me -f
 
 ```
 
-### solving merge conflicts
+## solving merge conflicts
 
 <to be added>
 
-## GUI
+# GUI
 ONLY AFTER YOU FEEL YOU HAVE MASTERED THE USAGE OF GIT VIA THE TERMINAL, YOU MAY TRY USING A GUI TO FACILITATE GIT COMMANDS.
 Two GUI's (graphical user interface) are recommended:
 
@@ -155,5 +153,5 @@ Two GUI's (graphical user interface) are recommended:
 - [Git Kraken](https://www.gitkraken.com/) for advanced users
 - [Atom](https://atom.io/) is a general-purpose integrated development environment (IDE) which includes git integration as well
 
-## Cheatsheet
+# Cheatsheet
 See the [git cheat sheet](https://opensource.com/downloads/cheat-sheet-git) for more common commands.
