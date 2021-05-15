@@ -148,12 +148,12 @@ $ git push origin pull-me -f
 <to be added>
 
 ## GUI
-ONLY AFTER YOU FEEL YOU HAVE MASTERED THE USAGE OF GIT VIA THE TERMINAL< YOU MAY TRY USING A GUI TO FACILITATE GIT COMMANDS.
+ONLY AFTER YOU FEEL YOU HAVE MASTERED THE USAGE OF GIT VIA THE TERMINAL, YOU MAY TRY USING A GUI TO FACILITATE GIT COMMANDS.
 Two GUI's (graphical user interface) are recommended:
 
-- [Git Cola](https://git-cola.github.io/)
+- [Git Cola](https://git-cola.github.io/) for new users
 - [Git Kraken](https://www.gitkraken.com/) for advanced users
-- [Atom](https://atom.io/) is a general-purpose integrated development environment (IDE) which includes git integration
+- [Atom](https://atom.io/) is a general-purpose integrated development environment (IDE) which includes git integration as well
 
 ## Cheatsheet
 See the [git cheat sheet](https://opensource.com/downloads/cheat-sheet-git) for more common commands.
