@@ -2,6 +2,13 @@
 
 Welcome to the team!
 
+These Wiki pages contain a lot of information. You certainly do not need to read it all in a single day. You can always come back to it for reference.
+
+Everyone in our group is happy to assist in what ever is needed. Specifically in a software development group like ours, we know that big dreams could only be achieved when working together.
+
+If you think something in this Wiki should be modified/updated, feel free to make this change. It is best to consult someone if you are unsure.
+
+Feel free to first read our group’s [Culture and Values](https://github.com/TCKDB/DanaResearchGroup/wiki/culture).
 
 ## How to start?
 
