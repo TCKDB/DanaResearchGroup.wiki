@@ -8,7 +8,6 @@
 - [[Manuscripts|manuscripts]]
 
 ### Tools
-- [[Resources|resources]]
 - Languages
   - [[Python|python]]
   - [[bash|bash]]
@@ -18,6 +17,7 @@
   - [[Routine software management|Routine-Software-Management]]
   - [[Development Environments|Integrated-Development-Environments-(IDEs)-and-Editors]]
   - [[Two Dimentional Molecular Representation|Two Dimentional Molecular Representation]]
+- [[Resources|resources]]
 - [[Random tips|tips]]
 
 ### Theory
