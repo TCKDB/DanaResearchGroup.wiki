@@ -6,7 +6,7 @@ Type <code>git</code> in your [terminal](https://github.com/TCKDB/DanaResearchGr
 
 ## Git workshop
 
-Take your time and follow along (and do all the practices) this <a href="https://www.youtube.com/watch?v=SD0uehAlX2k&t=447s"> git workshop</a>.
+Take your time and follow along (and do all the practices) this <a href="https://www.youtube.com/watch?v=SD0uehAlX2k&t=447s"> git workshop</a> given by Alon in October 2019.
 
 ## General
 The first things you'd like to do after installing git or working on a new computer/server/account is the following:
