@@ -24,6 +24,10 @@ Any file or folder that begin with a period `.` are "hidden". To see them, open 
 - When typing in a terminal, you can use the arrows on the keyboard to go up/down in the history of commands you already typed. THis is especially convenient to restore long commands you previously wrote.
 - Pressing `Tab` on the keyboard will auto-complete commands and file paths. Try writing just `cd Co` and then press `Tab`. It will autocomplete your command into `cd Code` if you already created the `Code` folder. This is very useful when you need to type paths to specific files or folders and you'd like top make sure the path is correct.
 
+#### “sudo”
+
+Some commands require an administrator approval (e.g., installing software or modifying settings). On Linux, the “administrator” is called a “super user”, and when you want the super user to do something, you need to type in the beginning of a command <code>sudo</code>, which means “super user do”. The terminal will ask you for your password to verify it’s you, and will execute the command with administrator privileges.
+
 ### Files browser
 
 #### Tabs
