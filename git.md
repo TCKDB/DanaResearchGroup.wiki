@@ -2,9 +2,9 @@
 
 ## Installing git
 
-Type <code>git</code> in your terminal.
+Type <code>git</code> in your [terminal](https://github.com/TCKDB/DanaResearchGroup/wiki/tips#terminal).
 
-To "install" write on terminal <code>sudo apt-get install git</code> <p>
+If you see some information about git, then it is already installed. Alternatively, if you computer writes that it doesn’t know what git is, you need to install it. To install git, write in the terminal <code>sudo apt-get install git</code>. The computer will probably ask you for your account password.
 
 After these steps, we advise you to watch 
  <a href="https://www.youtube.com/watch?v=SD0uehAlX2k&t=447s"> Dr. Alon Grinberg Dana's Workshop</a> to get a little taste and experience working with git.</p>
