@@ -10,32 +10,34 @@ Get a taste of our world by watching this 30 min talk - <a href="https://www.you
 <li>Download <a href="https://slack.com/intl/en-il/">Slack</a>:</li>
 Slack is the way we communicate as a team. After downloading, notify us to receive a link to our group workspace.
 
-<li>Sign up for <a href="https://github.com/join">Github</a>: </li>
-After doing so, inform us of your GitHub username to be added as a developer to our repositories.
+<li>Sign up for a <a href="https://github.com/join">Github</a> account: </li>
+GitHub is where we store and manage software. After creating your account, let us know what your GitHub username is, so we can add you as a developer to our repositories.
 
 <li>Get Linux: </li>
-The Linux flavor we will be using is called "Ubuntu", you can download it here: <a href="https://ubuntu.com/download/desktop
-">Ubuntu 20.04.2 LTS</a></p>
+Linux is an excellent platform for programmers, both new an experienced.
+The Linux flavor we will be using is called “<a href="https://ubuntu.com/download/desktop
+">Ubuntu</a>“.</p>
 
-There are several ways to use Linux (Ubuntu):
+There are several ways to install Linux:
 <ul>
 <li>Pure Linux: You can install Linux on you PC/laptop instead of Windows. For that you’ll need an “Ubuntu live” USB installation drive (so no need to download Ubuntu), ask Alon or Mark for this USB drive. This is the recommended way for experienced users or for those who’d like to become experienced users.</li>
-<li>Dual Boot: You can configure your computer to be able to boot up both Windows or Ubuntu (one at a time, you’ll need to restart your computer every time you want to switch between them). Setting this up requires experience, ask us for help.</li>
-<li>Virtual Machine: This is the recommended way for new users, it will open an Ubuntu “window” inside Windows, and you can easily go back and forth between Ubuntu and Windows.</li>
-<p> <a href="http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/virtualMachineSetup.html">See here for how to set up a Linux Virtual Machine (VM) on your Windows computer</a></p>
+<li>Dual Boot: You can configure your computer to be able to boot up both Windows and Ubuntu (one at a time, you’ll need to restart your computer every time you want to switch between them). Setting this up requires some experience, ask us for help.</li>
+<li>Virtual Machine: This is the recommended way for **new users**. You computer will primarily run Windows, and you’ll experience the virtual machine (VM) as an Ubuntu “window” inside Windows. You can easily go back and forth between Ubuntu and Windows.</li>
+<p>Read <a href="http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/virtualMachineSetup.html">here</a> for how to set up a Linux VM on your Windows computer. </p>
 </ul>
 
 
-<li>The main programming language we will be using is Python. </li>
+<li>Python: </li>
+Python is the main programming language we will be using.
 <a href="https://github.com/TCKDB/DanaResearchGroup/wiki/python">See "Python" on our Wiki</a> for more information and how to properly install it.
 
-<li>Bash:</li> Basic commands used in the terminal</break> 
-<a href="https://github.com/TCKDB/DanaResearchGroup/wiki/bash">See "bash" on our Wiki</a></p>.<p>
-</p> 
-<li>Git:</li></break> 
-To "install" write on terminal <code>sudo apt-get install git</code> <p>
-<a href="https://github.com/TCKDB/DanaResearchGroup/wiki/git">See "git" on our Wiki</a></p><p>
-</p>
+<li>Bash:</li>
+“Shell” is an interactive interface that allows users to execute commands on Linux (in a terminal). “Bash” stands for “Born Again SHell”. You should be familiar with some very basic Bash commands.</break> 
+<a href="https://github.com/TCKDB/DanaResearchGroup/wiki/bash">See "bash" on our Wiki</a> For more information.</p>
+
+<li>Git:</li>
+Git is a version control tool for software development. You should know git.
+<a href="https://github.com/TCKDB/DanaResearchGroup/wiki/git">See "git" on our Wiki</a></p>
 
 After these steps, we advise you to watch 
  <a href="https://www.youtube.com/watch?v=SD0uehAlX2k&t=447s"> Dr. Alon Grinberg Dana's Workshop</a> to get a little taste and experience working with git.</p>
