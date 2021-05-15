@@ -1,50 +1,31 @@
 ***
 ## _Index_
 * 1 Introduction
-* 2 Job types
-* 2.1. 2D representation of a molecule
-* 2.2. 3D Conformers
-* 2.3. Geometry optimization
-* 2.4. Frequencies calculation
-* 2.5. Considering additional conformations
-* 2.5.1. The multi-structure approach (MS)
-* 2.5.2. The rotor scans approach
-* 2.6. Single-point energy calculation
-* 2.7. Transition state searches
-* 2.8. Internal redundant coordinates (IRC)
-* 3 Levels of theory
-* 3.1. Methods
-* 3.1.1. Molecular dynamics (MD)
-* 3.1.2. Semi-empirical
-* 3.1.3. Hartree-Fock
-* 3.1.4. DFT
-* 3.1.5. Wave function
-* 3.1.5.1. Configuration Interaction (CI)
-* 3.1.5.2. Coupled Cluster (CC)CCSD(T) and DLPNO-CCSD(T)
-* 3.1.5.3.  Multi-reference
-* 3.2. Basis sets
+* 2 Methods
+* 2.1. Molecular dynamics (MD)
+* 2.2. Semi-empirical
+* 2.3. Hartree-Fock
+* 2.4. DFT
+* 2.5. Wave function
+* 2.5.1. Configuration Interaction (CI)
+* 2.5.2. Coupled Cluster (CC)CCSD(T) and DLPNO-CCSD(T)
+* 2.5.3.  Multi-reference
+* 3 Basis sets
 ***
  
 ### _1.	 Introduction_
 
-Computational chemistry is a branch of chemistry that uses computer simulation to assist in solving chemical problems. It uses methods of theoretical chemistry, incorporated into efficient computer programs, to calculate the structures and properties of molecules and solids. While computational results normally complement the information obtained by chemical experiments it can, in some cases, predict hitherto unobserved chemical phenomena. It is widely used in the design of new drugs and materials.
+Computational chemistry is a branch of chemistry that uses computer simulation to assist in solving chemical problems. It uses methods of theoretical chemistry, incorporated into efficient computer programs, to calculate the structures and properties of molecules and solids. While computational results normally complement the information obtained by chemical experiments it can, in some cases, predict unobserved chemical phenomena. It is widely used in the design of new drugs and materials.
 
-The methods used cover both static and dynamic situations. In all cases, the computer time and other resources (such as memory and disk space) increase rapidly with the size of the system being studied. That system can be one molecule, a group of molecules, or a solid. Computational chemistry methods range from very approximate to highly accurate; the latter are usually feasible for small systems.
+The methods used cover both static and dynamic situations. In all cases, the computer time and other resources (such as memory and disk space) increase rapidly with the size of the system being studied. That system can be one molecule, a group of molecules, or a solid. Computational chemistry methods range from very approximate to highly accurate; the latter are usually feasible only for small systems.
 
-### _2. Job types_
-### _2.1. 2D representation of a molecule_
-### _2.2. 3D Conformers_
-### _2.3. Geometry optimization_
-### _2.4. Frequencies calculation_
-### _2.5. Considering additional conformations_
-### _2.5.1. The multi-structure approach (MS)_
-### _2.5.2. The rotor scans approach_
-### _2.6. Single-point energy calculation_
-### _2.7. Transition state searches_
-### _2.8. Internal redundant coordinates (IRC)_
-### _3. Levels of theory_
-### _3.1. Methods_
-### _3.1.1. Molecular dynamics (MD)_
+A **“level of theory”** refers to the method(s) we’re using and the assumptions we make to describe a physio-chemical system.
+Usually, there’s a certain method for solving the system and a basis set for constructing the electron orbitals. We denote the corresponding **level** as “method/basis”. For example, a DFT method called “wb97xd” and a basis set called “def2-tzvp” is denoted as “wb97xd/def2-tzvp”, and a couple cluster method called “CCSD(T)-F12” and a basis set called “cc-pvtz-f12” is denoted as “CCSD(T)-F12/cc-pvtz-f12”. It’s OK if these names don’t mean much to you at this point, hopefully that will be clarified below.
+
+The “level of theory” refers to the [sp](https://github.com/TCKDB/DanaResearchGroup/wiki/job-types#single-point-energy-sp) and [opt](https://github.com/TCKDB/DanaResearchGroup/wiki/job-types#3d-geometry-optimization-opt) levels, and we donate it as “sp//opt”. For example, if the above DFT level was used for optimization, and the above couple cluster level was used for the single-point energy calculation, the corresponding level of theory would be: “CCSD(T)-F12/cc-pvtz-f12//wb97xd/def2-tzvp”.
+
+### _2. Methods_
+### _2.1. Molecular dynamics (MD)_
 
 The molecular structures, properties and energies of a molecule are better understood through the use of the “mechanical” molecular model. This model involves the development of a simple molecular mechanics energy equation representing the sum of various energy interaction terms comprised of bonds, <a href="https://en.wikipedia.org/wiki/Dihedral_angle">angles</a> , torsions of bonded, as well as, nonbonded atoms. Referred to as “force fields”, the model serves as a simple “descriptor” for vibrations in molecules. </p>
 
@@ -55,7 +36,7 @@ Since FFs are algebraic and simple in their form, one can perform simulations of
 
 <a href="https://www.youtube.com/watch?v=Zn-0jNJ9ZuY">See video</a> on the topic. <br />
 
-### _3.1.2. Semi-empirical_
+### _2.2. Semi-empirical_
 Like its name, this method is <a href="https://en.wikipedia.org/wiki/Semi-empirical_quantum_chemistry_method">semi-empirical</a>  and semi-theoretical (so it is partially based on experimental data, and not entirely ab-initio). These methods are efficient for treating large molecules, but not very accurate. Semi-empirical results are fitted by a set of parameters, normally in such a way as to produce results that best agree with experimental data, but sometimes to agree with ab initio results. (Ab-initio calculations provide a convenient source of reference data).
   
 Semi-empirical calculations are much faster than their ab initio counterparts, mostly due to the use of the zero differential overlap approximation. Their results, however, can be very wrong if the molecule being computed is not similar enough to the molecules in the database used to parametrize the method.  
@@ -69,7 +50,7 @@ AM-1: AM1, was made to improve MNDO (an earlier method) by adding a stabilizing 
 PM-6: Several modifications that have been made to the NDDO (Neglect of Diatomic Differential Overlap) core-core interaction term and to the method of parameter optimization. These changes have resulted in a more complete parameter optimization, called PM6, which has, in turn, allowed 70 elements to be parameterized.
 
 
-### _3.1.3. Hartree-Fock_
+### _2.3. Hartree-Fock_
 The <a href="https://en.wikipedia.org/wiki/Schr%C3%B6dinger_equation">Schrödinger equation</a> in quantum mechanics is the equivalent on Newton’s laws of motion in classical physics: it predicts momentum, location, and other properties for systems with small masses and small dimensions. It is very challenging to arrive to an exact solution of the Schrödinger equation (for large systems with many electrons it’s considered non-feasible), which motivates us to simplify it and use assumptions to practically solve it for the systems/molecules we care about.
 
 The <a href="https://en.wikipedia.org/wiki/Hartree%E2%80%93Fock_method">Hartree-Fock</a> <a href="http://vergil.chemistry.gatech.edu/courses/chem6485/pdf/hf-intro.pdf">theory</a> is fundamental to much of electronic structure theory. It is the basis of molecular orbital (MO) theory, which posits that each electron’s motion can be described by a single-particle function (orbital) which does not depend explicitly on the instantaneous motions of the other electrons.
@@ -82,7 +63,7 @@ The <a href="https://en.wikipedia.org/wiki/Hartree%E2%80%93Fock_method">Hartree-
 <li>It assumes the system can be solved via a Self-Consistent Field (SCF), also called the mean-field approximation. Since the solution to the Schrödinger equation is too complex, SCF approximates it and then solves the equation again iteratively until convergence (hence “self-consisted”, which means we iterate until convergence, and when we converge the solution is consistent with the equation). 
 </ul>
 
-### _3.1.4. Density Functional Theory (DFT)_
+### _2.4. Density Functional Theory (DFT)_
 The <a href="https://en.wikipedia.org/wiki/Density_functional_theory">density functional theory</a> (DFT) is a computational quantum mechanical modelling method used in physics, chemistry and materials science to investigate the electronic structure (or nuclear structure, principally at the ground state) of many-body systems, in particular atoms and molecules. Using this theory, the properties of a many-electron system can be determined by using functionals (a functional is a function of another function). In the case of DFT, these are functionals of the spatially dependent electron density (i.e., the electron density is a function of the nuclei type and position and the overall charge, and the computed energy is a function of the electron density). DFT is among the most popular and versatile methods available in condensed-matter physics, computational physics, and computational chemistry.
 
 In any atom other than hydrogen there are many electrons. Most systems we work with have tens, hundreds or thousands  of electrons. Due to this, we have to involve some approximations in order to make calculations. 
@@ -96,7 +77,7 @@ In any atom other than hydrogen there are many electrons. Most systems we work w
 </ul>
 
 
-### _3.1.5. Wave function_
+### _2.5. Wave function_
 Fundamental particles, such as electrons, may be described as particles or waves (known as “the wave-particle duality”). The wave function, which is the solution we get by solving the Schrödinger equation, gives a mathematical description for the shape of the wave. 
 
 The <a href="https://www.chemicool.com/definition/wave-function.html"> wave function</a> is a complex-valued probability amplitude, and the probabilities for the possible results of measurements made on the system can be derived from it. We represent the <a href="https://www.youtube.com/watch?v=OFwskHrtYQ4">wave function</a> as the Greek letter ψ  and Ψ (lower-case and capital psi, respectively). It carries crucial information about the electron it is associated with: from the wave function we obtain the electron's energy, angular momentum, and orbital orientation in the shape of the quantum numbers n, l, and mI. 
@@ -112,7 +93,7 @@ A more advanced method is Density Functional Theory (DFT) _(Section 3.1.4.)_. Wh
 ![Image](https://lh3.googleusercontent.com/proxy/Smw6JzHgFAw0cX5CzyYarfF4l_1OtPtoarglp7q7VbcAFmr_BGI-xCzBlqXFS3TFe77cMBS6aGcdizrnKRnWUCHiCME_X_6omJpE2uWGg1XJP14vry9Sl4Owrnff "icon")
 
 
-### _3.1.5.1. Configuration Interaction (CI)_
+### _2.5.1. Configuration Interaction (CI)_
 <a href="https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Book%3A_Quantum_States_of_Atoms_and_Molecules_(Zielinksi_et_al)/09%3A_The_Electronic_States_of_the_Multielectron_Atoms/9.08%3A_Configuration_Interaction">Configuration interaction</a> (CI) is a post-Hartree–Fock linear variational method for solving the nonrelativistic Schrödinger equation within the Born–Oppenheimer approximation for a quantum chemical multi-electron system. 
 
 In contrast to the Hartree–Fock method, in order to account for electron correlation, CI uses a variational wave function that is a linear combination of configuration state functions (CSFs) built from spin orbitals. 
@@ -122,7 +103,7 @@ In contrast to the Hartree–Fock method, in order to account for electron corre
 
 <a href="https://www.youtube.com/watch?v=5BZxa6fZHZU">See video</a> on the topic. <br />
 
-### _3.1.5.2. Coupled Cluster (CC)CCSD(T) and DLPNO-CCSD(T)_
+### _2.5.2. Coupled Cluster (CC)CCSD(T) and DLPNO-CCSD(T)_
 
 The CC method tries to compute the electron correlation energy by exciting some of the electrons and calculating the resulting energy. If the user asks to only excite electrons one by one (called Singlets), then the method is abbreviated CCS. If the user asks to also excite pairs of electrons (called Doubles), then the method is abbreviated CCSD. If the user asks to also excite triplets of electrons, then the method is abbreviated CCSDT.
  
@@ -134,5 +115,5 @@ Another assumption called Pair Natural Orbitals (PNO) comes into play, where sel
 
 _The scaling behavior of DLPNO-CCSD(T) and DLPNO-CCSD(T0) for linear alkane chains with def2-TZVP basis set. The timings for the (T)/(T0) steps and the overall DLPNO-CCSD(T)/(T0) calculations are plotted separately."https://aip.scitation.org/doi/full/10.1063/1.5011798"_
 
-### _3.1.5.3.  Multi-reference_
-### _3.2. Basis sets_
+### _2.5.3.  Multi-reference_
+### _3. Basis sets_
