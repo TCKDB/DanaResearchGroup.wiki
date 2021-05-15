@@ -1,14 +1,14 @@
 ## Installing Python
 
-We use Python within a data science platform called Anaconda. Anaconda comes with a dependency manager called Conda (yes, it’s a bit confusing), which assists in managing all external libraries and their versions that we will use within Python.
+We use Python within a data science platform called **Anaconda**. Anaconda comes with a dependency manager called Conda, which assists in managing all external libraries and their versions that we will use within Python.
 
-To install Anaconda download it on you Linux machine from <a href="https://www.anaconda.com/products/individual">here</a> - scroll down and chose “64-Bit (x86) Installer” under “Linux”.
+To install Anaconda, download it on you Linux machine from <a href="https://www.anaconda.com/products/individual">here</a> - scroll down and chose “64-Bit (x86) Installer” under “Linux”.
 
 Then open your [terminal](https://github.com/TCKDB/DanaResearchGroup/wiki/tips#to-open-a-terminal-do-one-of-the-following), go to the folder you downloaded the Anaconda <code>.sh</code> file into (using the <code>cd</code> command), and type:
 
 <code>bash Anaconda3-2021.05-Linux-x86_64.sh</code>
 
-Your file may have a different name (a more updated version). If you’re in the correct folder, you can simply type <code>bash An</code> and press Tab to auto-complete the correct file name.
+Your file may have a different name than what’s written in the above command (a more updated version). If you’re in the correct folder, you can simply type <code>bash An</code> and press <code>Tab</code> to auto-complete the correct file name.
 
 
 If you are interested in learning Python, consider the following online resources: 
