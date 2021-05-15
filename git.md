@@ -1,5 +1,14 @@
 # Using git
 
+## Installing git
+
+Type <code>git</code> in your terminal.
+
+To "install" write on terminal <code>sudo apt-get install git</code> <p>
+
+After these steps, we advise you to watch 
+ <a href="https://www.youtube.com/watch?v=SD0uehAlX2k&t=447s"> Dr. Alon Grinberg Dana's Workshop</a> to get a little taste and experience working with git.</p>
+
 
 ## General
 The first things you'd like to do after installing git or working on a new computer/server/account is the following:
