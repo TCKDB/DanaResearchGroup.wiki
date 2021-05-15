@@ -2,13 +2,11 @@
 
 ## Installing git
 
-Type <code>git</code> in your [terminal](https://github.com/TCKDB/DanaResearchGroup/wiki/tips#terminal).
+Type <code>git</code> in your [terminal](https://github.com/TCKDB/DanaResearchGroup/wiki/tips#terminal). If you see some information about git, then it is already installed. Alternatively, if you computer writes that it doesn’t know what git is (cannot find the command “git”), you need to install it. To install git, write in the terminal <code>sudo apt-get install git</code>. The computer will probably [ask you for your account password](https://github.com/TCKDB/DanaResearchGroup/wiki/tips#sudo), and then quickly install git for you.
 
-If you see some information about git, then it is already installed. Alternatively, if you computer writes that it doesn’t know what git is, you need to install it. To install git, write in the terminal <code>sudo apt-get install git</code>. The computer will probably ask you for your account password.
+## Git workshop
 
-After these steps, we advise you to watch 
- <a href="https://www.youtube.com/watch?v=SD0uehAlX2k&t=447s"> Dr. Alon Grinberg Dana's Workshop</a> to get a little taste and experience working with git.</p>
-
+Take your time and follow along (and do all the practices) this <a href="https://www.youtube.com/watch?v=SD0uehAlX2k&t=447s"> git workshop</a>.
 
 ## General
 The first things you'd like to do after installing git or working on a new computer/server/account is the following:
@@ -148,9 +146,6 @@ $ git push origin pull-me -f
 ### solving merge conflicts
 
 <to be added>
-
-## Workshop
-Watch the [git workshop](https://www.youtube.com/watch?v=SD0uehAlX2k) given by Alon on October 2019.
 
 ## GUI
 ONLY AFTER YOU FEEL YOU HAVE MASTERED THE USAGE OF GIT VIA THE TERMINAL< YOU MAY TRY USING A GUI TO FACILITATE GIT COMMANDS.
