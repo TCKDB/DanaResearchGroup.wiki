@@ -11,6 +11,8 @@ Gaussian has a viewer called GaussView which was developed by a 3rd party for Ga
 2. [QChem](https://www.q-chem.com/)
 
 QChem is an excellent software, and it supports one of the best DFT methods yet, wb97m-v.
+[IQmol](http://www.iqmol.org/) is a viewer software that works great with QChem files, and it’s free to use (open-source).
+
 
 3. [Molpro](https://www.molpro.net/)
 
@@ -28,3 +30,7 @@ TeraChem is great for performing DFT computation on GPU servers. It provides sig
 6. [Psi4](https://psicode.org/)
 
 Psi4 is the only open-source software in this list. It is written in Python/C++ and supports a variety of methods and two geometry optimization algorithms.
+
+<hr>
+
+[Avogadro](https://avogadro.cc/) is a molecular viewer and editor that works with many ESS. It is open-source.
