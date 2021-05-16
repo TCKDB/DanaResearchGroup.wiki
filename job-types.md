@@ -88,7 +88,7 @@ This is a check that verifies whether the electronic structure is stable. This c
 
 ## Composite
 
-A composite method is a recipe that specifies which level of theory to use per [job type](https://github.com/TCKDB/DanaResearchGroup/wiki/job-types). Only the [Gaussian](https://gaussian.com/) software supports composite methods. For example, a common and well-known composite method is `CBS-QB3`, you can read about it [here](https://doi.org/10.1063/1.477924) and [here](https://doi.org/10.1063/1.2335438).
+A composite method is a recipe that specifies which [level of theory](https://github.com/TCKDB/DanaResearchGroup/wiki/Methods-and-Levels-of-Theory) to use per [job type](https://github.com/TCKDB/DanaResearchGroup/wiki/job-types). Only the [Gaussian](https://gaussian.com/) software supports composite methods. For example, a common and well-known composite method is `CBS-QB3`, you can read about it [here](https://doi.org/10.1063/1.477924) and [here](https://doi.org/10.1063/1.2335438).
 
 Specifying `CBS-QB3` means the following:
 
