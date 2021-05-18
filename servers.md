@@ -119,6 +119,18 @@ that are relatively at the top of the file. Just add another `#` before the seco
 
 This will allow the `.bashrc` file to function even inside jobs you submit to the server (important).
 
+While still editing `.bashrc`, find the following code block:
+
+```
+#if [ -f ~/.bash_aliases ]; then
+#    . ~/.bash_aliases
+#fi
+```
+
+Uncomment (remove the leading `#`) from all three lines - this directs our `.bashrc` to execute the `.bash_aliases` file _if it exists_.
+
+Next, we're going to create an aliases (`.bash_aliases`) file for storing shortcut commands.
+
 [Create a new file](https://github.com/TCKDB/DanaResearchGroup/wiki/tips#create-new-files) under your Home folder on the server, and rename it as `.bash_aliases`.
 
 Paste the entire following content into the new `.bash_aliases` file you created:
