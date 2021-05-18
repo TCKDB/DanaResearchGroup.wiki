@@ -12,7 +12,7 @@ Other Linux distributions should work - our software (RMG / ARC / T3 / TCKDB as 
 # Software repositories
 You will need to install `git`
  - Install [RMG from source](https://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/anacondaDeveloper.html) first using conda.
- - [ARC]()
- - [T3]()
- - [TCKDB]()
+ - [ARC](https://github.com/ReactionMechanismGenerator/ARC)
+ - [T3](https://github.com/ReactionMechanismGenerator/T3)
+ - [TCKDB](https://github.com/TCKDB/TCKDB.git)
 
