@@ -55,6 +55,8 @@ It's more convenient, but more importantly it will allow you copy of ARC to auto
 - Log into the server: `ssh [username]@tech-ui01.hep.technion.ac.il`. It will ask you for your passphrase once.
 - Test that this works by typing 'logout' and then logging in back again. The server should not ask you for your password anymore during login.
 
+For troubleshooting (or an authoritative guide) read [ssh.com](https://www.ssh.com/academy/ssh/copy-id).
+
 If you're curious to know what SSH keys are, read [this](https://en.wikipedia.org/wiki/Ssh-keygen).
 
 ## Access files on the server
