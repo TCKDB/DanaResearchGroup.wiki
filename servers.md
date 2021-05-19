@@ -4,7 +4,7 @@ The main server our group uses is called Atlas. It is part of the [Atlas Experim
 
 ## The structure of the Atlas server
 
-Atlas has a unique folder structure that we need to follow. We were asked by the administrator not to install any software (other than git repositories we **develop** and need to work on specific git branches). If you're in doubt consult a group member before installing simething yourself.
+Atlas has a unique folder structure that we need to follow. We were asked by the administrator not to install any software (other than git repositories we **develop** and need to work on specific git branches). If you're in doubt, consult an experienced group member before installing something yourself.
 
 Atlas has three main parent folders:
 
@@ -245,7 +245,7 @@ Don't worry about the details as you should neither need to edit nor write this 
 
 Next, grouped by program (for readability only) we set a series of _system-dependent_ variables that we need to run those programs properly.
 
-For setting variables in `BASH`, there is no space aroud the `=`.
+For setting variables in `BASH`, there is no space around the `=`.
 Looking at the first line for `RMG`, we see `export rmgpy_path='/srv01/technion/[username]/Code/RMG-Py/'`: this creates a variable `rmgpy_path`, which is a string with the value `/srv01/technion/[username]/Code/RMG-Py/`.
 By prefacing the assignation with `export` we make the variable available outside of the `.bashrc` script (it is global in scope).
 
@@ -280,7 +280,7 @@ Assuming you've set up the proper aliases on Atlas (the `.bash_aliases` file), y
 
 You can find examples for these files [here](https://github.com/TCKDB/DanaResearchGroup/tree/main/scripts/Atlas/RMG).
 
-If you'd like to run RMG on several CPUs in parallel, make sure to request the corrent amount of resources (CPUs, memory) in the submit script, and modify the execution line in the `job.sh` file to the following:
+If you'd like to run RMG on several CPUs in parallel, make sure to request the correct amount of resources (CPUs, memory) in the submit script, and modify the execution line in the `job.sh` file to the following:
 
 `python $rmgpy_path/rmg.py -n <Max number of processes allowed> input.py`
 
