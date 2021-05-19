@@ -10,7 +10,7 @@ Atlas has three main parent folders:
 
 - **Home** (`/srv01/technion/[username]`): This is where you login at first. Here you will create a `Code` folder, and clone our git repositories (RMG, ARC, etc.). You have 10 GB of disk space, anything you put here is also backed up periodically by the server admin.
 - **Storage** (`/storage/ce_dana/[username]`): This is where you will actually upload and download files. Here you will create a `runs` folder with additional organized sub folders to execute jobs on the server. This section of the server is **not backed up**. Keep that in mind, you may want to always download important outputs of jobs you run.
-- **Local** (`/Local/ce_dana`): This is where we put software installation files. You do not have write access to this folder, only the server admin and one designated group member can install software here. Don't worry, you will be able to run the software we install it (you have "read access").
+- **Local** (`/Local/ce_dana`): This is where we put software installation files. You do not have write access to this folder, only the server admin and one designated group member can install software here. Don't worry, you will be able to run the software we install there (you have "read access").
 
 ### We emphasize again two things:
 
@@ -26,7 +26,7 @@ Don't forget to replace `[username]` with your actual username on this server (d
 
 The first time you access the server, your computer will ask you if you're sure, since it still does not recognizes this server. Type "yes", and it will remember it from now on.
 
-<p>At this point you will be asked for a password, this is the temporary password you received in the intro meeting to Atlas. If you don't know it, ask one of the group members. This password needs to be changed within a week. So do it now.</p>
+At this point you will be asked for a password. This is the temporary password you received in the intro meeting to Atlas. If you don't know it, ask one of the group members. This password needs to be changed within a week. So do it now :)
 
 ## Changing your password
 
@@ -44,9 +44,9 @@ To logout from the server, simply type `logout` and hit Enter. The terminal will
 ## Set a password-less access (using an RSA SSH key)
 
 Here we'll guide you how to access the server in a secure manner without typing your password every time.
-It's more convenient, but more importantly it will allow you copy of ARC to autonomously access the server.
+It's more convenient, but more importantly it will allow your copy of ARC on your local PC to autonomously access the server.
 
-- Open a terminal on you computer, don't log in to the server yet (if you're already logged in, just type `logout`)
+- Open a terminal on you computer, but don't log in to the server yet (if you're already logged in, just type `logout`)
 - type  `ssh-keygen -t rsa`
 - You will be asked to `"Enter file in which to save the key (/home/<user>/.ssh/id_rsa):"`. Just hit Enter (no need to type anything) to accept the default path.
 - You will be asked to provide a passphrase to protect the key. It could be your server password or anything else. Remember this passphrase, you'll soon need it.
@@ -72,7 +72,7 @@ First, let's connect you to **Home**. Type `sftp://[username]@tech-ui01.hep.tech
 
 Click `Connect`. The server should not ask you for a password if you followed [the above SSH key instructions](https://github.com/TCKDB/DanaResearchGroup/wiki/servers/_edit#set-a-password-less-access-using-an-rsa-ssh-key). You're in!
 
-Now right click on the orange line on the left (you will see its named after your server account), click "Add Bookmark". You will see this new bookmark at the end of the folders list to the left. Right click the created bookmark and select "Rename...". Type "Atlas Home" to rename it.
+Now right click on the orange line on the left (you will see it's named after your server account), click "Add Bookmark". You will see this new bookmark at the end of the folders list to the left. Right click the created bookmark and select "Rename...". Type "Atlas Home" to rename it.
 
 Let's do the same thing for **Storage**. Type `sftp://[username]@tech-ui01.hep.technion.ac.il/storage/ce_dana/[username]` in the "Enter server address..." blank box. Note that you need to replace the **two** `[username]` in the above address with your actual username on the server.
 
@@ -82,7 +82,7 @@ Reminder: On **Home** just clone your git repositories, but don't run jobs from 
 
 ## HTCondor
 
-[HTCondor](https://htcondor.readthedocs.io/en/latest/) is the software Atlas uses to manage jobs you (and many others) submit (a job queue management system).
+[HTCondor](https://htcondor.readthedocs.io/en/latest/) is the software Atlas uses to manage jobs you (and many others) submit. It is a job queue management system.
 
 **HTC** stands for high-throughput-computing, as opposed to **HPC** that stands for high-performance-computing.
 
@@ -101,7 +101,7 @@ If the HTCondor submit file calls an external script to run (e.g., `job.sh`), ma
 
 To make your work much smoother, consider making the following modifications to your `.bashrc` file on the server. Note that this is your `.bashrc` file **on the Atlas server**. You have a separate `.bashrc` file on your local computer and on any other server you might be using. Read [here](https://github.com/TCKDB/DanaResearchGroup/wiki/tips/_edit#bashrc) for more information about what a `.bashrc` file is, and tips for modifying your **local** `.bashrc`.
 
-Login into atlas. Type 'nano ~/.bashrc`. Use only the keyboard (not the mouse) to navigate the file. You can use the arrows and the PageUp/PageDown keys.
+Login into Atlas. Type 'nano ~/.bashrc`. Use only the keyboard (not the mouse) to navigate the file. You can use the arrows and the PageUp/PageDown keys.
 
 First, modify the lines
 
@@ -129,7 +129,7 @@ While still editing `.bashrc`, find the following code block:
 
 Uncomment (remove the leading `#`) from all three lines - this directs our `.bashrc` to execute the `.bash_aliases` file _if it exists_.
 
-Next, we're going to create an aliases (`.bash_aliases`) file for storing shortcut commands.
+Next, we're going to create an aliases file (`.bash_aliases`) for storing shortcut commands.
 
 [Create a new file](https://github.com/TCKDB/DanaResearchGroup/wiki/tips#create-new-files) under your Home folder on the server, and rename it as `.bash_aliases`.
 
@@ -215,15 +215,15 @@ You need to clone your git repositories into a `Code` folder (with capital `C`) 
 
 These commands are useful and will save you time, it's worth learning and using them.
 
-Typing `rc` will "source" the `.bashrc` file. Do this if you update `.bashrc` or `.bash_aliases`, and you'd like the changes to be in effect immediately (otherwise, they'll only affect newly opened terminal windows)
+Typing `rc` will "source" the `.bashrc` file. Do this if you update `.bashrc` or `.bash_aliases`, and you'd like the changes to be in effect immediately (otherwise, they'll only affect newly opened terminal windows).
 
-Typing `erc` (or `rce`) will open an editor and allow you to edit the `.bashrc` file
+Typing `erc` (or `rce`) will open an editor and allow you to edit the `.bashrc` file.
 
-Activate the RMG, ARC, TCKDB, T3, or RMG conda environments by typing `rmge`, `arce`, `tcke`, `t3e`, or `rmge`, respectively.
+Activate the RMG, ARC, TCKDB, T3, or RMS conda environments by typing `rmge`, `arce`, `tcke`, `t3e`, or `rmse`, respectively.
 
 Deactivate a conda environment you are on by typing `deact`.
 
-Change directory to the Code directories of RMG-Py, RMG-database, ARC, T3, TCKDB, by typing `rmgcode`, `dbcode`, `arcode`, `t3code`, or `tckcode`, respectively. Remember you can start typing just `rmgc` and press Tab and it will autocomplete you to `rmgcode`.
+Change directory to the Code directories under **Home** of RMG-Py, RMG-database, ARC, T3, TCKDB, by typing `rmgcode`, `dbcode`, `arcode`, `t3code`, or `tckcode`, respectively. Remember you can start typing just `rmgc` and press Tab and it will autocomplete you to `rmgcode`.
 
 Run RMG, Arkane, ARC, or T3 by typing `rmg`, `arkane`, `arc`, or `t3`, respectively.
 
@@ -233,7 +233,7 @@ Submit a job on the server by typing `sb`.
 
 Check the status of a job on the server by typing `st`.
 
-Change directory to your runs folder under Storage by typing `runs`.
+Change directory to your runs folder under **Storage** by typing `runs`.
 
 
 ### So what do these shortcuts actually do?
