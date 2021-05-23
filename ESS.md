@@ -12,6 +12,7 @@ Gaussian has a viewer called GaussView which was developed by a 3rd party for Ga
 
 QChem is an excellent software, and it supports one of the best DFT methods yet, wb97m-v.
 [IQmol](http://www.iqmol.org/) is a viewer software that works great with QChem files, and it’s free to use (open-source).
+Our experience is that QChem is less good for IRC calculations, and Gaussian a better option.
 
 
 3. [Molpro](https://www.molpro.net/)
