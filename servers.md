@@ -159,9 +159,9 @@ export PYTHONPATH=$PYTHONPATH:/srv01/technion/[username]/Code/RMG-Py/
 # ARC
 export arc_path='/srv01/technion/[username]/Code/ARC/'
 export PYTHONPATH=$PYTHONPATH:/srv01/technion/[username]/Code/ARC/
-export PYTHONPATH=$PYTHONPATH:/srv01/technion/[username]/Code/AutoTST/
-export PYTHONPATH=$PYTHONPATH:/srv01/technion/[username]/Code/KinBot/
-export PYTHONPATH=$PYTHONPATH:/srv01/technion/[username]/Code/TS-GCN/
+export PYTHONPATH=$PYTHONPATH:/Local/ce_dana/Code/AutoTST/
+export PYTHONPATH=$PYTHONPATH:/Local/ce_dana/Code/KinBot/
+export PYTHONPATH=$PYTHONPATH:/Local/ce_dana/Code/TS-GCN/
 
 # T3
 export t3_path='/srv01/technion/[username]/Code/T3/'
