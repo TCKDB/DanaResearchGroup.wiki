@@ -101,6 +101,8 @@ If the HTCondor submit file calls an external script to run (e.g., `job.sh`), ma
 
 To make your work much smoother, consider making the following modifications to your `.bashrc` file on the server. Note that this is your `.bashrc` file **on the Atlas server**. You have a separate `.bashrc` file on your local computer and on any other server you might be using. Read [here](https://github.com/TCKDB/DanaResearchGroup/wiki/tips/_edit#bashrc) for more information about what a `.bashrc` file is, and tips for modifying your **local** `.bashrc`.
 
+Note: Now we are editing the  `.bashrc` file on the Atlas server (not the one on your personal computer).
+
 Login into Atlas. Type 'nano ~/.bashrc`. Use only the keyboard (not the mouse) to navigate the file. You can use the arrows and the PageUp/PageDown keys.
 
 First, modify the lines
