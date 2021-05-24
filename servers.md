@@ -211,7 +211,7 @@ You can also download this file straight from [here](https://github.com/TCKDB/Da
 
 Do not forget to change all `[username]` occurrences with your actual username.
 
-You need to clone your git repositories into a `Code` folder (with capital `C`) under **Home** for these commands to work properly.
+For developers only: You need to clone only the git repositories that you will actively develop (i.e., repositories for which you require specific branches) into a `Code` folder (with capital `C`) under **Home**. Don’t forget to change the aliases in the `.bash_aliases` accordingly. If you’re not sure whether to install a repository or not, please ask.
 
 ### How to use these shortcuts (aliases)?
 
