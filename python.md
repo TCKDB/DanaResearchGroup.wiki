@@ -10,7 +10,9 @@ Then open your [terminal](https://github.com/TCKDB/DanaResearchGroup/wiki/tips#t
 
 Your file may have a different name than what’s written in the above command (a more updated version). If you’re in the correct folder, you can simply type <code>bash An</code> and press <code>Tab</code> to auto-complete the correct file name.
 
+## Resources
 
+Note that you can learn Python perfectly well without using paid services (it's all free).
 If you are interested in learning Python, consider the following online resources: 
 
 <a href="https://campus.gov.il/course/course-v1-cs-gov_cs_selfpy101/
@@ -18,6 +20,34 @@ If you are interested in learning Python, consider the following online resource
 
 <a href="https://www.udemy.com/courses/search/?price=price-free&q=python+&sort=relevance&src=ukw
 ">UDEMY</a>- you can choose what course you want to learn, based on topics, level, language, ratings, video duration etc. NOTE: see price filter button, there are many free courses. 
+
+A full Python course for beginners on [YouTube](https://www.youtube.com/watch?v=rfscVS0vtbw).
+
+## What to learn
+
+Make sure that you master the fundamentals first. It might be tempting to jump into more interesting projects at first, but it's highly important to make sure you have covered all the fundamentals first.
+
+### What are the fundamentals?
+
+- Variables (used to store data)
+- Operators (used to assign, compare, add values)
+- Condition statements (like `if`, `else`, and `elif` that helps control the code flow)
+- Functions (re-usable code blocks to perform specific actions)
+- Data types (integers, floats, binaries, lists, tuples, dictionaries)
+- Loops (`for`, `while`)
+
+After understanding the fundamentals, let's move to more advanced topics.
+
+### What are more advanced topics?
+
+- Using `break` and `else` in `for` loops
+- `try` / `excepts` / `else` blocks
+- list comprehension
+- generators such as range(x), and the difference between a generator and a list
+- Type hints
+- `Class` and object oriented programming (OOP): `self`, `__init__()`, instance variables, arguments and attributes, class inheritence
+
+An even more advanced topic is [Design Patterns](https://education.molssi.org/oop_and_design_patterns/). Make sure you master all of the above and gain experience coding in Python before learning Design Patterns.
 
 
 ## Coding Practices 
@@ -27,3 +57,11 @@ If you are interested in learning Python, consider the following online resource
 - While working in Jupyter notebooks / Jupyter Lab is a great way to analyze experiments and provide tutorials of code, rigorous testing and reproducible research is more easily conducted with a well-organized and documented codebase software repository. 
 - Using private repositories to store and update continuous work is a great way to keep a project backed up.
 - Best practices in software development can change, so we should all inform each other of useful resources, helpful packages, and tools.
+
+
+## Other tips
+
+Try out your new skills by:
+
+- Teaching others about what you've learned
+- Addressing feature requests and solving bugs in our repositories ([RMG-Py](https://github.com/ReactionMechanismGenerator/RMG-Py), [ARC](https://github.com/ReactionMechanismGenerator/ARC), [T3](https://github.com/ReactionMechanismGenerator/T3), [TCKDB](https://github.com/TCKDB/TCKDB))
