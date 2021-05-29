@@ -21,7 +21,9 @@ If you are interested in learning Python, consider the following online resource
 <a href="https://www.udemy.com/courses/search/?price=price-free&q=python+&sort=relevance&src=ukw
 ">UDEMY</a>- you can choose what course you want to learn, based on topics, level, language, ratings, video duration etc. NOTE: see price filter button, there are many free courses. 
 
-A full Python course for beginners on [YouTube](https://www.youtube.com/watch?v=rfscVS0vtbw).
+There are also several full Python courses for beginners on Youtube:
+- [Python Tutorial - Python for Beginners](https://www.youtube.com/watch?v=_uQrJ0TkZlc)
+-  [Learn Python - Full Course for Beginners](https://www.youtube.com/watch?v=rfscVS0vtbw).
 
 ## What to learn
 
