@@ -66,4 +66,4 @@ An even more advanced topic is [Design Patterns](https://education.molssi.org/oo
 Try out your new skills by:
 
 - Teaching others about what you've learned
-- Addressing feature requests and solving bugs in our repositories ([RMG-Py](https://github.com/ReactionMechanismGenerator/RMG-Py), [ARC](https://github.com/ReactionMechanismGenerator/ARC), [T3](https://github.com/ReactionMechanismGenerator/T3), [TCKDB](https://github.com/TCKDB/TCKDB))
+- Addressing feature requests and solving bugs in our repositories ([RMG-Py](https://github.com/ReactionMechanismGenerator/RMG-Py), [ARC](https://github.com/ReactionMechanismGenerator/ARC), [T3](https://github.com/ReactionMechanismGenerator/T3), [TCKDB](https://github.com/TCKDB/TCKDB)). You can look for the ["good first issue"](https://github.com/ReactionMechanismGenerator/ARC/labels/Good%20first%20issue) label to get started.
