@@ -6,7 +6,7 @@ Also, include a nice guide of how to write an abstract
 
 
 
-### Writing a paper
+# Writing a paper
 
 A good manuscript outline will contain the following elements:
 - Abstract: sentence-level summary that concisely describes the narrative of the entire paper. You might find the annotated Nature summary paragraph example a useful place to start, although this is longer than most abstracts for chemistry or CS venues.
