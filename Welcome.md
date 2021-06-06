@@ -4,50 +4,49 @@ Welcome to the team!
 
 These Wiki pages contain a lot of information. You certainly do not need to read it all in a single day. You can always come back to it for reference.
 
-Everyone in our group is happy to assist in what ever is needed. Specifically in a software development group like ours, we know that big dreams could only be achieved when working together.
+Everyone in our group is happy to assist in what ever is needed. Specifically in a software development group like ours, we know that big goals could only be achieved when working together.
 
-If you think something in this Wiki should be modified/updated, feel free to make this change. It is best to consult someone if you are unsure.
+If you think something in this Wiki should be modified/updated, feel free to make this change yourself or consult someone if you are unsure.
 
-Feel free to first read our group’s [Culture and Values](https://github.com/TCKDB/DanaResearchGroup/wiki/culture).
+
 
 ## How to start?
 
-<ul>
+- Read our group’s [Culture and Values](https://github.com/TCKDB/DanaResearchGroup/wiki/culture).
 
-<li>Get a taste of our world by watching this 30 min talk - <a href="https://www.youtube.com/watch?v=5aJw_Jd3BE0">Automated Kinetic Model Generation and Refinement: An Ecosystem of Software Tools</a> given by Alon in November 2020.</li>
+- Get a taste of our world by watching this 30 min talk - <a href="https://www.youtube.com/watch?v=5aJw_Jd3BE0">Automated Kinetic Model Generation and Refinement: An Ecosystem of Software Tools</a> given by Alon in November 2020.
 
-<li>Download <a href="https://slack.com/intl/en-il/">Slack</a>:</li>
-Slack is the way we communicate as a team. After downloading, notify us to receive a link to our group workspace.
+- Download <a href="https://slack.com/intl/en-il/">Slack</a>:
+  Slack is the way we communicate as a team. After downloading, notify us to receive a link to our group workspace.
 
-<li>Sign up for a <a href="https://github.com/join">Github</a> account: </li>
-GitHub is where we store and manage software. After creating your account, let us know what your GitHub username is, so we can add you as a developer to our repositories.
+- Sign up for a <a href="https://github.com/join">Github</a> account:
+  GitHub is where we store and manage software. After creating your account, let us know what your GitHub username is, so we can add you as a developer to our repositories.
 
-<li>Get Linux: </li>
-Linux is an excellent platform for programmers, both new an experienced.
-The Linux flavor we will be using is called “<a href="https://ubuntu.com/download/desktop
-">Ubuntu</a>“.</p>
+- Get Linux:
+  Linux is an excellent platform for programmers, both new an experienced.
+  The Linux flavor we will be using is called “<a href="https://ubuntu.com/download/desktop">Ubuntu</a>“.
 
-There are several ways to install Linux:
-<ul>
-<li>Pure Linux: You can install Linux on you PC/laptop instead of Windows. For that you’ll need an “Ubuntu live” USB installation drive (so no need to download Ubuntu), ask Alon or Mark for this USB drive. This is the recommended way for experienced users or for those who’d like to become experienced users.</li>
-<li>Dual Boot: You can configure your computer to be able to boot up both Windows and Ubuntu (one at a time, you’ll need to restart your computer every time you want to switch between them). Setting this up requires some experience, ask us for help.</li>
-<li>Virtual Machine: This is the recommended way for **new users**. You computer will primarily run Windows, and you’ll experience the virtual machine (VM) as an Ubuntu “window” inside Windows. You can easily go back and forth between Ubuntu and Windows.</li>
-<p>Read <a href="http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/virtualMachineSetup.html">here</a> for how to set up a Linux VM on your Windows computer. </p>
-</ul>
+  There are several ways to install Linux:
 
-<li>Python: </li>
-Python is the main programming language we will be using.
-<a href="https://github.com/TCKDB/DanaResearchGroup/wiki/python">See "Python" on our Wiki</a> for more information and how to properly install it.
+  - Pure Linux: You can install Linux on you PC/laptop instead of Windows. For that you’ll need an “Ubuntu live” USB installation drive (so no need to download Ubuntu), ask Alon or Mark for this USB drive. This is the recommended way for experienced users or for those who’d like to become experienced users.
+  - Dual Boot: You can configure your computer to be able to boot up both Windows and Ubuntu (one at a time, you’ll need to restart your computer every time you want to switch between them). Setting this up requires some experience, ask us for help.
+  - Virtual Machine: This is the recommended way for **new users**. You computer will primarily run Windows, and you’ll experience the virtual machine (VM) as an Ubuntu “window” inside Windows. You can easily go back and forth between Ubuntu and Windows.
+    Read <a href="http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/virtualMachineSetup.html">here</a> for how to set up a Linux VM on your Windows computer.
 
-<li>Bash:</li>
-“Shell” is an interactive interface that allows users to execute commands on Linux (in a terminal). “Bash” stands for “Born Again SHell”. You should be familiar with some very basic Bash commands.</break> 
-<a href="https://github.com/TCKDB/DanaResearchGroup/wiki/bash">See "bash" on our Wiki</a> For more information.</p>
 
-<li>Git:</li>
-Git is a version control tool for software development. You should know git.
-<a href="https://github.com/TCKDB/DanaResearchGroup/wiki/git">See "git" on our Wiki</a>
+- Python:
+  Python is the main programming language we will be using.
+  <a href="https://github.com/TCKDB/DanaResearchGroup/wiki/python">See "Python" on our Wiki</a> for more information and how to properly install it.
 
-</ul>
+- Bash:
+  “Shell” is an interactive interface that allows users to execute commands on Linux (in a terminal). “Bash” stands for “Born Again SHell”. You should be familiar with some very basic Bash commands.
+  <a href="https://github.com/TCKDB/DanaResearchGroup/wiki/bash">See "bash" on our Wiki</a> For more information.
+
+-  Git:
+  Git is a version control tool for software development. You should know git.
+  <a href="https://github.com/TCKDB/DanaResearchGroup/wiki/git">See "git" on our Wiki</a>
+
+
 
 Once on Linux, and now that you have Anaconda with Python and you know git, install the following software repositories:
 
