@@ -66,6 +66,10 @@ When arriving to step 7 of running RMG for the first time, copy an example RMG i
 You’re all set. You can explore the output created in this folder by RMG. Congrats!</li>
 
 <li><a href="https://reactionmechanismgenerator.github.io/ARC/installation.html">ARC</a> </li>
+
+<p> Once you get to <a href="https://reactionmechanismgenerator.github.io/ARC/installation.html#generating-rsa-ssh-keys-and-defining-servers">Generating RSA SSH keys and defining servers</a>. Check out <a href="https://github.com/TCKDB/DanaResearchGroup/wiki/servers#set-a-password-less-access-using-an-rsa-ssh-key">
+Set a password-less access (using an RSA SSH key)</a> for further clarifications.</p> 
+
 <li></li> <a href="https://reactionmechanismgenerator.github.io/T3/installation/">T3</a> </li>
 
 </ul>
