@@ -1,6 +1,48 @@
 Could someone write essential points from this talk?
 https://open.spotify.com/episode/49dibRsd2n5g9mdcpOstXT
 
+## How to not write bad: Practical tips for scientific writing - Molecular Podcasting with Darren Lipomi
+<strong>What is a paper?</strong>
+A paper is an organized description of hypotheses, data and conclusion. It is intended to instruct the reader and to ultimately change his or her behavior. ~George M. Whitesides 
+
+<strong>Start with an outline:</strong>
+First paragraph of the introduction. Start by writing everything in bullet points for yourself, before organizing it. Write your first draft as if no one will ever read it. 
+
+
+<strong>Components of a paper:</strong>
+A paper is a layered device for delivering information. 
+
+<ul>
+<li><strong>Our goal when writing a paper:</strong></li>
+PERSUASION- getting inside the mind of your reader, you want to teach someone your results. Moreover, getting you paper accepted and receiving funding. 
+<li><strong>Hypothesis:</strong></li>
+Making an explicit statement of your hypothesis. Having your hypothesis written down is a lot easier to direct your experiments in service of your hypothesis.  
+<li><strong>Abstract:</strong></li>
+The abstract comes first but it's the last thing written because we don't know what's in the paper yet. State the problem in one sentence, summary and key results- key values, be specific. 
+
+Write why someone should care about the results- in the 3rd person.
+
+Write the abstract in the present tense- different from the rest of the paper which should be written in the past tense.
+
+<li><strong>Introduction:</strong></li> 
+Eye catching first sentence: What we did, why we did it. What's new? And who cares?
+
+Make sure to answer to answer those questions as explicitly as possible. 
+
+<li><strong>Background:</strong></li> 
+Allows you to make friends with other people in the field. Naming coworkers- saying that because of their work there are new questions that have come up that we are trying to answer. What are the holes in the literature of the field and why is filling there holes important. 
+
+<li><strong>Experimental designs:</strong></li> 
+A justification of why you did what you did. If this part isn't mentioned explicitly then sometimes it's part of the background. 
+
+ 
+<li><strong>Results and Discussion:</strong></li> 
+What were the results of the experiment and fabrication procedures? How do your results compare to the results or prediction of others? 
+
+ <li><strong>Conclusion:</strong></li> 
+The conclusions are your opportunity to say what we learned from an "airplane perspective" and what are the next steps. What do we need to do in order to develop this scientific field? And how are our results extendable to other systems? What are the shortcomings and what remains to be done? 
+</ul>
+
 Also, include a nice guide of how to write an abstract
 
 
