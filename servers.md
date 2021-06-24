@@ -273,7 +273,7 @@ Finally, it is possible to put variables inside aliases, e.g. `alias rce='${EDIT
 
 # Running our software on Atlas
 
-We already have our software (RMG, ARC, T3...) installed on Atlas, including the conda environments. You should use these installed repositories, unless you actively develop one of them and require to run on a specific branch, in which case you'll need to install this repository and modify your `.bashrc` to adapt the `PYTHONPATH`s and other aliases.
+We already have our software (RMG, ARC, T3...) installed on Atlas, including the conda environments. So please don't install software and don't create conda environments. Only if you actively develop a software package and require to run on a specific branch, you may install your own copy (don't forget to modify your `.bashrc` to adapt the `PYTHONPATH`s and other aliases).
 
 ## Running RMG on Atlas
 
