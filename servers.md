@@ -271,6 +271,9 @@ In both cases, the aliased command may then be followed by additional options or
 
 Finally, it is possible to put variables inside aliases, e.g. `alias rce='${EDITOR} ~/.bashrc'` where we have previously set the variable `EDITOR` to the program we wish to use to edit text files, instead of hard-coding `nano` or `vim`, etc. into the alias, as above.
 
+# Running our software on Atlas
+
+We already have our software (RMG, ARC, T3...) installed on Atlas, including the conda environments. You should use these installed repositories, unless you actively develop one of them and require to run on a specific branch, in which case you'll need to install this repository and modify your `.bashrc` to adapt the `PYTHONPATH`s and other aliases.
 
 ## Running RMG on Atlas
 
@@ -291,5 +294,9 @@ Change "`<Max number of processes allowed>`" to the number of processors you'd l
 See more information about running RMG in parallel [here](http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/running.html#details-on-the-multiprocessing-implementation).
 
 ## Running ARC on Atlas
+
+ARC should be run on a server node that allows it to submit additional jobs. Atlas nodes do not permit this, and so currently we have an approval to "simply" run ARC on the interactive head node (the login node). If you've set your `.bashrc` file correctly as suggested above, all you need to do is to put your arc `input.yml` file in a folder on the server (do this under **Storage** only, see above). Then just activate the conda arc environment (type `arce`) and run ARC (type `arc`).
+
+We will take care of updating the ARC and RMG repos and the `arc_env` conda environment for everyone.
 
 ## Running T3 on Atlas
