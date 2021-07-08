@@ -34,7 +34,30 @@ Then, for each repository, you will need to update the remote URL from HTTPS to 
 
 It's a good idea to use a key to sign your commits and to do this consistently and it's really easy to set up.
 
-GitHub has a full set of [instructions](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/managing-commit-signature-verification) and once you have a GPG key, you can use it for other secure functions, like signing and encrypting email.
+GitHub has a full set of [instructions](https://docs.github.com/en/github/authenticating-to-github/managing-commit-signature-verification/about-commit-signature-verification) and once you have a GPG key, you can use it for other secure functions, like signing and encrypting email.
+
+Briefly, you'll need to first [generate a GPG key pair](https://docs.github.com/en/github/authenticating-to-github/managing-commit-signature-verification/generating-a-new-gpg-key) if you don't already have one.
+Next, you will need to associate your key with the email address used for GitHub commits, followed by exporting and saving the _public_ key (remember, it's a pair - one private and one public) [to you GitHub profile](https://docs.github.com/en/github/authenticating-to-github/managing-commit-signature-verification/adding-a-new-gpg-key-to-your-github-account).
+
+Once that is done, you should update your local configuration to know about your key:
+```
+$ git config --global user.signingkey $GPGKEYID
+```
+
+You may then choose to individually (manually) sign commits:
+```
+$ git commit -S -m your commit message
+```
+
+or set up automatic signing for the current repository:
+```
+$ git config commit.gpgsign true
+```
+
+or set up automatic signing for all repositories:
+```
+$ git config --global commit.gpgsign true
+```
 
 # Wokflows
 
