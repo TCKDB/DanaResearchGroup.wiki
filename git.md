@@ -59,7 +59,7 @@ or set up automatic signing for all repositories:
 $ git config --global commit.gpgsign true
 ```
 
-# Wokflows
+# Workflows
 
 ## Clone code repositories 
 To clone (copy) a repository from GitHub to your computer, open a terminal, change the directory into the parent directory where this repository should be located (e.g., `~/Code`), and type:
