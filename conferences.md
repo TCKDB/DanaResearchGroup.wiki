@@ -37,6 +37,7 @@ The following is a list of interesting and relevant conferences. Websites might 
 - American Chemical Society (ACS) National Meeting & Exposition
 - International Renewable Energy Storage (IRES) Conference (usually in Germany)
 - Energy Science and Technology (EST)
+- International Conference on Mathematics in (bio)Chemical Kinetics and Engineering (MaCKiE), http://mackie2021.ecust.edu.cn/
 
 #### ML
 - International Conference on Artificial Intelligence in Chemistry and Chemical Engineering, https://waset.org/artificial-intelligence-in-chemistry-and-chemical-engineering-conference
