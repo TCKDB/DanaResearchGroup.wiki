@@ -116,10 +116,10 @@ git log                     # OPTIONAL: shows the recent commits. press "q" to q
 git status                  # OPTIONAL: shows uncommited changes.
 git fetch official          # important: make sure git is "aware" of recent changes to the remote official repo
 
-# if you are on the master branch and would like to update it with the online master branch, do:
+# **if you are on the master branch** and would like to update it with the online master branch, do:
 git pull official master
 
-# if you are on a different branch (not master) and would like to rebase it on the updated online master branch, do:
+# **if you are on a different branch (not master)** and would like to rebase it on the updated online master branch, do:
 git rebase official/master
 ```
 
