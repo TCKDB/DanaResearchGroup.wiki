@@ -47,15 +47,16 @@ Here we'll guide you how to access the server in a secure manner without typing 
 It's more convenient, but more importantly it will allow your copy of ARC on your local PC to autonomously access the server.
 
 - Open a terminal on you computer, but don't log in to the server yet (if you're already logged in, just type `logout`)
-- type  `ssh-keygen -t rsa`
+- type  `ssh-keygen -t rsa` (alternatively replace `rsa` with `ecdsa` here and below for a newer cryptography)
 - You will be asked to `"Enter file in which to save the key (/home/<user>/.ssh/id_rsa):"`. Just hit Enter (no need to type anything) to accept the default path.
 - You will be asked to provide a passphrase to protect the key. It could be your server password or anything else. Remember this passphrase, you'll soon need it.
 - The above command creates a private key (`id_rsa`) and a public key (`id_rsa.pub`) inside a `.ssh` folder under your `Home` directory. (`.ssh` is a [hidden](https://github.com/TCKDB/DanaResearchGroup/wiki/tips#hidden-files) folder)
 - Copy the public key to the server by typing `ssh-copy-id [username]@tech-ui01.hep.technion.ac.il`. Don't forget to replace `[username]` with your actual username on this server.
 - Log into the server: `ssh [username]@tech-ui01.hep.technion.ac.il`. It will ask you for your passphrase once.
 - Test that this works by typing 'logout' and then logging in back again. The server should not ask you for your password anymore during login.
+- If this does not work and you are still prompted for a password, attempt to force key authentication with `ssh -i ~/.ssh/id_rsa [username]@tech-ui01.hep.technion.ac.il` and check for error messages from Atlas. A known error message is `WARNING: UNPROTECTED PRIVATE KEY FILE!`. This may be fixed by locally running `chmod 600 ~/.ssh/id_rsa`. 
 
-For troubleshooting (or an authoritative guide) read [ssh.com](https://www.ssh.com/academy/ssh/copy-id).
+For additional troubleshooting (or an authoritative guide) read [ssh.com](https://www.ssh.com/academy/ssh/copy-id).
 
 If you're curious to know what SSH keys are, read [this](https://en.wikipedia.org/wiki/Ssh-keygen).
 
