@@ -16,6 +16,7 @@
 - Software
   - [[Routine software management|Routine-Software-Management]]
   - [[Development Environments|Integrated-Development-Environments-(IDEs)-and-Editors]]
+  - [[Desktop software applications for research and writing|desktop-software]]
 - Chemistry
   - [[Two Dimentional Molecular Representation|Two Dimentional Molecular Representation]]
 - [[Resources|resources]]
