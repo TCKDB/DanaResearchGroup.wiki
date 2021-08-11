@@ -155,24 +155,24 @@ unset __conda_setup
 
 
 # RMG-Py
-export rmgpy_path='/Local/ce_dana/[username]/Code/RMG-Py/'
-export rmgdb_path='/Local/ce_dana/[username]/Code/RMG-database/'
-export PYTHONPATH=$PYTHONPATH:/Local/ce_dana/[username]/Code/RMG-Py/
+export rmgpy_path='/Local/ce_dana/Code/RMG-Py/'
+export rmgdb_path='/Local/ce_dana/Code/RMG-database/'
+export PYTHONPATH=$PYTHONPATH:$rmgpy_path
 
 # ARC
-export arc_path='/Local/ce_dana/[username]/Code/ARC/'
-export PYTHONPATH=$PYTHONPATH:/Local/ce_dana/[username]/Code/ARC/
+export arc_path='/Local/ce_dana/Code/ARC/'
+export PYTHONPATH=$PYTHONPATH:$arc_path
 export PYTHONPATH=$PYTHONPATH:/Local/ce_dana/Code/AutoTST/
 export PYTHONPATH=$PYTHONPATH:/Local/ce_dana/Code/KinBot/
 export PYTHONPATH=$PYTHONPATH:/Local/ce_dana/Code/TS-GCN/
 
 # T3
-export t3_path='/Local/ce_dana/[username]/Code/T3/'
-export PYTHONPATH=$PYTHONPATH:/Local/ce_dana/[username]/Code/T3/
+export t3_path='/Local/ce_dana/Code/T3/'
+export PYTHONPATH=$PYTHONPATH:$t3_path
 
 # TCKDB
-export tckdb_path='/Local/ce_dana/[username]/Code/TCKDB/'
-export PYTHONPATH=$PYTHONPATH:/Local/ce_dana/[username]/Code/TCKDB/
+export tckdb_path='/Local/ce_dana/Code/TCKDB/'
+export PYTHONPATH=$PYTHONPATH:$tckdb_path
 
 # RMS
 export PATH="$HOME/julia/bin:$PATH"
