@@ -276,6 +276,8 @@ Finally, it is possible to put variables inside aliases, e.g. `alias rce='${EDIT
 
 We already have our software (RMG, ARC, T3...) installed on Atlas, including the conda environments. So please don't install software and don't create conda environments. Only if you actively develop a software package and require to run on a specific branch, you may install your own copy (don't forget to modify your `.bashrc` to adapt the `PYTHONPATH`s and other aliases).
 
+Note that any `job.sh` file your run must be defined as "executable" by typing `chmod +x job.sh` in the folder this file is located. This only needs to be done once, and the "executable" property of the file will remain every time you copy-paste it into additional run folders.
+
 ## Running RMG on Atlas
 
 Assuming you've set up the proper aliases on Atlas (the `.bash_aliases` file), you'll now need three files to spawn an RMG run:
