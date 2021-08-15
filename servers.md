@@ -283,7 +283,7 @@ Note that any `job.sh` file your run must be defined as "executable" by typing `
 Assuming you've set up the proper aliases on Atlas (the `.bash_aliases` file), you'll now need three files to spawn an RMG run:
 
 - `submit.sub` - A submit script that tells the server how many resources (CPU, memory) to allocate and what to run.
-- `job.sh` - A short scripts that tells the server how to run RMG.
+- `job.sh` - A short scripts that tells the server how to run RMG (**needs to be "executable", see above)**.
 - `input.py` - The RMG input file that tells RMG which system to generate a model for.
 
 You can find examples for these files [here](https://github.com/TCKDB/DanaResearchGroup/tree/main/scripts/Atlas/RMG).
