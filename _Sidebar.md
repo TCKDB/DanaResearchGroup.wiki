@@ -5,7 +5,7 @@
 - [[Culture and Values|culture]]
 - [[Roles in the group|roles]]
 - [[Conferences|conferences]]
-- [[Manuscripts|manuscripts]]
+- [[Writing|writing]]
 
 ### Tools
 - Languages
