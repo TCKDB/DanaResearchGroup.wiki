@@ -1,15 +1,20 @@
-Could someone write essential points from this talk?
-https://open.spotify.com/episode/49dibRsd2n5g9mdcpOstXT
+# How to not write bad?
 
-## How to not write bad: Practical tips for scientific writing - Molecular Podcasting with Darren Lipomi
+Practical tips for scientific writing from the ["Molecular Podcasting"](https://open.spotify.com/episode/49dibRsd2n5g9mdcpOstXT) podcast by Darren Lipomi.
+
+
 <strong>What is a paper?</strong>
-A paper is an organized description of hypotheses, data and conclusion. It is intended to instruct the reader and to ultimately change his or her behavior. ~George M. Whitesides 
+
+A paper is an organized description of hypotheses, data and conclusion.
+It is intended to instruct the reader and to ultimately change his or her behavior. ~George M. Whitesides 
 
 <strong>Start with an outline:</strong>
-First paragraph of the introduction. Start by writing everything in bullet points for yourself, before organizing it. Write your first draft as if no one will ever read it. 
+
+Start by writing "everything" in **bullet points** for yourself, before organizing it. Write your first draft as if no one will ever read it (it shouldn't be "pretty", it's just for you). 
 
 
 <strong>Components of a paper:</strong>
+
 A paper is a layered device for delivering information. 
 
 <ul>
@@ -20,7 +25,7 @@ Making an explicit statement of your hypothesis. Having your hypothesis written 
 <li><strong>Abstract:</strong></li>
 The abstract comes first but it's the last thing written because we don't know what's in the paper yet. State the problem in one sentence, summary and key results- key values, be specific. 
 
-Write why someone should care about the results- in the 3rd person.
+Write why someone should care about the results- in the 3<sup>rd</sup> person body.
 
 Write the abstract in the present tense- different from the rest of the paper which should be written in the past tense.
 
@@ -46,8 +51,6 @@ The conclusions are your opportunity to say what we learned from an "airplane pe
 Also, include a nice guide of how to write an abstract
 
 
-
-
 # Writing a paper
 
 A good manuscript outline will contain the following elements:
@@ -56,3 +59,18 @@ A good manuscript outline will contain the following elements:
 - Results: list of the key figure and table elements, which collectively summarize the most important experiments. How will results be depicted? Think about this early on--there are few things less interesting than a long manuscript full of quantitative results tables.
 - Discussion: any placeholder discussion sections of interesting analyses/conclusions that we already know can be included.
 - SI: any placeholder SI sections that define the total set of experiments to be performed for the paper.
+
+# Tips for writing an abstract
+
+Writing an abstract is usually the last thing we do in a paper.
+However, sometimes we are just required to write an abstract and nothing else, e.g., for a conference talk.
+
+Here are the typical kinds of information found in most abstracts:
+
+1. The **context** or background information for your research; the **general topic** under study; the **specific topic** of your research
+2. The central **research questions** or statement of the **problem** your research addresses, and the **objectives**
+3. **What’s already known** about this question, what **previous research** has done or shown
+4. The main **reason(s)**, the "Why?", the **rationale**, the **goals** for your research: Why is it important to address these questions? Are you, for example, examining a new topic? Why is that topic worth examining? Are you filling a gap in previous research? Applying new methods to take a fresh look at existing ideas or data? Resolving a dispute within the literature in your field? . . .
+5. Your research and/or analytical **methods**
+6. Your main **findings**, **results**, or **arguments**
+7. The **significance** or **implications** of your findings or arguments (i.e., your "conclusions" in short)
