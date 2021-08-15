@@ -74,3 +74,5 @@ Here are the typical kinds of information found in most abstracts:
 5. Your research and/or analytical **methods**
 6. Your main **findings**, **results**, or **arguments**
 7. The **significance** or **implications** of your findings or arguments (i.e., your "conclusions" in short)
+
+(sources: [wisc](https://writing.wisc.edu/handbook/assignments/writing-an-abstract-for-your-research-paper/), [scribbr](https://www.scribbr.com/dissertation/abstract/))
