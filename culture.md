@@ -23,7 +23,6 @@
 - However, Slack is nice because it provides a semi-permanent record of scientific conversations and makes it easy for others to participate and for new members to read and search. A Slack channel that is public to the rest of the group is a recommended place for talking about research updates/progress/questions. Feel free to “eavesdrop” on any of these channels and contribute your thoughts. Research is more fun with more people involved!
 - Don’t ever feel that you’re wasting my time or bothering me. You can let me know if I’m too slow to respond and it’s urgent (e.g., a nearing deadline); the fastest way to reach me in that case is by email, not Slack. I will do the same for you: if there is something with a specific deadline, I will let you know in my message. 
 - We should all try to be as responsive to each other as possible. While I may send messages outside of normal working hours, I won’t expect you to be working when I’m working; you don’t need to respond to non-urgent emails in the evenings or on weekends.
-- We are trying out Asana as a project management tool to keep track of tasks and deadlines. I anticipate that we’ll use Asana for high-level project tracking and that you will update it with new tasks/todos after meetings and discussions. This will help us keep track of major milestones.
 
 
 ### One-on-one Meetings
