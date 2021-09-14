@@ -320,7 +320,7 @@ servers = {
         'path': '/storage/ce_dana/',
         'cluster_soft': 'HTCondor',
         'un': '[username]',
-        'cpus': 10,
+        'cpus': 8,
         'memory': 256,
     },
 }
