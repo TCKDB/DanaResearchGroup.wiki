@@ -4,7 +4,7 @@ The main server our group uses is called Atlas. It is part of the [Atlas Experim
 
 ## The structure of the Atlas server
 
-Atlas has a unique folder structure that we need to follow. We were asked by the administrator not to install any software (other than git repositories we **develop** and need to work on specific git branches). If you're in doubt, consult an experienced group member before installing something yourself.
+Atlas has a unique folder structure that we need to follow. We were asked by the administrator **not to install any software** (other than git repositories we **develop** and need to work on specific git branches). If you're in doubt, consult an experienced group member before installing something yourself.
 
 Atlas has three main parent folders:
 
@@ -15,7 +15,7 @@ Atlas has three main parent folders:
 ### We emphasize again two things:
 
 - Only run jobs from **Storage**, _not_ from **Home**.
-- Do not install any software yourself.
+- ***Do not install any software yourself** unless you know what you're doing.
 
 
 ## Connecting to Atlas
@@ -39,7 +39,7 @@ NOTE: Don't worry if nothing appears on the screen when typing passwords, it rec
 
 ## Logging out
 
-To logout from the server, simply type `logout` and hit Enter. The terminal will remain open, but new commands will be executed on your local computer and not on the server.
+To logout from the server, simply type `logout` and hit Enter. You are now logged out from the server. The terminal will remain open, but new commands will be executed on your local computer and not on the server.
 
 ## Set a password-less access (using an RSA SSH key)
 
@@ -298,8 +298,53 @@ See more information about running RMG in parallel [here](http://reactionmechani
 
 ## Running ARC on Atlas
 
-ARC should be run on a server node that allows it to submit additional jobs. Atlas nodes do not permit this, and so currently we have an approval to "simply" run ARC on the interactive head node (the login node). If you've set your `.bashrc` file correctly as suggested above, all you need to do is to put your arc `input.yml` file in a folder on the server (do this under **Storage** only, see above). Then just activate the conda arc environment (type `arce`) and run ARC (type `arc`).
+We run ARC directly on the head node of Atlas. This means that we simply run it, and we don't submit it as a job.
 
-We will take care of updating the ARC and RMG repos and the `arc_env` conda environment for everyone.
+Before running ARC, create a new folder under **home** and name it `.arc` (yes, it starts with a `.`).
+This folder should contain two files, `settings.py` and `submit.py`.
+
+The `settings.py` file contains instructions for ARC for how to submit jobs inside the Atlas server. You need to change `[username]` to your actual username. Any parameter you add to this file will override the corresponding parameter in the `setting.py` in the ARC repository (`ARC/arc/settings/settings.py`).
+Here's the recommended content for this file:
+
+```python
+"""
+ARC's settings
+"""
+
+import os
+import string
+import sys
+
+servers = {
+    'local': {
+        'path': '/storage/ce_dana/',
+        'cluster_soft': 'HTCondor',
+        'un': '[username]',
+        'cpus': 10,
+        'memory': 256,
+    },
+}
+
+
+global_ess_settings = {
+    'gaussian': 'local',
+    'orca': 'local',
+    'molpro': 'local',
+}
+
+# Electronic structure software ARC may access (use lowercase):
+supported_ess = ['gaussian', 'molpro', 'orca']
+
+```
+
+You may find these two files [here](https://github.com/TCKDB/DanaResearchGroup/tree/main/scripts/Atlas/.arc).
+
+To actually run ARC, create a dedicated project for this run (e.g., `/storage/ce_dana/[username]/runs/ARC/xa1001/`, do this under **Storage** only, see above), and create an ARC input file (`input.yml`) there (see examples [here](https://github.com/ReactionMechanismGenerator/ARC/tree/master/examples)).
+
+Then just activate the conda arc environment (type `arce`) and run ARC (type `arc`). Simple. (really)
+
+We will take care of updating the ARC and RMG repos and the `arc_env` conda environment for everyone in the group. Contact Alon if you're missing a specific update to the master branch of any of these repos.
 
 ## Running T3 on Atlas
+
+Comming soon...
