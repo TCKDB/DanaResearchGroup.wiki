@@ -15,7 +15,8 @@ Atlas has three main parent folders:
 ### We emphasize again two things:
 
 - Only run jobs from **Storage**, _not_ from **Home**.
-- ***Do not install any software yourself** unless you know what you're doing.
+- ***Do not install any software yourself!**
+
 
 
 ## Connecting to Atlas
@@ -95,7 +96,10 @@ Some HTCondor commands:
 
 Tips:
 
-If the HTCondor submit file calls an external script to run (e.g., `job.sh`), make sure that this external script is executable (e.g., by `chmod u+x path/to/folder/job.sh`)
+- If the HTCondor submit file calls an external script to run (e.g., `job.sh`), make sure that this external script is executable (e.g., by `chmod u+x path/to/folder/job.sh`)
+- There is a second login node that is usually less busy, `tech-ui02.hep.technion.ac.il`
+- No compute or memory intensive work should be done on the interactive (login) nodes. You can use "condor_submit -interactive job.sub" for that (make sure to close that job when done, to free the resources).
+
 
 
 ## Set up convenient shortcuts
@@ -175,7 +179,8 @@ export tckdb_path='/Local/ce_dana/Code/TCKDB/'
 export PYTHONPATH=$PYTHONPATH:$tckdb_path
 
 # RMS
-export PATH="$HOME/julia/bin:$PATH"
+export PATH="/Local/ce_dana/julia/bin:$PATH"
+export JULIA_DEPOT_PATH=/Local/ce_dana/julia/packages
 
 # personalized aliases
 
@@ -276,7 +281,7 @@ Finally, it is possible to put variables inside aliases, e.g. `alias rce='${EDIT
 
 We already have our software (RMG, ARC, T3...) installed on Atlas, including the conda environments. So please don't install software and don't create conda environments. Only if you actively develop a software package and require to run on a specific branch, you may install your own copy (don't forget to modify your `.bashrc` to adapt the `PYTHONPATH`s and other aliases).
 
-Note that any `job.sh` file your run must be defined as "executable" by typing `chmod +x job.sh` in the folder this file is located. This only needs to be done once, and the "executable" property of the file will remain every time you copy-paste it into additional run folders.
+Note that any `job.sh` file your run must be defined as "executable" by typing `chmod u+x job.sh` in the folder this file is located. This only needs to be done once, and the "executable" property of the file will remain every time you copy-paste it into additional run folders.
 
 ## Running RMG on Atlas
 
@@ -321,7 +326,7 @@ servers = {
         'cluster_soft': 'HTCondor',
         'un': '[username]',
         'cpus': 8,
-        'memory': 256,
+        'memory': 40,
     },
 }
 
