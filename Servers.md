@@ -4,7 +4,7 @@ See: https://www.hep.technion.ac.il/DokuWiki/doku.php/danagroup:start
 
 (you'll need your Atlas login credentials view/edit this content)
 
-# Remote Access of Group Machines
+# Remote Access to Group Computers
 
 Desktop machines owned by the group are setup to allow remote access via `ssh` (secure shell).
 To do so, you must have
