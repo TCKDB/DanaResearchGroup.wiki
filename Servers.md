@@ -22,9 +22,9 @@ The `-Y` is needed to allow graphical programs to run.
 ## Launching graphical applications
 At the command prompt, enter the program name followed by `&` (to background the process) and enter.
 Some of the graphical applications you are most likely to launch are (N.B. `$` just means "at a regular prompt"):
-1. JetBrains Python IDE (select from toolbox menu):        $ jetbrains-toolbox&
-2. VS Codium IDE (same as Visual Studio Code):             $ codium&
-3. Nautilus file browser:                                  $ nautilus&
+1. PyCharm Python IDE (select from toolbox menu):        $ jetbrains-toolbox&
+2. VS Codium IDE (same as Visual Studio Code):           $ codium&
+3. Nautilus file browser:                                $ nautilus&
 
 If you forget the `&`, the application will take over the terminal until it is closed!
 If this happens, don't panic - there is an easy way to fix it:
