@@ -9,15 +9,19 @@ See: https://www.hep.technion.ac.il/DokuWiki/doku.php/danagroup:start
 Desktop machines owned by the group are setup to allow remote access via `ssh` (secure shell).
 To do so, you must have
 1. an existing user account on the machine
-2. an ssh client installed on the machine you are using to perform the remote login
-3. access to the [Technion VPN](https://cis.technion.ac.il/en/central-services/communication/off-campus-connection/ssl-vpn/)
+2. an `ssh` client installed on the machine you are using to perform the remote login
+3. access to the [Technion VPN](https://cis.technion.ac.il/en/central-services/communication/off-campus-connection/ssl-vpn/) for off-campus logins
 
 If you need a user account, please contact Mark Fuller, the lab manager.
 He will provide you with a username and the machine address.
 
+For those logging in from Windows, please see instructions [here](http://ocean.stanford.edu/courses/ESS141/PuTTY/) for installing the `PuTTY` client.
+Follow the instructions to enable X11 forwarding to run graphical applications over `ssh`
+
 ## Connecting
 To connect via `ssh`, run the command `ssh -Y $USERNAME@$ADDRESS` (where $USERNAME and $ADDRESS are the variables you have been provided) and follow the commend prompts to enter your password and login.
 The `-Y` is needed to allow graphical programs to run.
+`PuTTY` users may have already turned on X forwarding by default.
 
 ## Launching graphical applications
 At the command prompt, enter the program name followed by `&` (to background the process) and enter.
