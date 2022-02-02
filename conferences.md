@@ -41,6 +41,7 @@ The following is a list of interesting and relevant conferences. Websites might 
 - Symposium on Ammonia Energy, https://valmed4.wixsite.com/ammonia-symposium
 - Low-Carbon Combustion, https://lowcarbon.sciencesconf.org/
 - Fuel Science: From Production to Propulsion (Aachen, DE), https://www.fuelcenter.rwth-aachen.de/cms/Fuelcenter/Austausch/Internationale-Konferenz/~rwsva/10-Internationale-Konferenz-2022/
+- International Conference on Numerical Combustion, https://www.combustioninstitute.org/ci-event/international-meeting-on-numerical-combustion
 
 #### ML
 - International Conference on Artificial Intelligence in Chemistry and Chemical Engineering, https://waset.org/artificial-intelligence-in-chemistry-and-chemical-engineering-conference
