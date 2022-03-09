@@ -14,6 +14,7 @@
   - [[git|git]]
 - [[Servers|servers]]
 - Software
+  - [[Software Engineering|software-engineering]]
   - [[Routine software management|Routine-Software-Management]]
   - [[Development Environments|Integrated-Development-Environments-(IDEs)-and-Editors]]
   - [[Desktop software applications for research and writing|desktop-software]]
