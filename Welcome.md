@@ -22,8 +22,8 @@ If you think something in this Wiki should be modified/updated, feel free to mak
 - Sign up for a <a href="https://github.com/join">Github</a> account:
   GitHub is where we store and manage software. After creating your account, let us know your GitHub username so we can add you as a developer to our repositories.
 
-- Workspace: our office is located at the Chemical engineering department on the third floor, room 321. 
-as a group member, you can use the computers in the office or work on your own computer. We encourage you to work in the office to make a new connection with the group members and to ask questions.
+- Workspace: our office is located in the Chemical engineering department on the third floor, room 321. 
+as a group member, you can use the computers in the office or work on your computer. We encourage you to work in the office to make a new connection with the group members and to ask questions.
 
 - Get Linux:
   Linux is an excellent platform for programmers, both new and experienced.
@@ -42,7 +42,7 @@ as a group member, you can use the computers in the office or work on your own c
   <a href="https://github.com/TCKDB/DanaResearchGroup/wiki/python">See "Python" on our Wiki</a> for more information and how to properly install it.
 
 - Bash:
-  “Shell” is an interactive interface that allows users to execute commands on Linux (in a terminal). “Bash” stands for “Born Again SHell”. You should be familiar with some very basic Bash commands.
+  “Shell” is an interactive interface that allows users to execute commands on Linux (in a terminal). “Bash” stands for “Born Again Shell”. You should be familiar with some very basic Bash commands.
   <a href="https://github.com/TCKDB/DanaResearchGroup/wiki/bash">See "bash" on our Wiki</a> For more information.
 
 -  Git:
@@ -55,7 +55,7 @@ Once on Linux, and now that you have Anaconda with Python and you know git, inst
 
 (Tip: Create a new folder under Home named "Code" and clone all your git repositories there.)
 
-Before installation these software repositories, it’s recommended to type <code>sudo apt install gcc g++ make</code> to make sure you have all the necessary compilers installed.
+Before installing these software repositories, it’s recommended to type <code>sudo apt install gcc g++ make</code> to make sure you have all the necessary compilers installed.
 
 <ul>
 <li>RMG: Follow the instructions <a href="http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/anacondaDeveloper.html">in this link</a> to install RMG, start from step number 3.
