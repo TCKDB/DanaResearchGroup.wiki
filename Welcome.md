@@ -11,7 +11,7 @@ If you think something in this Wiki should be modified/updated, feel free to mak
 
 
 ## How to start?
-"
+
 - Read our group’s <a href="https://github.com/TCKDB/DanaResearchGroup/wiki/culture">Culture and Values</a>, this information page will give you some understanding of our vision for the group and work ethics that will guide you down the road.
 
 - Get a taste of our world by watching this 30 min talk - <a href="https://www.youtube.com/watch?v=5aJw_Jd3BE0">Automated Kinetic Model Generation and Refinement: An Ecosystem of Software Tools</a> given by Alon in November 2020.
