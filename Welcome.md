@@ -2,9 +2,9 @@
 
 Welcome to the team!
 
-These Wiki pages contain a lot of information. You certainly do not need to read it all in a single day. You can always come back to it for reference.
+These Wiki pages contain a lot of information don’t be worried, you can always come back to it for reference.
 
-Everyone in our group is happy to assist in what ever is needed. Specifically in a software development group like ours, we know that big goals could only be achieved when working together.
+Everyone in our group is happy to assist in whatever is needed. Specifically, in a software development group like ours, we know that big goals could only be achieved when working together.
 
 If you think something in this Wiki should be modified/updated, feel free to make this change yourself or consult someone if you are unsure.
 
@@ -12,7 +12,7 @@ If you think something in this Wiki should be modified/updated, feel free to mak
 
 ## How to start?
 
-- Read our group’s [Culture and Values](https://github.com/TCKDB/DanaResearchGroup/wiki/culture).
+- Read our group’s Culture and Values, this information page will give you some understanding of our vision for the group and work ethics that will guide you down the road.
 
 - Get a taste of our world by watching this 30 min talk - <a href="https://www.youtube.com/watch?v=5aJw_Jd3BE0">Automated Kinetic Model Generation and Refinement: An Ecosystem of Software Tools</a> given by Alon in November 2020.
 
@@ -21,6 +21,9 @@ If you think something in this Wiki should be modified/updated, feel free to mak
 
 - Sign up for a <a href="https://github.com/join">Github</a> account:
   GitHub is where we store and manage software. After creating your account, let us know what your GitHub username is, so we can add you as a developer to our repositories.
+
+- Workspace: our office is located at the Chemical engineering department on the third floor, room 321. 
+as a group member, you can use the computers in the office or work on your own computer. We encourage you to work in the office to make a new connection with the group members and to ask questions.
 
 - Get Linux:
   Linux is an excellent platform for programmers, both new an experienced.
