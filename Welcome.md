@@ -11,8 +11,8 @@ If you think something in this Wiki should be modified/updated, feel free to mak
 
 
 ## How to start?
-
-- Read our group’s Culture and Values, this information page will give you some understanding of our vision for the group and work ethics that will guide you down the road.
+"
+- Read our group’s <a href="https://github.com/TCKDB/DanaResearchGroup/wiki/culture">Culture and Values</a>, this information page will give you some understanding of our vision for the group and work ethics that will guide you down the road.
 
 - Get a taste of our world by watching this 30 min talk - <a href="https://www.youtube.com/watch?v=5aJw_Jd3BE0">Automated Kinetic Model Generation and Refinement: An Ecosystem of Software Tools</a> given by Alon in November 2020.
 
@@ -20,20 +20,20 @@ If you think something in this Wiki should be modified/updated, feel free to mak
   Slack is the way we communicate as a team. After downloading, notify us to receive a link to our group workspace.
 
 - Sign up for a <a href="https://github.com/join">Github</a> account:
-  GitHub is where we store and manage software. After creating your account, let us know what your GitHub username is, so we can add you as a developer to our repositories.
+  GitHub is where we store and manage software. After creating your account, let us know your GitHub username so we can add you as a developer to our repositories.
 
 - Workspace: our office is located at the Chemical engineering department on the third floor, room 321. 
 as a group member, you can use the computers in the office or work on your own computer. We encourage you to work in the office to make a new connection with the group members and to ask questions.
 
 - Get Linux:
-  Linux is an excellent platform for programmers, both new an experienced.
+  Linux is an excellent platform for programmers, both new and experienced.
   The Linux flavor we will be using is called “<a href="https://ubuntu.com/download/desktop">Ubuntu</a>“.
 
   There are several ways to install Linux:
 
-  - Pure Linux: You can install Linux on you PC/laptop instead of Windows. For that you’ll need an “Ubuntu live” USB installation drive (so no need to download Ubuntu), ask Alon or Mark for this USB drive. This is the recommended way for experienced users or for those who’d like to become experienced users.
+  - Pure Linux: You can install Linux on your PC/laptop instead of Windows. For that, you’ll need an “Ubuntu live” USB installation drive (so no need to download Ubuntu), ask Alon or Mark for this USB drive. This is the recommended way for experienced users or for those who’d like to become experienced users.
   - Dual Boot: You can configure your computer to be able to boot up both Windows and Ubuntu (one at a time, you’ll need to restart your computer every time you want to switch between them). Setting this up requires some experience, ask us for help.
-  - Virtual Machine: This is the recommended way for **new users**. You computer will primarily run Windows, and you’ll experience the virtual machine (VM) as an Ubuntu “window” inside Windows. You can easily go back and forth between Ubuntu and Windows.
+  - Virtual Machine: This is the recommended way for **new users**. Your computer will primarily run Windows, and you’ll experience the virtual machine (VM) as an Ubuntu “window” inside Windows. You can easily go back and forth between Ubuntu and Windows.
     Read <a href="http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/virtualMachineSetup.html">here</a> for how to set up a Linux VM on your Windows computer.
 
 
