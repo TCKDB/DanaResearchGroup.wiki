@@ -2,7 +2,7 @@
 
 Welcome to the team!
 
-These Wiki pages contain a lot of information don’t be worried, you can always come back to it for reference.
+These Wiki pages contain a lot of information, no need to read it all at once, you can always come back to it for reference.
 
 Everyone in our group is happy to assist in whatever is needed. Specifically, in a software development group like ours, we know that big goals could only be achieved when working together.
 
@@ -22,11 +22,11 @@ If you think something in this Wiki should be modified/updated, feel free to mak
 - Sign up for a <a href="https://github.com/join">Github</a> account:
   GitHub is where we store and manage software. After creating your account, let us know your GitHub username so we can add you as a developer to our repositories.
 
-- Workspace: our office is located in the Chemical engineering department on the third floor, room 321. 
-as a group member, you can use the computers in the office or work on your computer. We encourage you to work in the office to make a new connection with the group members and to ask questions.
+- Workspace: Our office is located in the Chemical Engineering Department on the third floor, room 321. This is where graduate students sit. 
+Undergraduate students can use the available computers at the office or work on their own computer. We encourage undergraduate students to work from the office as well to make connections with group members and to ask questions.
 
 - Get Linux:
-  Linux is an excellent platform for programmers, both new and experienced.
+  Linux is an excellent platform for programmers, both new and experienced. Our office and lab computers mostly run Linux. If you'd like, you can also convert your own machine to gain even more experience with it. (Practical tips: MS Office is unavailable on Linux, there a free similar software, or you can use Office 365 online.)
   The Linux flavor we will be using is called “<a href="https://ubuntu.com/download/desktop">Ubuntu</a>“.
 
   There are several ways to install Linux:
@@ -43,7 +43,7 @@ as a group member, you can use the computers in the office or work on your compu
 
 - Bash:
   “Shell” is an interactive interface that allows users to execute commands on Linux (in a terminal). “Bash” stands for “Born Again Shell”. You should be familiar with some very basic Bash commands.
-  <a href="https://github.com/TCKDB/DanaResearchGroup/wiki/bash">See "bash" on our Wiki</a> For more information.
+  <a href="https://github.com/TCKDB/DanaResearchGroup/wiki/bash">See "bash" on our Wiki</a> for more information.
 
 -  Git:
   Git is a version control tool for software development. You should know git.
@@ -51,7 +51,7 @@ as a group member, you can use the computers in the office or work on your compu
 
 
 
-Once on Linux, and now that you have Anaconda with Python and you know git, install the following software repositories:
+Our office and lab computers come pre-installed with the environments and software tools we develop. Once on Linux, and now that you have Anaconda with Python and you know git, you can also install the software repositories on your own computer, if you'd like:
 
 (Tip: Create a new folder under Home named "Code" and clone all your git repositories there.)
 
