@@ -13,6 +13,8 @@
   - [[bash|bash]]
   - [[git|git]]
 - [[Servers|servers]]
+  - [[Atlas|Atlas]]
+  - [[Zeus|Zeus]]
 - Software
   - [[Software Engineering|software-engineering]]
   - [[Routine software management|Routine-Software-Management]]
