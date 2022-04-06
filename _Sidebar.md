@@ -12,7 +12,7 @@
   - [[Python|python]]
   - [[bash|bash]]
   - [[git|git]]
-- [[Servers|servers]]
+- Servers
   - [[Atlas|Atlas]]
   - [[Zeus|Zeus]]
 - Software
