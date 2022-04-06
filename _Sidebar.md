@@ -40,3 +40,4 @@
 ### Check lists
 - [[Entering|entering]]
 - [[Departing|departing]]
+- [[video|video]]
