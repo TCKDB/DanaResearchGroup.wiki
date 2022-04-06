@@ -6,6 +6,7 @@
 - [[Roles in the group|roles]]
 - [[Conferences|conferences]]
 - [[Writing|writing]]
+- [[Meeting records|Meeting records]]
 
 ### Tools
 - Languages
