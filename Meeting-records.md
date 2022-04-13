@@ -7,6 +7,6 @@
 - <a href="https://panoptotech.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=60455079-4d2a-4957-8ae1-ad4a00d0dab9">level of theory</a> - basic information on HF and DFT theories.
 
 # Technical sessions:
-- <a href="https://www.youtube.com/watch?v=SD0uehAlX2k&t=3s">RMG Workshop October 2019, Session 04: Version control using Git and GitHub</a>
+- <a href="https://www.youtube.com/watch?v=SD0uehAlX2k&t=3s">Version control using Git and GitHub</a>
 - <a href="https://www.youtube.com/watch?v=EuCk2HmIe1o">Sensitivity Analysis</a>
 - <a href="https://www.youtube.com/watch?v=qf_FQyHE-MU">Scripts and IPython Notebooks in RMG</a>
