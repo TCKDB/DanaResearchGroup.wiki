@@ -10,3 +10,15 @@
 
 4. Energy program Affiliation free of charge for 3 years starting June 2020 - choose the Energy program.   
 
+# Gaussian
+* In order to execute Gaussian, the following command should be added to the submit script:
+
+  `source /usr/local/g09/setup.sh`
+
+* Each compute node contains 80 cores and 378 GB RAM, and the available queues:
+zeus_all_q (24 h),  zeus_long_q (72 h), zeus_short_q (3 h).
+
+* one can work on GPUs (2 GPU nodes are available for public usage), the queue is  gpu_v100_q.
+Each GPU node contains 40 cores, 4 Tesla V100 graphical cards and 378 GB RAM.
+
+ 
