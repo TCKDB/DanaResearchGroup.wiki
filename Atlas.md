@@ -9,6 +9,9 @@ https://www.hep.technion.ac.il/DokuWiki/doku.php/danagroup:start
 
 (you'll need your Atlas login credentials view/edit this secured content)
 
+One important thing to note: You are requested not to install any software on Atlas, we use a single repo for ARC.
+
+
 ## Running ARC on Atlas
 
 We run ARC on the head node, since unlike other servers, only the head of Atlas can submit jobs. This means we don't submit ARC as a job, but simply run it on the login terminal.
