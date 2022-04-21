@@ -13,7 +13,7 @@
   - [[Python|python]]
   - [[bash|bash]]
   - [[git|git]]
-- Servers
+- [[Servers|Servers]]
   - [[Atlas|Atlas]]
   - [[Zeus|Zeus]]
 - [[Remote Access to Group Computers]]
