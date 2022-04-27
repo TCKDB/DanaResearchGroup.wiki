@@ -7,11 +7,6 @@
 - [[Conferences|conferences]]
 - [[Meeting records|Meeting records]]
 
-### Dissemination
-- [[Writing|writing]]
-- [[Journals|journals]]
-- [[Conferences|conferences]]
-
 ### Tools
 - Languages
   - [[Python|python]]
@@ -42,6 +37,11 @@
 
 ### How-to's
 - [[Installations|installations]]
+
+### Dissemination
+- [[Writing|writing]]
+- [[Journals|journals]]
+- [[Conferences|conferences]]
 
 ### Check lists
 - [[Entering|entering]]
