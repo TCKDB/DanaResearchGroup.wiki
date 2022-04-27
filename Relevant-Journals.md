@@ -1,0 +1,31 @@
+- [International Journal of Chemical Kinetics](https://onlinelibrary.wiley.com/journal/10974601): This journal is devoted exclusively to chemical kinetics in gas phase, condensed phase, polymer reaction kinetics, and biochemical and surface kinetics. IF 2020: 1.462
+
+- [The Journal of Physical Chemistry A](https://pubs.acs.org/journal/jpcafh): Publishes experimental, theoretical, and computational research on the physical chemistry of molecules, ions, radicals, clusters, and aerosols. Section A3 focuses on Combustion and Plasma Chemistry, section A4 focuses on New Tools and Methods in Experiment and Theory. IF 2020: 2.781
+
+- [The Journal of Physical Chemistry B](https://pubs.acs.org/journal/jpcbfk): Publishes experimental, theoretical and computational research in the area of biophysics, biochemistry, biomaterials, and soft matter. IF 2020: 2.991
+
+- [The Journal of Physical Chemistry C](https://pubs.acs.org/journal/jpccck): Publishes experimental, theoretical and computational research on the physical chemistry of nano, low-dimensional and bulk materials; chemical transformations at interfaces; and energy conversion and storager. IF 2020: 4.126
+
+- [Physical Chemistry Chemical Physics (PCCP)](https://www.rsc.org/journals-books-databases/about-journals/pccp/): Publishes original work in physical chemistry, chemical physics and biophysical chemistry. IF 2020: 3.676
+
+- [Angewandte Chemie](https://onlinelibrary.wiley.com/journal/15213773): One of the prime chemistry journals in the world. IF 2020: 15.336
+
+- [Proceedings of the Combustion Institute](https://www.journals.elsevier.com/proceedings-of-the-combustion-institute): The main journal of the combustion community. Papers published in this journal go along with a talk delivered at the Combustion Institute International Symposium. IF 2020: 3.757
+
+- [Fuel](https://www.journals.elsevier.com/fuel): Science and Technology of Fuel and Energy. IF 2020: 6.609
+
+- [Fuel Communications](https://www.journals.elsevier.com/fuel-communications): The sister journal of Fuel. IF 2020: N/A (young)
+
+- [Molecular Pharmaceutics](https://pubs.acs.org/journal/mpohbp): Publishes the results of original research that contributes significantly to the molecular mechanistic understanding of drug delivery and drug delivery systems. IF 2020: 4.939
+
+- [Journal of Chemical Information and Modeling](https://pubs.acs.org/journal/jcisd8): publishes papers reporting new methodology and/or important applications in the fields of chemical informatics and molecular modeling. Specific topics include the representation and computer-based searching of chemical databases, molecular modeling, computer-aided molecular design of new materials, catalysts, or ligands, development of new computational methods or efficient algorithms for chemical software, and biopharmaceutical chemistry including analyses of biological activity and other issues related to drug discovery. IF 2020: 4.956
+
+- [Chemical Reviews](): Provides comprehensive, authoritative, critical, and readable reviews of important recent research in organic, inorganic, physical, analytical, theoretical, and biological chemistry. IF 2020: 60.622
+
+- [Nature Chemistry](https://www.nature.com/nchem/): High-quality papers that describe the most significant and cutting-edge research in all areas of chemistry. IF 2020: 24.427
+
+- [Scientific Data](https://www.nature.com/sdata/): Descriptions of scientifically valuable datasets, and research that advances the sharing and reuse of scientific data. IF 2020: 6.444
+
+- [Science Advances](https://www.science.org/journal/sciadv): impactful research papers and reviews in any area of science, in both disciplinary-specific and broad, interdisciplinary areas. IF 2020: 14.136
+
+
