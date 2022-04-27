@@ -5,8 +5,12 @@
 - [[Culture and Values|culture]]
 - [[Roles in the group|roles]]
 - [[Conferences|conferences]]
-- [[Writing|writing]]
 - [[Meeting records|Meeting records]]
+
+### Dissemination
+- [[Writing|writing]]
+- [[Journals|journals]]
+- [[Conferences|conferences]]
 
 ### Tools
 - Languages
