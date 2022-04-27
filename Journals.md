@@ -1,3 +1,5 @@
+This is a list of journals that are interesting/relevant for our group. Feel free to extend the list with additional relevant information.
+
 - [International Journal of Chemical Kinetics](https://onlinelibrary.wiley.com/journal/10974601): This journal is devoted exclusively to chemical kinetics in gas phase, condensed phase, polymer reaction kinetics, and biochemical and surface kinetics. IF 2020: 1.462
 
 - [The Journal of Physical Chemistry A](https://pubs.acs.org/journal/jpcafh): Publishes experimental, theoretical, and computational research on the physical chemistry of molecules, ions, radicals, clusters, and aerosols. Section A3 focuses on Combustion and Plasma Chemistry, section A4 focuses on New Tools and Methods in Experiment and Theory. IF 2020: 2.781
