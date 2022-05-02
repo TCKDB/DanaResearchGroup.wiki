@@ -8,6 +8,6 @@
 
 # Technical sessions:
 - <a href="https://www.youtube.com/watch?v=SD0uehAlX2k&t=3s">Version control using Git and GitHub</a>
-- <a href="https://panoptotech.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a58513fa-6389-46b3-9343-ae8900839b6f">Advens Git Operation</a>
+- <a href="https://panoptotech.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a58513fa-6389-46b3-9343-ae8900839b6f">Advence Git Operation</a>
 - <a href="https://www.youtube.com/watch?v=EuCk2HmIe1o">Sensitivity Analysis</a>
 - <a href="https://www.youtube.com/watch?v=qf_FQyHE-MU">Scripts and IPython Notebooks in RMG</a>
