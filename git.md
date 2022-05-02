@@ -174,7 +174,8 @@ Two GUI's (graphical user interface) are recommended:
 
 - [Git Cola](https://git-cola.github.io/) for new users
 - [Git Kraken](https://www.gitkraken.com/) for advanced users
-- [Atom](https://atom.io/) is a general-purpose integrated development environment (IDE) which includes git integration as well
+
+Note that various IDEs (integrated development environment software tools) also offer git interactions. These include, for example, [PyCharm](https://www.jetbrains.com/pycharm/download/) and [Atom](https://atom.io/).
 
 # Cheatsheet
 See the [git cheat sheet](https://opensource.com/downloads/cheat-sheet-git) for more common commands.
