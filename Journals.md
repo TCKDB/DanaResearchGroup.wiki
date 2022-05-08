@@ -10,6 +10,8 @@ This is a list of journals that are interesting/relevant for our group. Feel fre
 
 - [Physical Chemistry Chemical Physics (PCCP)](https://www.rsc.org/journals-books-databases/about-journals/pccp/): Publishes original work in physical chemistry, chemical physics and biophysical chemistry. IF: 3.676
 
+- [RSC Advances](https://pubs.rsc.org/en/journals/journalissues/ra#!issues): Advances in chemistry. IF: 3.361
+
 - [Angewandte Chemie](https://onlinelibrary.wiley.com/journal/15213773): One of the prime chemistry journals in the world. IF: 15.336
 
 - [Proceedings of the Combustion Institute](https://www.journals.elsevier.com/proceedings-of-the-combustion-institute): The main journal of the combustion community. Papers published in this journal go along with a talk delivered at the Combustion Institute International Symposium. IF: 3.757
@@ -22,7 +24,7 @@ This is a list of journals that are interesting/relevant for our group. Feel fre
 
 - [Journal of Chemical Information and Modeling](https://pubs.acs.org/journal/jcisd8): publishes papers reporting new methodology and/or important applications in the fields of chemical informatics and molecular modeling. Specific topics include the representation and computer-based searching of chemical databases, molecular modeling, computer-aided molecular design of new materials, catalysts, or ligands, development of new computational methods or efficient algorithms for chemical software, and biopharmaceutical chemistry including analyses of biological activity and other issues related to drug discovery. IF: 4.956
 
-- [Chemical Reviews](): Provides comprehensive, authoritative, critical, and readable reviews of important recent research in organic, inorganic, physical, analytical, theoretical, and biological chemistry. IF: 60.622
+- [Chemical Reviews](https://pubs.acs.org/journal/chreay): Provides comprehensive, authoritative, critical, and readable reviews of important recent research in organic, inorganic, physical, analytical, theoretical, and biological chemistry. IF: 60.622
 
 - [Nature Chemistry](https://www.nature.com/nchem/): High-quality papers that describe the most significant and cutting-edge research in all areas of chemistry. IF: 24.427
 
