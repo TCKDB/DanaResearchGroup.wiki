@@ -12,6 +12,8 @@ This is a list of journals that are interesting/relevant for our group. Feel fre
 
 - [RSC Advances](https://pubs.rsc.org/en/journals/journalissues/ra#!issues): Advances in chemistry. IF: 3.361
 
+- [Reaction Chemistry & Engineering](https://www.rsc.org/journals-books-databases/about-journals/reaction-chemistry-engineering/): Enhancing understanding and efficiency of reactions. IF: 4.239
+
 - [Angewandte Chemie](https://onlinelibrary.wiley.com/journal/15213773): One of the prime chemistry journals in the world. IF: 15.336
 
 - [Proceedings of the Combustion Institute](https://www.journals.elsevier.com/proceedings-of-the-combustion-institute): The main journal of the combustion community. Papers published in this journal go along with a talk delivered at the Combustion Institute International Symposium. IF: 3.757
